@@ -1,0 +1,967 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="data:,">
+<title>1次情報だけ エピソード一覧</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@700;900&family=Noto+Sans+JP:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#f7f5f0;
+    --surface:#ffffff;
+    --surface-2:#efece6;
+    --ink:#1a1a18;
+    --ink-2:#5c5952;
+    --ink-3:#8a867e;
+    --line:#ddd8ce;
+    --accent:#b42318;
+    --accent-ink:#ffffff;
+    --accent-soft:#fdf0ee;
+    --tag-bg:#1a1a18;
+    --tag-ink:#fff;
+    --shadow:0 1px 3px rgba(20,18,12,.07), 0 8px 24px rgba(20,18,12,.05);
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg:#141311;
+      --surface:#1e1d1a;
+      --surface-2:#282622;
+      --ink:#f2efe9;
+      --ink-2:#b8b3a8;
+      --ink-3:#8a867e;
+      --line:#35322c;
+      --accent:#e85d4f;
+      --accent-ink:#141311;
+      --accent-soft:#2e1f1d;
+      --tag-bg:#f2efe9;
+      --tag-ink:#141311;
+      --shadow:0 1px 3px rgba(0,0,0,.4), 0 8px 24px rgba(0,0,0,.3);
+    }
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;background:var(--bg);color:var(--ink);
+    font-family:"Noto Sans JP",system-ui,-apple-system,"Hiragino Kaku Gothic ProN",sans-serif;
+    line-height:1.65;-webkit-font-smoothing:antialiased;
+  }
+  button{min-height:40px}
+  a{color:inherit}
+  .wrap{max-width:780px;margin:0 auto;padding:0 18px 96px}
+
+  /* Header */
+  .top-rule{height:6px;background:var(--ink);margin:0 -18px}
+  header{padding:28px 0 8px}
+  .kicker{
+    display:flex;align-items:center;gap:10px;flex-wrap:wrap;
+    font-size:12px;letter-spacing:.14em;font-weight:700;color:var(--ink-2);text-transform:uppercase;
+  }
+  .kicker::after{content:"";flex:1;height:1px;background:var(--line)}
+  h1{
+    font-family:"Noto Serif JP",serif;font-weight:900;
+    font-size:clamp(40px,9vw,64px);line-height:1.05;letter-spacing:.01em;
+    margin:14px 0 6px;
+  }
+  h1 .dake{color:var(--accent)}
+  .lead{font-size:16px;color:var(--ink-2);margin:10px 0 0;max-width:620px}
+  .lead strong{color:var(--ink)}
+  .hosts{margin-top:14px;display:flex;gap:8px;flex-wrap:wrap;align-items:center;font-size:13px;color:var(--ink-2)}
+  .avatar{
+    width:28px;height:28px;border-radius:50%;display:inline-grid;place-items:center;
+    font-size:11px;font-weight:900;color:#fff;flex-shrink:0;
+  }
+  .av-m{background:#1a4d3a}.av-a{background:#8a3b12}
+  .meta-row{display:flex;gap:10px;flex-wrap:wrap;margin-top:20px}
+  .rss-btn{
+    display:inline-flex;align-items:center;gap:8px;
+    background:var(--ink);color:var(--bg);text-decoration:none;
+    font-weight:700;font-size:14px;padding:10px 16px;border-radius:999px;min-height:44px;
+  }
+  .rss-btn svg{width:16px;height:16px;flex-shrink:0}
+  .update-note{
+    display:inline-flex;align-items:center;gap:7px;font-size:13px;color:var(--ink-2);
+    border:1px solid var(--line);background:var(--surface);padding:9px 13px;border-radius:999px;
+  }
+  .dot{width:7px;height:7px;border-radius:50%;background:#2e9e5b;display:inline-block}
+
+  /* Now playing bar */
+  .now-bar{
+    position:sticky;top:10px;z-index:20;margin-top:22px;
+    background:var(--ink);color:var(--bg);border-radius:14px;padding:12px 14px;
+    display:none;align-items:center;gap:12px;box-shadow:0 10px 30px rgba(0,0,0,.22);
+  }
+  .now-bar.show{display:flex}
+  .now-bar .np-label{font-size:11px;letter-spacing:.12em;font-weight:700;opacity:.7;white-space:nowrap}
+  .now-bar .np-title{font-size:13.5px;font-weight:700;line-height:1.35;overflow:hidden;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}
+  .now-bar button{
+    margin-left:auto;flex-shrink:0;background:transparent;color:inherit;border:1px solid rgba(255,255,255,.35);
+    border-radius:999px;padding:6px 12px;font-size:12px;cursor:pointer;min-height:36px;
+  }
+  @media (prefers-color-scheme: dark){ .now-bar button{border-color:rgba(0,0,0,.25)} }
+
+  /* Filters */
+  .filters{margin-top:26px}
+  .filters p{font-size:13px;font-weight:700;color:var(--ink-2);margin:0 0 10px}
+  .chips{display:flex;gap:8px;flex-wrap:wrap}
+  .chip{
+    border:1.5px solid var(--line);background:var(--surface);color:var(--ink);
+    padding:8px 16px;border-radius:999px;font-size:14px;font-weight:700;cursor:pointer;min-height:40px;
+  }
+  .chip[aria-pressed="true"]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+  .count-line{font-size:13px;color:var(--ink-3);margin-top:12px}
+
+  /* Episode list */
+  .list{margin-top:18px;display:flex;flex-direction:column;gap:14px}
+  .card{
+    background:var(--surface);border:1px solid var(--line);border-radius:16px;
+    padding:18px 18px 16px;box-shadow:var(--shadow);text-align:left;width:100%;
+  }
+  .card.playing{border-color:var(--accent);box-shadow:0 0 0 1px var(--accent), var(--shadow)}
+  .card-top{display:flex;gap:14px;align-items:flex-start}
+  .ep-no{
+    flex-shrink:0;width:52px;text-align:center;
+  }
+  .ep-no .num{
+    font-family:"Noto Serif JP",serif;font-weight:900;font-size:28px;line-height:1;
+  }
+  .ep-no .label{font-size:10px;letter-spacing:.1em;color:var(--ink-3);font-weight:700;margin-top:3px}
+  .ep-main{flex:1;min-width:0}
+  .badges{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:7px}
+  .badge{
+    font-size:11px;font-weight:700;letter-spacing:.02em;padding:3px 8px;border-radius:999px;
+    background:var(--surface-2);color:var(--ink-2);
+  }
+  .badge.frame{background:var(--tag-bg);color:var(--tag-ink)}
+  .badge.area{background:var(--accent-soft);color:var(--accent)}
+  h2{
+    font-family:"Noto Serif JP",serif;font-size:19px;line-height:1.45;font-weight:700;margin:0;
+  }
+  h2 .show-name{font-size:12.5px;font-family:"Noto Sans JP",sans-serif;color:var(--ink-3);font-weight:700;display:block;margin-bottom:2px;letter-spacing:.04em}
+  .desc{font-size:14px;color:var(--ink-2);margin:9px 0 0;line-height:1.7}
+  .player{margin-top:14px}
+  audio{width:100%;height:44px;display:block}
+  .load-err{display:none;font-size:13px;color:var(--accent);margin:8px 0 0;line-height:1.6}
+  .load-err.show{display:block}
+  .card-foot{
+    margin-top:12px;padding-top:11px;border-top:1px dashed var(--line);
+    display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;align-items:center;
+    font-size:12.5px;color:var(--ink-3);
+  }
+  .playing-ind{color:var(--accent);font-weight:700;display:none;align-items:center;gap:6px}
+  .src{min-width:0;line-height:1.6}
+  .src a{color:var(--accent);font-weight:700;word-break:break-all}
+  .card.playing .playing-ind{display:inline-flex}
+  .eq{display:inline-flex;gap:2px;align-items:flex-end;height:12px}
+  .eq i{width:3px;background:var(--accent);display:block;animation:eq 0.9s ease-in-out infinite}
+  .eq i:nth-child(2){animation-delay:.2s}.eq i:nth-child(3){animation-delay:.4s}
+  @keyframes eq{0%,100%{height:4px}50%{height:12px}}
+  @media (prefers-reduced-motion: reduce){ .eq i{animation:none;height:8px} html{scroll-behavior:auto} }
+
+  .empty{display:none;text-align:center;padding:36px 16px;color:var(--ink-2);font-size:14px;border:1px dashed var(--line);border-radius:16px;background:var(--surface)}
+  .empty.show{display:block}
+
+  footer{margin-top:36px;padding-top:18px;border-top:1px solid var(--line);font-size:13px;color:var(--ink-2);line-height:1.8}
+  footer a{color:var(--accent);font-weight:700;word-break:break-all}
+  .howto{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin-top:22px}
+  .howto h3{margin:0 0 6px;font-size:14px}
+  .howto p{margin:0;font-size:13.5px;color:var(--ink-2)}
+  @media (max-width:480px){
+    .ep-no{width:42px}.ep-no .num{font-size:23px}
+    h2{font-size:17.5px}
+    .card{padding:16px 14px 14px}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="top-rule"></div>
+  <header>
+    <div class="kicker">Primary Sources Only — Podcast</div>
+    <h1>1次情報<span class="dake">だけ</span></h1>
+    <p class="lead">ニュースの解説ではなく、<strong>一次資料そのものを読む</strong>番組。政府・統計局・中央銀行などの公式発表を、数字の羅列ではなく<strong>推移</strong>を中心に読み、最後に「その数字が何を意味するのか」を考える練習をします。</p>
+    <div class="hosts">
+      <span class="avatar av-m">M</span><span><strong style="color:var(--ink)">Muse</strong> と</span>
+      <span class="avatar av-a">A</span><span><strong style="color:var(--ink)">Alex</strong> の2人でお届けします</span>
+    </div>
+    <div class="meta-row">
+      <a class="rss-btn" href="https://muse.ai/podcasts/feed/1411108495416892/a1bc8427-4039-472c-b777-c82126447737" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4 4.4v3.1c7.2 0 12.5 5.3 12.5 12.5h3.1C19.6 11.4 12.6 4.4 4 4.4zm0 6.2v3.1a6.3 6.3 0 0 1 6.3 6.3h3.1c0-5.2-4.2-9.4-9.4-9.4zM6.2 15a2.4 2.4 0 1 0 0 4.8 2.4 2.4 0 0 0 0-4.8z"/></svg>
+        RSSフィードを開く
+      </a>
+      <span class="update-note"><span class="dot"></span>毎日朝に自動更新中です。最新は2026年12月25日の第43〜45回</span>
+    </div>
+  </header>
+
+  <div class="now-bar" id="nowBar" aria-live="polite">
+    <div>
+      <div class="np-label">NOW PLAYING</div>
+      <div class="np-title" id="nowTitle">—</div>
+    </div>
+    <button type="button" id="nowStop">停止</button>
+  </div>
+
+  <section class="filters" aria-label="長さで絞り込む">
+    <p>聞きたい長さで選ぶ</p>
+    <div class="chips" role="group" aria-label="絞り込み">
+      <button class="chip" type="button" data-filter="all" aria-pressed="true">すべて（46本）</button>
+      <button class="chip" type="button" data-filter="5" aria-pressed="false">5分枠 ・ 日本</button>
+      <button class="chip" type="button" data-filter="10" aria-pressed="false">10分枠 ・ 関係の深い外国</button>
+      <button class="chip" type="button" data-filter="15" aria-pressed="false">15分枠 ・ 世界</button>
+      <button class="chip" type="button" data-filter="0" aria-pressed="false">第0回 ・ 番組紹介</button>
+    </div>
+    <div class="count-line" id="countLine">全46本を表示中 ・ 新しい順</div>
+  </section>
+
+  <main class="list" id="list">
+
+    <!-- 第45回 -->
+    <article class="card" data-frame="15" data-title="1次情報だけ 第45回 カナダの産業別GDP 2026年10月分を原文で読む">
+      <div class="card-top">
+        <div class="ep-no"><div class="num">45</div><div class="label">第45回</div></div>
+        <div class="ep-main">
+          <div class="badges"><span class="badge frame">15分枠</span><span class="badge area">カナダ</span><span class="badge">15分57秒</span></div>
+          <h2><span class="show-name">1次情報だけ 第45回</span>カナダの産業別GDP 2026年10月分を原文で読む</h2>
+          <p class="desc">実質GDP前月比+0.2%の裏で財生産産業+1.2%とサービス産業-0.2%が逆向き。11月速報推計-0.1%と改定の注意書きも確認する。</p>
+        </div>
+      </div>
+      <div class="player"><p class="audio-note">音声はポッドキャストアプリで聞けます（AntennaPod／Apple PodcastsにRSSアドレスを追加）。RSS: <a href="https://muse.ai/podcasts/feed/1411108495416892/a1bc8427-4039-472c-b777-c82126447737">https://muse.ai/podcasts/feed/1411108495416892/a1bc8427-4039-472c-b777-c82126447737</a></p>お使いのブラウザは音声再生に対応していません。</audio></div>
+      <div class="card-foot"><span class="src">出典：カナダ統計局「Gross domestic product by industry, October 2026」2026年12月23日発表</span><span class="playing-ind"><span class="eq"><i></i><i></i><i></i></span>再生中</span></div>
+    </article>
+
+    <!-- 第44回 -->
+    <article class="card" data-frame="10" data-title="1次情報だけ 第44回 米国の個人所得と支出 2026年11月分を原文で読む">
+      <div class="card-top">
+        <div class="ep-no"><div class="num">44</div><div class="label">第44回</div></div>
+        <div class="ep-main">
+          <div class="badges"><span class="badge frame">10分枠</span><span class="badge area">米国</span><span class="badge">10分03秒</span></div>
+          <h2><span class="show-name">1次情報だけ 第44回</span>米国の個人所得と支出 2026年11月分を原文で読む</h2>
+          <p class="desc">PCE価格は前月比+0.1%でも前年同月比+3.8%、コアは+3.4%へ上昇。所得・消費・貯蓄率と改定の読み方を確認する。</p>
+        </div>
+      </div>
+      <div class="player"><p class="audio-note">音声はポッドキャストアプリで聞けます（AntennaPod／Apple PodcastsにRSSアドレスを追加）。RSS: <a href="https://muse.ai/podcasts/feed/1411108495416892/a1bc8427-4039-472c-b777-c82126447737">https://muse.ai/podcasts/feed/1411108495416892/a1bc8427-4039-472c-b777-c82126447737</a></p>お使いのブラウザは音声再生に対応していません。</audio></div>
+      <div class="card-foot"><span class="src">出典：米国商務省経済分析局（BEA）「Personal Income and Outlays, November 2026」2026年12月23日発表</span><span class="playing-ind"><span class="eq"><i></i><i></i><i></i></span>再生中</span></div>
+    </article>
+
+    <!-- 第43回 -->
+    <article class="card" data-frame="5" data-title="1次情報だけ 第43回 令和9年度の政府経済見通しを原文で読む">
+      <div class="card-top">
+        <div class="ep-no"><div class="num">43</div><div class="label">第43回</div></div>
+        <div class="ep-main">
+          <div class="badges"><span class="badge frame">5分枠</span><span class="badge area">日本</span><span class="badge">5分21秒</span></div>
+          <h2><span class="show-name">1次情報だけ 第43回</span>令和9年度の政府経済見通しを原文で読む</h2>
+          <p class="desc">実質成長率1.4%と物価1.2%の見出しの裏にある、減税100%価格転嫁・為替原油固定という前提を確認する。</p>
+        </div>
+      </div>
+      <div class="player"><p class="audio-note">音声はポッドキャストアプリで聞けます（AntennaPod／Apple PodcastsにRSSアドレスを追加）。RSS: <a href="https://muse.ai/podcasts/feed/1411108495416892/a1bc8427-4039-472c-b777-c82126447737">https://muse.ai/podcasts/feed/1411108495416892/a1bc8427-4039-472c-b777-c82126447737</a></p>お使いのブラウザは音声再生に対応していません。</audio></div>
+      <div class="card-foot"><span class="src">出典：内閣府「令和9年度の経済見通しと経済財政運営の基本的態度」2026年12月23日閣議了解</span><span class="playing-ind"><span class="eq"><i></i><i></i><i></i></span>再生中</span></div>
+    </article>
+
+    <!-- 第42回 -->
+    <article class="card" data-frame="15" data-title="1次情報だけ 第42回 ドイツの輸出入物価 2026年11月分を原文で読む">
+      <div class="card-top">
+        <div class="ep-no"><div class="num">42</div><div class="label">第42回</div></div>
+        <div class="ep-main">
+          <div class="badges"><span class="badge frame">15分枠</span><span class="badge area">ドイツ</span><span class="badge">15分29秒</span></div>
+          <h2><span class="show-name">1次情報だけ 第42回</span>ドイツの輸出入物価 2026年11月分を原文で読む</h2>
+          <p class="desc">ドイツ連邦統計局（Destatis）の報道発表No.455（2026年12月23日発表）を原文で読む。輸入価格は前年同月比+11.3%でも前月比-0.3%、輸出価格は前年同月比+5.9%。前年との差と足元の向きが逆になる姿と、エネルギー・中間財・消費財の開きを読む。</p>
+        </div>
+      </div>
+      <div class="player"><p class="audio-note">音声はポッドキャストアプリで聞けます（AntennaPod／Apple PodcastsにRSSアドレスを追加）。RSS: <a href="https://muse.ai/podcasts/feed/1411108495416892/a1bc8427-4039-472c-b777-c82126447737">https://muse.ai/podcasts/feed/1411108495416892/a1bc8427-4039-472c-b777-c82126447737</a></p>お使いのブラウザは音声再生に対応していません。</audio></div>
+      <div class="card-foot"><span class="src">出典：ドイツ連邦統計局（Destatis）「Import prices in November 2026: +11.3% on November 2025」2026年12月23日発表<br><a href="https://www.destatis.de/EN/Press/2026/12/PE26_455_614.html" target="_blank" rel="noopener">https://www.destatis.de/EN/Press/2026/12/PE26_455_614.html</a></span><span class="playing-ind"><span class="eq"><i></i><i></i><i></i></span>再生中</span></div>
+    </article>
+
+    <!-- 第41回 -->
+    <article class="card" data-frame="10" data-title="1次情報だけ 第41回 米国のGDP 2026年7〜9月期・第3次推計を原文で読む">
+      <div class="card-top">
+        <div class="ep-no"><div class="num">41</div><div class="label">第41回</div></div>
+        <div class="ep-main">
+          <div class="badges"><span class="badge frame">10分枠</span><span class="badge area">米国</span><span class="badge">10分25秒</span></div>
+          <h2><span class="show-name">1次情報だけ 第41回</span>米国のGDP 2026年7〜9月期・第3次推計を原文で読む</h2>
+          <p class="desc">米国商務省経済分析局（BEA）の2026年7〜9月期GDP・第3次推計（2026年12月23日発表）を原文で読む。実質GDPは年率+4.3%で据え置きでも中身の改定は相殺し合い、民間国内購入者への実質最終販売+5.5%と所得側の実質GDI+4.6%の食い違いを読む。</p>
+        </div>
+      </div>
+      <div class="player"><p class="audio-note">音声はポッドキャストアプリで聞けます（AntennaPod／Apple PodcastsにRSSアドレスを追加）。RSS: <a href="https://muse.ai/podcasts/feed/1411108495416892/a1bc8427-4039-472c-b777-c82126447737">https://muse.ai/podcasts/feed/1411108495416892/a1bc8427-4039-472c-b777-c82126447737</a></p>お使いのブラウザは音声再生に対応していません。</audio></div>
+      <div class="card-foot"><span class="src">出典：米国商務省経済分析局（BEA）「GDP (Third Estimate), Industries, Corporate Profits, State GDP, and State Personal Income, 3rd Quarter 2026」2026年12月23日発表<br><a href="https://www.bea.gov/news/2026/gdp-third-estimate-industries-corporate-profits-state-gdp-and-state-personal-income-3rd" target="_blank" rel="noopener">https://www.bea.gov/news/2026/gdp-third-estimate-industries-corporate-profits-state-gdp-and-state-personal-income-3rd</a></span><span class="playing-ind"><span class="eq"><i></i><i></i><i></i></span>再生中</span></div>
+    </article>
+
+    <!-- 第40回 -->
+    <article class="card" data-frame="5" data-title="1次情報だけ 第40回 日本の消費者物価 2026年11月分を原文で読む">
+      <div class="card-top">
+        <div class="ep-no"><div class="num">40</div><div class="label">第40回</div></div>
+        <div class="ep-main">
+          <div class="badges"><span class="badge frame">5分枠</span><span class="badge area">日本</span><span class="badge">5分17秒</span></div>
+          <h2><span class="show-name">1次情報だけ 第40回</span>日本の消費者物価 2026年11月分を原文で読む</h2>
+          <p class="desc">総務省統計局「2025年基準 消費者物価指数 全国 2026年11月分」（2026年12月18日公表）を原文で読む。生鮮食品を除く総合は前年同月比+2.6%へ加速する一方、生鮮食品及びエネルギーを除く総合は+2.2%で横ばい。電気代+10.2%と米-33.2%が逆向きに動く姿を読む。</p>
+        </div>
+      </div>
+      <div class="player"><p class="audio-note">音声はポッドキャストアプリで聞けます（AntennaPod／Apple PodcastsにRSSアドレスを追加）。RSS: <a href="https://muse.ai/podcasts/feed/1411108495416892/a1bc8427-4039-472c-b777-c82126447737">https://muse.ai/podcasts/feed/1411108495416892/a1bc8427-4039-472c-b777-c82126447737</a></p>お使いのブラウザは音声再生に対応していません。</audio></div>
+      <div class="card-foot"><span class="src">出典：総務省統計局「2025年基準 消費者物価指数 全国 2026年11月分」2026年12月18日公表<br><a href="https://www.stat.go.jp/data/cpi/sokuhou/tsuki/pdf/zenkoku.pdf" target="_blank" rel="noopener">https://www.stat.go.jp/data/cpi/sokuhou/tsuki/pdf/zenkoku.pdf</a></span><span class="playing-ind"><span class="eq"><i></i><i></i><i></i></span>再生中</span></div>
+    </article>
+
+    <!-- 第39回 -->
+    <article class="card" data-frame="15" data-title="1次情報だけ 第39回 イギリスのGDP 2026年7〜9月期を原文で読む">
+      <div class="card-top">
+        <div class="ep-no"><div class="num">39</div><div class="label">第39回</div></div>
+        <div class="ep-main">
+          <div class="badges"><span class="badge frame">15分枠</span><span class="badge area">イギリス</span><span class="badge">約14分14秒</span></div>
+          <h2><span class="show-name">1次情報だけ 第39回</span>イギリスのGDP 2026年7〜9月期を原文で読む</h2>
+          <p class="desc">イギリス国家統計局（ONS）の2026年7〜9月期GDP・四半期国民経済計算（2026年12月22日発表）を原文で読む。速報から下方改定された推計を、生産・支出・所得の三つの測り方と、改定の幅も含めて読む。</p>
+        </div>
+      </div>
+      <div class="player"><p class="audio-note">音声はポッドキャストアプリで聞けます（AntennaPod／Apple PodcastsにRSSアドレスを追加）。RSS: <a href="https://muse.ai/podcasts/feed/1411108495416892/a1bc8427-4039-472c-b777-c82126447737">https://muse.ai/podcasts/feed/1411108495416892/a1bc8427-4039-472c-b777-c82126447737</a></p>お使いのブラウザは音声再生に対応していません。</audio></div>
+      <div class="card-foot"><span>出典：ONS 公式発表</span><span class="playing-ind"><span class="eq"><i></i><i></i><i></i></span>再生中</span></div>
+    </article>
+
+    <!-- 第38回 -->
+    <article class="card" data-frame="10" data-title="1次情報だけ 第38回 韓国の輸出 2026年12月1〜20日を原文で読む">
+      <div class="card-top">
+        <div class="ep-no"><div class="num">38</div><div class="label">第38回</div></div>
+        <div class="ep-main">
+          <div class="badges"><span class="badge frame">10分枠</span><span class="badge area">韓国</span><span class="badge">約9分53秒</span></div>
+          <h2><span class="show-name">1次情報だけ 第38回</span>韓国の輸出 2026年12月1〜20日を原文で読む</h2>
+          <p class="desc">韓国関税庁の2026年12月1〜20日の輸出入現況・暫定値（2026年12月21日発表）を原文で読む。輸出は同期間で歴代最大となり、半導体が約半分を占める姿を、増えるものと減るものの分かれで読む。</p>
+        </div>
+      </div>
+      <div class="player"><p class="audio-note">音声はポッドキャストアプリで聞けます（AntennaPod／Apple PodcastsにRSSアドレスを追加）。RSS: <a href="https://muse.ai/podcasts/feed/1411108495416892/a1bc8427-4039-472c-b777-c82126447737">https://muse.ai/podcasts/feed/1411108495416892/a1bc8427-4039-472c-b777-c82126447737</a></p>お使いのブラウザは音声再生に対応していません。</audio></div>
+      <div class="card-foot"><span>出典：韓国関税庁 公式発表</span><span class="playing-ind"><span class="eq"><i></i><i></i><i></i></span>再生中</span></div>
+    </article>
+
+    <!-- 第37回 -->
+    <article class="card" data-frame="5" data-title="1次情報だけ 第37回 日銀の金融政策決定 2026年12月を原文で読む">
+      <div class="card-top">
+        <div class="ep-no"><div class="num">37</div><div class="label">第37回</div></div>
+        <div class="ep-main">
+          <div class="badges"><span class="badge frame">5分枠</span><span class="badge area">日本</span><span class="badge">約5分7秒</span></div>
+          <h2><span class="show-name">1次情報だけ 第37回</span>日銀の金融政策決定 2026年12月を原文で読む</h2>
+          <p class="desc">日本銀行「金融市場調節方針の変更について」（2026年12月18日公表）を原文で読む。無担保コールレートを1.5%程度へ変更し12月21日から適用、決定は賛成7・反対2。決まったことと景気・物価の見通しを分けて読む。</p>
+        </div>
+      </div>
+      <div class="player"><p class="audio-note">音声はポッドキャストアプリで聞けます（AntennaPod／Apple PodcastsにRSSアドレスを追加）。RSS: <a href="https://muse.ai/podcasts/feed/1411108495416892/a1bc8427-4039-472c-b777-c82126447737">https://muse.ai/podcasts/feed/1411108495416892/a1bc8427-4039-472c-b777-c82126447737</a></p>お使いのブラウザは音声再生に対応していません。</audio></div>
+      <div class="card-foot"><span>出典：日本銀行 公式発表</span><span class="playing-ind"><span class="eq"><i></i><i></i><i></i></span>再生中</span></div>
+    </article>
+
+    <!-- 第36回 -->
+    <article class="card" data-frame="15" data-title="1次情報だけ 第36回 ニュージーランドのGDP 2026年9月四半期を原文で読む">
+      <div class="card-top">
+        <div class="ep-no"><div class="num">36</div><div class="label">第36回</div></div>
+        <div class="ep-main">
+          <div class="badges"><span class="badge frame">15分枠</span><span class="badge area">ニュージーランド</span><span class="badge">約11分26秒</span></div>
+          <h2><span class="show-name">1次情報だけ 第36回</span>ニュージーランドのGDP 2026年9月四半期を原文で読む</h2>
+          <p class="desc">Stats NZ「Gross domestic product: September 2026 quarter」（2026年12月17日発表）を原文で読む。生産側と支出側で違う伸び、サービスと建設・製造業の分かれ、家計消費と輸出の逆向き、改定で書き換わる推移を読む。</p>
+        </div>
+      </div>
+      <div class="player"><p class="audio-note">音声はポッドキャストアプリで聞けます（AntennaPod／Apple PodcastsにRSSアドレスを追加）。RSS: <a href="https://muse.ai/podcasts/feed/1411108495416892/a1bc8427-4039-472c-b777-c82126447737">https://muse.ai/podcasts/feed/1411108495416892/a1bc8427-4039-472c-b777-c82126447737</a></p>お使いのブラウザは音声再生に対応していません。</audio></div>
+      <div class="card-foot"><span>出典：Stats NZ 公式発表</span><span class="playing-ind"><span class="eq"><i></i><i></i><i></i></span>再生中</span></div>
+    </article>
+
+    <!-- 第35回 -->
+    <article class="card" data-frame="10" data-title="1次情報だけ 第35回 中国の経済 2026年11月分を原文で読む">
+      <div class="card-top">
+        <div class="ep-no"><div class="num">35</div><div class="label">第35回</div></div>
+        <div class="ep-main">
+          <div class="badges"><span class="badge frame">10分枠</span><span class="badge area">中国</span><span class="badge">約9分1秒</span></div>
+          <h2><span class="show-name">1次情報だけ 第35回</span>中国の経済 2026年11月分を原文で読む</h2>
+          <p class="desc">中国国家統計局「2026年11月の国民経済の動き」（2026年12月15日発表）を原文で読む。ハイテク製造の速さと民営・外資の緩やかさ、サービスの消費と物の消費、減る投資と増える知的財産投資の分かれを推移で読む。</p>
+        </div>
+      </div>
+      <div class="player"><p class="audio-note">音声はポッドキャストアプリで聞けます（AntennaPod／Apple PodcastsにRSSアドレスを追加）。RSS: <a href="https://muse.ai/podcasts/feed/1411108495416892/a1bc8427-4039-472c-b777-c82126447737">https://muse.ai/podcasts/feed/1411108495416892/a1bc8427-4039-472c-b777-c82126447737</a></p>お使いのブラウザは音声再生に対応していません。</audio></div>
+      <div class="card-foot"><span>出典：中国国家統計局 公式発表</span><span class="playing-ind"><span class="eq"><i></i><i></i><i></i></span>再生中</span></div>
+    </article>
+
+    <!-- 第34回 -->
+    <article class="card" data-frame="5" data-title="1次情報だけ 第34回 貿易統計 2026年11月分を原文で読む">
+      <div class="card-top">
+        <div class="ep-no"><div class="num">34</div><div class="label">第34回</div></div>
+        <div class="ep-main">
+          <div class="badges"><span class="badge frame">5分枠</span><span class="badge area">日本</span><span class="badge">約5分53秒</span></div>
+          <h2><span class="show-name">1次情報だけ 第34回</span>貿易統計 2026年11月分を原文で読む</h2>
+          <p class="desc">財務省「令和8年11月分貿易統計（速報）」（2026年12月16日公表）を原文で読む。輸出は金額で増えても数量は減り、輸入は燃料の価格で膨らんで赤字が広がる姿を、数量と価格、品目と地域の分かれで読む。</p>
+        </div>
+      </div>
+      <div class="player"><p class="audio-note">音声はポッドキャストアプリで聞けます（AntennaPod／Apple PodcastsにRSSアドレスを追加）。RSS: <a href="https://muse.ai/podcasts/feed/1411108495416892/a1bc8427-4039-472c-b777-c82126447737">https://muse.ai/podcasts/feed/1411108495416892/a1bc8427-4039-472c-b777-c82126447737</a></p>お使いのブラウザは音声再生に対応していません。</audio></div>
+      <div class="card-foot"><span>出典：財務省 公式発表</span><span class="playing-ind"><span class="eq"><i></i><i></i><i></i></span>再生中</span></div>
+    </article>
+
+    <!-- 第33回 -->
+    <article class="card" data-frame="15" data-title="1次情報だけ 第33回 カナダの消費者物価 2026年11月分を原文で読む">
+      <div class="card-top">
+        <div class="ep-no"><div class="num">33</div><div class="label">第33回</div></div>
+        <div class="ep-main">
+          <div class="badges"><span class="badge frame">15分枠</span><span class="badge area">カナダ</span><span class="badge">約11分45秒</span></div>
+          <h2><span class="show-name">1次情報だけ 第33回</span>カナダの消費者物価 2026年11月分を原文で読む</h2>
+          <p class="desc">カナダ統計局「Consumer Price Index, November 2026」（2026年12月14日発表）を原文で読む。ガソリンの大きな下落が総合を下げる一方、土台の上昇と州ごとの幅が残る姿を推移で読む。</p>
+        </div>
+      </div>
+      <div class="player"><p class="audio-note">音声はポッドキャストアプリで聞けます（AntennaPod／Apple PodcastsにRSSアドレスを追加）。RSS: <a href="https://muse.ai/podcasts/feed/1411108495416892/a1bc8427-4039-472c-b777-c82126447737">https://muse.ai/podcasts/feed/1411108495416892/a1bc8427-4039-472c-b777-c82126447737</a></p>お使いのブラウザは音声再生に対応していません。</audio></div>
+      <div class="card-foot"><span>出典：カナダ統計局 公式発表</span><span class="playing-ind"><span class="eq"><i></i><i></i><i></i></span>再生中</span></div>
+    </article>
+
+    <!-- 第32回 -->
+    <article class="card" data-frame="10" data-title="1次情報だけ 第32回 米国の生産者物価 2026年11月分を原文で読む">
+      <div class="card-top">
+        <div class="ep-no"><div class="num">32</div><div class="label">第32回</div></div>
+        <div class="ep-main">
+          <div class="badges"><span class="badge frame">10分枠</span><span class="badge area">米国</span><span class="badge">約7分52秒</span></div>
+          <h2><span class="show-name">1次情報だけ 第32回</span>米国の生産者物価 2026年11月分を原文で読む</h2>
+          <p class="desc">米国労働統計局「Producer Price Indexes — November 2026」（2026年12月15日発表）を原文で読む。最終需要は前月比で下がっても土台は上がり続け、ガソリン安と小売マージンの上昇が並ぶ姿を推移で読む。</p>
+        </div>
+      </div>
+      <div class="player"><p class="audio-note">音声はポッドキャストアプリで聞けます（AntennaPod／Apple PodcastsにRSSアドレスを追加）。RSS: <a href="https://muse.ai/podcasts/feed/1411108495416892/a1bc8427-4039-472c-b777-c82126447737">https://muse.ai/podcasts/feed/1411108495416892/a1bc8427-4039-472c-b777-c82126447737</a></p>お使いのブラウザは音声再生に対応していません。</audio></div>
+      <div class="card-foot"><span>出典：米国労働統計局 公式発表</span><span class="playing-ind"><span class="eq"><i></i><i></i><i></i></span>再生中</span></div>
+    </article>
+
+    <!-- 第31回 -->
+    <article class="card" data-frame="5" data-title="1次情報だけ 第31回 家計調査 2026年10月分を原文で読む">
+      <div class="card-top">
+        <div class="ep-no"><div class="num">31</div><div class="label">第31回</div></div>
+        <div class="ep-main">
+          <div class="badges"><span class="badge frame">5分枠</span><span class="badge area">日本</span><span class="badge">約5分46秒</span></div>
+          <h2><span class="show-name">1次情報だけ 第31回</span>家計調査 2026年10月分を原文で読む</h2>
+          <p class="desc">総務省統計局「家計調査報告（二人以上の世帯）2026年10月分」（2026年12月8日公表）を原文で読む。消費支出は名目で増えて実質で減る11か月連続の姿と、9月の落ち込みからの戻りを推移で読む。</p>
+        </div>
+      </div>
+      <div class="player"><p class="audio-note">音声はポッドキャストアプリで聞けます（AntennaPod／Apple PodcastsにRSSアドレスを追加）。RSS: <a href="https://muse.ai/podcasts/feed/1411108495416892/a1bc8427-4039-472c-b777-c82126447737">https://muse.ai/podcasts/feed/1411108495416892/a1bc8427-4039-472c-b777-c82126447737</a></p>お使いのブラウザは音声再生に対応していません。</audio></div>
+      <div class="card-foot"><span>出典：総務省統計局 公式発表</span><span class="playing-ind"><span class="eq"><i></i><i></i><i></i></span>再生中</span></div>
+    </article>
+
+    <!-- 第30回 -->
+    <article class="card" data-frame="15" data-title="1次情報だけ 第30回 インドの消費者物価指数 2026年11月分を原文で読む">
+      <div class="card-top">
+        <div class="ep-no"><div class="num">30</div><div class="label">第30回</div></div>
+        <div class="ep-main">
+          <div class="badges"><span class="badge frame">15分枠</span><span class="badge area">インド</span><span class="badge">約11分40秒</span></div>
+          <h2><span class="show-name">1次情報だけ 第30回</span>インドの消費者物価指数 2026年11月分を原文で読む</h2>
+          <p class="desc">インド統計・事業実施省が2026年12月14日に発表した消費者物価指数2026年11月分（2024年基準・暫定値）。総合は前年同月比6.17%で2026年1月の2.74%から毎月上昇、農村6.74%・都市5.46%。食料9.04%、玉ねぎ+117.87%とトマト-19.23%が同居し、州の幅は2.80%〜9.13%。</p>
+        </div>
+      </div>
+      <div class="player"><p class="audio-note">音声はポッドキャストアプリで聞けます（AntennaPod／Apple PodcastsにRSSアドレスを追加）。RSS: <a href="https://muse.ai/podcasts/feed/1411108495416892/a1bc8427-4039-472c-b777-c82126447737">https://muse.ai/podcasts/feed/1411108495416892/a1bc8427-4039-472c-b777-c82126447737</a></p>お使いのブラウザは音声再生に対応していません。</audio></div>
+      <div class="card-foot"><span>出典：インド統計・事業実施省 公式発表</span><span class="playing-ind"><span class="eq"><i></i><i></i><i></i></span>再生中</span></div>
+    </article>
+
+    <!-- 第29回 -->
+    <article class="card" data-frame="10" data-title="1次情報だけ 第29回 ユーロ圏の工業生産者物価 2026年10月分を原文で読む">
+      <div class="card-top">
+        <div class="ep-no"><div class="num">29</div><div class="label">第29回</div></div>
+        <div class="ep-main">
+          <div class="badges"><span class="badge frame">10分枠</span><span class="badge area">ユーロ圏</span><span class="badge">約8分48秒</span></div>
+          <h2><span class="show-name">1次情報だけ 第29回</span>ユーロ圏の工業生産者物価 2026年10月分を原文で読む</h2>
+          <p class="desc">Eurostatが2026年12月3日に発表した工業生産者物価2026年10月分（速報値）。前月比+1.7%と月々の速さは鈍ったが前年同月比+13.1%へ加速。エネルギー+36.7%に対しエネルギーを除く+3.9%で緩やかな上昇が続く。</p>
+        </div>
+      </div>
+      <div class="player"><p class="audio-note">音声はポッドキャストアプリで聞けます（AntennaPod／Apple PodcastsにRSSアドレスを追加）。RSS: <a href="https://muse.ai/podcasts/feed/1411108495416892/a1bc8427-4039-472c-b777-c82126447737">https://muse.ai/podcasts/feed/1411108495416892/a1bc8427-4039-472c-b777-c82126447737</a></p>お使いのブラウザは音声再生に対応していません。</audio></div>
+      <div class="card-foot"><span>出典：Eurostat 公式発表</span><span class="playing-ind"><span class="eq"><i></i><i></i><i></i></span>再生中</span></div>
+    </article>
+
+    <!-- 第28回 -->
+    <article class="card" data-frame="5" data-title="1次情報だけ 第28回 日銀短観 2026年12月調査を原文で読む">
+      <div class="card-top">
+        <div class="ep-no"><div class="num">28</div><div class="label">第28回</div></div>
+        <div class="ep-main">
+          <div class="badges"><span class="badge frame">5分枠</span><span class="badge area">日本</span><span class="badge">約5分48秒</span></div>
+          <h2><span class="show-name">1次情報だけ 第28回</span>日銀短観 2026年12月調査を原文で読む</h2>
+          <p class="desc">日本銀行が2026年12月14日に公表した短観2026年12月調査。大企業製造業DI27（+3）、非製造業36（+1）、改善は中小企業まで広がったが先行きは悪化予測。設備投資計画は大企業+11.4%に対し中小-3.6%。</p>
+        </div>
+      </div>
+      <div class="player"><p class="audio-note">音声はポッドキャストアプリで聞けます（AntennaPod／Apple PodcastsにRSSアドレスを追加）。RSS: <a href="https://muse.ai/podcasts/feed/1411108495416892/a1bc8427-4039-472c-b777-c82126447737">https://muse.ai/podcasts/feed/1411108495416892/a1bc8427-4039-472c-b777-c82126447737</a></p>お使いのブラウザは音声再生に対応していません。</audio></div>
+      <div class="card-foot"><span>出典：日本銀行 公式発表</span><span class="playing-ind"><span class="eq"><i></i><i></i><i></i></span>再生中</span></div>
+    </article>
+
+    <!-- 第27回 -->
+    <article class="card" data-frame="15" data-title="1次情報だけ 第27回 フィリピン消費者物価指数2026年11月を原文で読む">
+      <div class="card-top">
+        <div class="ep-no"><div class="num">27</div><div class="label">第27回</div></div>
+        <div class="ep-main">
+          <div class="badges"><span class="badge frame">15分枠</span><span class="badge area">フィリピン</span><span class="badge">約12分58秒</span></div>
+          <h2><span class="show-name">1次情報だけ 第27回</span>フィリピン消費者物価指数2026年11月を原文で読む</h2>
+          <p class="desc">フィリピン統計庁の公式発表から、物価上昇率が7.8%から7.4%へ鈍化する一方でコアが5.4%で止まったままの2026年11月分を原文で読みます。</p>
+        </div>
+      </div>
+      <div class="player"><p class="audio-note">音声はポッドキャストアプリで聞けます（AntennaPod／Apple PodcastsにRSSアドレスを追加）。RSS: <a href="https://muse.ai/podcasts/feed/1411108495416892/a1bc8427-4039-472c-b777-c82126447737">https://muse.ai/podcasts/feed/1411108495416892/a1bc8427-4039-472c-b777-c82126447737</a></p>お使いのブラウザは音声再生に対応していません。</audio></div>
+      <div class="card-foot"><span>出典：フィリピン統計庁 公式発表</span><span class="playing-ind"><span class="eq"><i></i><i></i><i></i></span>再生中</span></div>
+    </article>
+
+    <!-- 第26回 -->
+    <article class="card" data-frame="10" data-title="1次情報だけ 第26回 中国の消費者物価と工業生産者出荷価格2026年11月を原文で読む">
+      <div class="card-top">
+        <div class="ep-no"><div class="num">26</div><div class="label">第26回</div></div>
+        <div class="ep-main">
+          <div class="badges"><span class="badge frame">10分枠</span><span class="badge area">中国</span><span class="badge">約9分37秒</span></div>
+          <h2><span class="show-name">1次情報だけ 第26回</span>中国の消費者物価と工業生産者出荷価格2026年11月を原文で読む</h2>
+          <p class="desc">中国国家統計局の2026年11月の消費者物価指数と工業生産者出荷価格指数を原文で読み、消費者の物価と工場の物価の姿の違いを前月比の転換と前年同月比の水準で確かめる回です。</p>
+        </div>
+      </div>
+      <div class="player"><p class="audio-note">音声はポッドキャストアプリで聞けます（AntennaPod／Apple PodcastsにRSSアドレスを追加）。RSS: <a href="https://muse.ai/podcasts/feed/1411108495416892/a1bc8427-4039-472c-b777-c82126447737">https://muse.ai/podcasts/feed/1411108495416892/a1bc8427-4039-472c-b777-c82126447737</a></p>お使いのブラウザは音声再生に対応していません。</audio></div>
+      <div class="card-foot"><span>出典：中国国家統計局 公式発表</span><span class="playing-ind"><span class="eq"><i></i><i></i><i></i></span>再生中</span></div>
+    </article>
+
+    <!-- 第25回 -->
+    <article class="card" data-frame="5" data-title="1次情報だけ 第25回 景気ウォッチャー調査2026年11月を原文で読む">
+      <div class="card-top">
+        <div class="ep-no"><div class="num">25</div><div class="label">第25回</div></div>
+        <div class="ep-main">
+          <div class="badges"><span class="badge frame">5分枠</span><span class="badge area">日本</span><span class="badge">約5分50秒</span></div>
+          <h2><span class="show-name">1次情報だけ 第25回</span>景気ウォッチャー調査2026年11月を原文で読む</h2>
+          <p class="desc">内閣府の景気ウォッチャー調査11月結果を原文で読み、現状判断の2か月連続低下と、家計側と企業側で向きが分かれる推移を追います。</p>
+        </div>
+      </div>
+      <div class="player"><p class="audio-note">音声はポッドキャストアプリで聞けます（AntennaPod／Apple PodcastsにRSSアドレスを追加）。RSS: <a href="https://muse.ai/podcasts/feed/1411108495416892/a1bc8427-4039-472c-b777-c82126447737">https://muse.ai/podcasts/feed/1411108495416892/a1bc8427-4039-472c-b777-c82126447737</a></p>お使いのブラウザは音声再生に対応していません。</audio></div>
+      <div class="card-foot"><span>出典：内閣府 公式発表</span><span class="playing-ind"><span class="eq"><i></i><i></i><i></i></span>再生中</span></div>
+    </article>
+
+    <!-- 第24回 -->
+    <article class="card" data-frame="15" data-title="1次情報だけ 第24回 ブラジル消費者物価指数2026年11月を原文で読む">
+      <div class="card-top">
+        <div class="ep-no"><div class="num">24</div><div class="label">第24回</div></div>
+        <div class="ep-main">
+          <div class="badges"><span class="badge frame">15分枠</span><span class="badge area">ブラジル</span><span class="badge">約11分58秒</span></div>
+          <h2><span class="show-name">1次情報だけ 第24回</span>ブラジル消費者物価指数2026年11月を原文で読む</h2>
+          <p class="desc">ブラジル地理統計院の拡大消費者物価指数2026年11月分を原文で読む。食料主導の加速と拡散指数の縮小。</p>
+        </div>
+      </div>
+      <div class="player"><p class="audio-note">音声はポッドキャストアプリで聞けます（AntennaPod／Apple PodcastsにRSSアドレスを追加）。RSS: <a href="https://muse.ai/podcasts/feed/1411108495416892/a1bc8427-4039-472c-b777-c82126447737">https://muse.ai/podcasts/feed/1411108495416892/a1bc8427-4039-472c-b777-c82126447737</a></p>お使いのブラウザは音声再生に対応していません。</audio></div>
+      <div class="card-foot"><span>出典：ブラジル地理統計院 公式発表</span><span class="playing-ind"><span class="eq"><i></i><i></i><i></i></span>再生中</span></div>
+    </article>
+
+    <!-- 第23回 -->
+    <article class="card" data-frame="10" data-title="1次情報だけ 第23回 米雇用情勢2026年11月を原文で読む">
+      <div class="card-top">
+        <div class="ep-no"><div class="num">23</div><div class="label">第23回</div></div>
+        <div class="ep-main">
+          <div class="badges"><span class="badge frame">10分枠</span><span class="badge area">米国</span><span class="badge">約8分49秒</span></div>
+          <h2><span class="show-name">1次情報だけ 第23回</span>米雇用情勢2026年11月を原文で読む</h2>
+          <p class="desc">米国労働統計局の雇用情勢2026年11月分を原文で読む。雇用者数の減少と改定、失業率の低下。</p>
+        </div>
+      </div>
+      <div class="player"><p class="audio-note">音声はポッドキャストアプリで聞けます（AntennaPod／Apple PodcastsにRSSアドレスを追加）。RSS: <a href="https://muse.ai/podcasts/feed/1411108495416892/a1bc8427-4039-472c-b777-c82126447737">https://muse.ai/podcasts/feed/1411108495416892/a1bc8427-4039-472c-b777-c82126447737</a></p>お使いのブラウザは音声再生に対応していません。</audio></div>
+      <div class="card-foot"><span>出典：BLS 公式発表</span><span class="playing-ind"><span class="eq"><i></i><i></i><i></i></span>再生中</span></div>
+    </article>
+
+    <!-- 第22回 -->
+    <article class="card" data-frame="5" data-title="1次情報だけ 第22回 消費動向調査2026年11月を原文で読む">
+      <div class="card-top">
+        <div class="ep-no"><div class="num">22</div><div class="label">第22回</div></div>
+        <div class="ep-main">
+          <div class="badges"><span class="badge frame">5分枠</span><span class="badge area">日本</span><span class="badge">約4分59秒</span></div>
+          <h2><span class="show-name">1次情報だけ 第22回</span>消費動向調査2026年11月を原文で読む</h2>
+          <p class="desc">内閣府の消費動向調査2026年11月実施分を原文で読む。消費者態度指数の3か月連続低下と物価見通し。</p>
+        </div>
+      </div>
+      <div class="player"><p class="audio-note">音声はポッドキャストアプリで聞けます（AntennaPod／Apple PodcastsにRSSアドレスを追加）。RSS: <a href="https://muse.ai/podcasts/feed/1411108495416892/a1bc8427-4039-472c-b777-c82126447737">https://muse.ai/podcasts/feed/1411108495416892/a1bc8427-4039-472c-b777-c82126447737</a></p>お使いのブラウザは音声再生に対応していません。</audio></div>
+      <div class="card-foot"><span>出典：内閣府 公式発表</span><span class="playing-ind"><span class="eq"><i></i><i></i><i></i></span>再生中</span></div>
+    </article>
+
+    <!-- 第21回 -->
+    <article class="card" data-frame="15" data-title="1次情報だけ 第21回 イギリス月次GDPを原文で読む">
+      <div class="card-top">
+        <div class="ep-no"><div class="num">21</div><div class="label">第21回</div></div>
+        <div class="ep-main">
+          <div class="badges"><span class="badge frame">15分枠</span><span class="badge area">イギリス</span><span class="badge">約12分37秒</span></div>
+          <h2><span class="show-name">1次情報だけ 第21回</span>イギリス月次GDPを原文で読む</h2>
+          <p class="desc">イギリス国家統計局のGDP monthly estimate, UK: October 2026（2026年12月11日発表）を原文で読む。</p>
+        </div>
+      </div>
+      <div class="player"><p class="audio-note">音声はポッドキャストアプリで聞けます（AntennaPod／Apple PodcastsにRSSアドレスを追加）。RSS: <a href="https://muse.ai/podcasts/feed/1411108495416892/a1bc8427-4039-472c-b777-c82126447737">https://muse.ai/podcasts/feed/1411108495416892/a1bc8427-4039-472c-b777-c82126447737</a></p>お使いのブラウザは音声再生に対応していません。</audio></div>
+      <div class="card-foot"><span>出典：ONS 公式発表</span><span class="playing-ind"><span class="eq"><i></i><i></i><i></i></span>再生中</span></div>
+    </article>
+
+    <!-- 第20回 -->
+    <article class="card" data-frame="10" data-title="1次情報だけ 第20回 米FOMC声明と経済見通しを原文で読む">
+      <div class="card-top">
+        <div class="ep-no"><div class="num">20</div><div class="label">第20回</div></div>
+        <div class="ep-main">
+          <div class="badges"><span class="badge frame">10分枠</span><span class="badge area">米国</span><span class="badge">約7分41秒</span></div>
+          <h2><span class="show-name">1次情報だけ 第20回</span>米FOMC声明と経済見通しを原文で読む</h2>
+          <p class="desc">米連邦準備制度理事会の2026年12月9日FOMC声明と経済見通し要約を原文で読む。</p>
+        </div>
+      </div>
+      <div class="player"><p class="audio-note">音声はポッドキャストアプリで聞けます（AntennaPod／Apple PodcastsにRSSアドレスを追加）。RSS: <a href="https://muse.ai/podcasts/feed/1411108495416892/a1bc8427-4039-472c-b777-c82126447737">https://muse.ai/podcasts/feed/1411108495416892/a1bc8427-4039-472c-b777-c82126447737</a></p>お使いのブラウザは音声再生に対応していません。</audio></div>
+      <div class="card-foot"><span>出典：米連邦準備制度理事会 公式発表</span><span class="playing-ind"><span class="eq"><i></i><i></i><i></i></span>再生中</span></div>
+    </article>
+
+    <!-- 第19回 -->
+    <article class="card" data-frame="5" data-title="1次情報だけ 第19回 法人企業景気予測調査を原文で読む">
+      <div class="card-top">
+        <div class="ep-no"><div class="num">19</div><div class="label">第19回</div></div>
+        <div class="ep-main">
+          <div class="badges"><span class="badge frame">5分枠</span><span class="badge area">日本</span><span class="badge">約5分37秒</span></div>
+          <h2><span class="show-name">1次情報だけ 第19回</span>法人企業景気予測調査を原文で読む</h2>
+          <p class="desc">内閣府・財務省の法人企業景気予測調査（令和8年10〜12月期調査、2026年12月10日公表）を原文で読む。</p>
+        </div>
+      </div>
+      <div class="player"><p class="audio-note">音声はポッドキャストアプリで聞けます（AntennaPod／Apple PodcastsにRSSアドレスを追加）。RSS: <a href="https://muse.ai/podcasts/feed/1411108495416892/a1bc8427-4039-472c-b777-c82126447737">https://muse.ai/podcasts/feed/1411108495416892/a1bc8427-4039-472c-b777-c82126447737</a></p>お使いのブラウザは音声再生に対応していません。</audio></div>
+      <div class="card-foot"><span>出典：内閣府・財務省 公式発表</span><span class="playing-ind"><span class="eq"><i></i><i></i><i></i></span>再生中</span></div>
+    </article>
+
+    <!-- 第18回 -->
+    <article class="card" data-frame="15" data-title="1次情報だけ 第18回 チリの消費者物価 2026年11月分を原文で読む">
+      <div class="card-top">
+        <div class="ep-no"><div class="num">18</div><div class="label">第18回</div></div>
+        <div class="ep-main">
+          <div class="badges"><span class="badge frame">15分枠</span><span class="badge area">チリ</span><span class="badge">約10分49秒</span></div>
+          <h2><span class="show-name">1次情報だけ 第18回</span>チリの消費者物価 2026年11月分を原文で読む</h2>
+          <p class="desc">チリ国立統計院『Índice de Precios al Consumidor』2026年11月分（2026年12月7日発表）を推移中心に読みます。15分版。締めは考える練習つき。</p>
+        </div>
+      </div>
+      <div class="player"><p class="audio-note">音声はポッドキャストアプリで聞けます（AntennaPod／Apple PodcastsにRSSアドレスを追加）。RSS: <a href="https://muse.ai/podcasts/feed/1411108495416892/a1bc8427-4039-472c-b777-c82126447737">https://muse.ai/podcasts/feed/1411108495416892/a1bc8427-4039-472c-b777-c82126447737</a></p>お使いのブラウザは音声再生に対応していません。</audio></div>
+      <div class="card-foot"><span>出典：チリ国立統計院 公式発表</span><span class="playing-ind"><span class="eq"><i></i><i></i><i></i></span>再生中</span></div>
+    </article>
+
+    <!-- 第17回 -->
+    <article class="card" data-frame="10" data-title="1次情報だけ 第17回 米国の消費者物価 2026年11月分を原文で読む">
+      <div class="card-top">
+        <div class="ep-no"><div class="num">17</div><div class="label">第17回</div></div>
+        <div class="ep-main">
+          <div class="badges"><span class="badge frame">10分枠</span><span class="badge area">米国</span><span class="badge">約8分36秒</span></div>
+          <h2><span class="show-name">1次情報だけ 第17回</span>米国の消費者物価 2026年11月分を原文で読む</h2>
+          <p class="desc">米国労働統計局『Consumer Price Index - November 2026』（2026年12月10日発表）を推移中心に読みます。10分版。締めは考える練習つき。</p>
+        </div>
+      </div>
+      <div class="player"><p class="audio-note">音声はポッドキャストアプリで聞けます（AntennaPod／Apple PodcastsにRSSアドレスを追加）。RSS: <a href="https://muse.ai/podcasts/feed/1411108495416892/a1bc8427-4039-472c-b777-c82126447737">https://muse.ai/podcasts/feed/1411108495416892/a1bc8427-4039-472c-b777-c82126447737</a></p>お使いのブラウザは音声再生に対応していません。</audio></div>
+      <div class="card-foot"><span>出典：BLS 公式発表</span><span class="playing-ind"><span class="eq"><i></i><i></i><i></i></span>再生中</span></div>
+    </article>
+
+    <!-- 第16回 -->
+    <article class="card" data-frame="5" data-title="1次情報だけ 第16回 日本の企業物価 2026年11月分を原文で読む">
+      <div class="card-top">
+        <div class="ep-no"><div class="num">16</div><div class="label">第16回</div></div>
+        <div class="ep-main">
+          <div class="badges"><span class="badge frame">5分枠</span><span class="badge area">日本</span><span class="badge">約6分25秒</span></div>
+          <h2><span class="show-name">1次情報だけ 第16回</span>日本の企業物価 2026年11月分を原文で読む</h2>
+          <p class="desc">日本銀行『企業物価指数（2026年11月速報）』（2026年12月10日発表）を推移中心に読みます。5分版。締めは考える練習つき。</p>
+        </div>
+      </div>
+      <div class="player"><p class="audio-note">音声はポッドキャストアプリで聞けます（AntennaPod／Apple PodcastsにRSSアドレスを追加）。RSS: <a href="https://muse.ai/podcasts/feed/1411108495416892/a1bc8427-4039-472c-b777-c82126447737">https://muse.ai/podcasts/feed/1411108495416892/a1bc8427-4039-472c-b777-c82126447737</a></p>お使いのブラウザは音声再生に対応していません。</audio></div>
+      <div class="card-foot"><span>出典：日本銀行 公式発表</span><span class="playing-ind"><span class="eq"><i></i><i></i><i></i></span>再生中</span></div>
+    </article>
+
+    <!-- 第15回 -->
+    <article class="card" data-frame="15" data-title="1次情報だけ 第15回 メキシコの消費者物価 2026年11月分を原文で読む">
+      <div class="card-top">
+        <div class="ep-no"><div class="num">15</div><div class="label">第15回</div></div>
+        <div class="ep-main">
+          <div class="badges"><span class="badge frame">15分枠</span><span class="badge area">メキシコ</span><span class="badge">約12分10秒</span></div>
+          <h2><span class="show-name">1次情報だけ 第15回</span>メキシコの消費者物価 2026年11月分を原文で読む</h2>
+          <p class="desc">INEGI『消費者物価指数（INPC）』（2026年12月9日発表）を推移中心に読む。消費者物価は前年同月比+3.88%、コア指数は+3.65%。締めは考える練習つき。</p>
+        </div>
+      </div>
+      <div class="player"><p class="audio-note">音声はポッドキャストアプリで聞けます（AntennaPod／Apple PodcastsにRSSアドレスを追加）。RSS: <a href="https://muse.ai/podcasts/feed/1411108495416892/a1bc8427-4039-472c-b777-c82126447737">https://muse.ai/podcasts/feed/1411108495416892/a1bc8427-4039-472c-b777-c82126447737</a></p>お使いのブラウザは音声再生に対応していません。</audio></div>
+      <div class="card-foot"><span>出典：INEGI 公式発表</span><span class="playing-ind"><span class="eq"><i></i><i></i><i></i></span>再生中</span></div>
+    </article>
+
+    <!-- 第14回 -->
+    <article class="card" data-frame="10" data-title="1次情報だけ 第14回 ユーロ圏のGDP 2026年第3四半期を原文で読む">
+      <div class="card-top">
+        <div class="ep-no"><div class="num">14</div><div class="label">第14回</div></div>
+        <div class="ep-main">
+          <div class="badges"><span class="badge frame">10分枠</span><span class="badge area">ユーロ圏</span><span class="badge">約8分15秒</span></div>
+          <h2><span class="show-name">1次情報だけ 第14回</span>ユーロ圏のGDP 2026年第3四半期を原文で読む</h2>
+          <p class="desc">Eurostat『GDP up by 0.4% and employment stable in the euro area』（2026年12月7日発表）を推移中心に読む。ユーロ圏のGDPは前期比+0.4%、雇用は横ばい。締めは考える練習つき。</p>
+        </div>
+      </div>
+      <div class="player"><p class="audio-note">音声はポッドキャストアプリで聞けます（AntennaPod／Apple PodcastsにRSSアドレスを追加）。RSS: <a href="https://muse.ai/podcasts/feed/1411108495416892/a1bc8427-4039-472c-b777-c82126447737">https://muse.ai/podcasts/feed/1411108495416892/a1bc8427-4039-472c-b777-c82126447737</a></p>お使いのブラウザは音声再生に対応していません。</audio></div>
+      <div class="card-foot"><span>出典：Eurostat 公式発表</span><span class="playing-ind"><span class="eq"><i></i><i></i><i></i></span>再生中</span></div>
+    </article>
+
+    <!-- 第13回 -->
+    <article class="card" data-frame="5" data-title="1次情報だけ 第13回 日本のGDP 2026年7-9月期を原文で読む">
+      <div class="card-top">
+        <div class="ep-no"><div class="num">13</div><div class="label">第13回</div></div>
+        <div class="ep-main">
+          <div class="badges"><span class="badge frame">5分枠</span><span class="badge area">日本</span><span class="badge">約6分4秒</span></div>
+          <h2><span class="show-name">1次情報だけ 第13回</span>日本のGDP 2026年7-9月期を原文で読む</h2>
+          <p class="desc">内閣府『2026年7-9月期四半期別GDP速報（2次速報値）』（2026年12月8日発表）を推移中心に読む。実質GDPは前期比-0.2%、年率-0.8%。締めは考える練習つき。</p>
+        </div>
+      </div>
+      <div class="player"><p class="audio-note">音声はポッドキャストアプリで聞けます（AntennaPod／Apple PodcastsにRSSアドレスを追加）。RSS: <a href="https://muse.ai/podcasts/feed/1411108495416892/a1bc8427-4039-472c-b777-c82126447737">https://muse.ai/podcasts/feed/1411108495416892/a1bc8427-4039-472c-b777-c82126447737</a></p>お使いのブラウザは音声再生に対応していません。</audio></div>
+      <div class="card-foot"><span>出典：内閣府 公式発表</span><span class="playing-ind"><span class="eq"><i></i><i></i><i></i></span>再生中</span></div>
+    </article>
+
+    <!-- 第12回 -->
+    <article class="card" data-frame="15" data-title="1次情報だけ 第12回 ドイツの鉱工業生産 2026年10月分を原文で読む">
+      <div class="card-top">
+        <div class="ep-no"><div class="num">12</div><div class="label">第12回</div></div>
+        <div class="ep-main">
+          <div class="badges"><span class="badge frame">15分枠</span><span class="badge area">ドイツ</span><span class="badge">約12分11秒</span></div>
+          <h2><span class="show-name">1次情報だけ 第12回</span>ドイツの鉱工業生産 2026年10月分を原文で読む</h2>
+          <p class="desc">ドイツ連邦統計局（Destatis）『鉱工業生産 2026年10月分』（2026年12月8日発表）と『製造業新規受注 2026年10月分』（2026年12月7日発表）を推移中心に読む。生産は前月比-2.8%、受注は前月比-3.1%。締めは考える練習つき。</p>
+        </div>
+      </div>
+      <div class="player"><p class="audio-note">音声はポッドキャストアプリで聞けます（AntennaPod／Apple PodcastsにRSSアドレスを追加）。RSS: <a href="https://muse.ai/podcasts/feed/1411108495416892/a1bc8427-4039-472c-b777-c82126447737">https://muse.ai/podcasts/feed/1411108495416892/a1bc8427-4039-472c-b777-c82126447737</a></p>お使いのブラウザは音声再生に対応していません。</audio></div>
+      <div class="card-foot"><span>出典：Destatis 公式発表</span><span class="playing-ind"><span class="eq"><i></i><i></i><i></i></span>再生中</span></div>
+    </article>
+
+    <!-- 第11回 -->
+    <article class="card" data-frame="10" data-title="1次情報だけ 第11回 中国の貿易統計 2026年11月分を原文で読む">
+      <div class="card-top">
+        <div class="ep-no"><div class="num">11</div><div class="label">第11回</div></div>
+        <div class="ep-main">
+          <div class="badges"><span class="badge frame">10分枠</span><span class="badge area">中国</span><span class="badge">約8分34秒</span></div>
+          <h2><span class="show-name">1次情報だけ 第11回</span>中国の貿易統計 2026年11月分を原文で読む</h2>
+          <p class="desc">中国海关总署『2026年11月貿易統計』（2026年12月8日発表）を推移中心に読む。輸出入総額4.99兆元（前年同月比+27.8%）、貿易黒字1175.4億ドル。締めは考える練習つき。</p>
+        </div>
+      </div>
+      <div class="player"><p class="audio-note">音声はポッドキャストアプリで聞けます（AntennaPod／Apple PodcastsにRSSアドレスを追加）。RSS: <a href="https://muse.ai/podcasts/feed/1411108495416892/a1bc8427-4039-472c-b777-c82126447737">https://muse.ai/podcasts/feed/1411108495416892/a1bc8427-4039-472c-b777-c82126447737</a></p>お使いのブラウザは音声再生に対応していません。</audio></div>
+      <div class="card-foot"><span>出典：海关总署の発表（新華社報道による）</span><span class="playing-ind"><span class="eq"><i></i><i></i><i></i></span>再生中</span></div>
+    </article>
+
+    <!-- 第10回 -->
+    <article class="card" data-frame="5" data-title="1次情報だけ 第10回 毎月勤労統計調査 2026年10月分を原文で読む">
+      <div class="card-top">
+        <div class="ep-no"><div class="num">10</div><div class="label">第10回</div></div>
+        <div class="ep-main">
+          <div class="badges"><span class="badge frame">5分枠</span><span class="badge area">日本</span><span class="badge">約6分4秒</span></div>
+          <h2><span class="show-name">1次情報だけ 第10回</span>毎月勤労統計調査 2026年10月分を原文で読む</h2>
+          <p class="desc">厚生労働省『毎月勤労統計調査（2026年10月分速報）』（2026年12月8日発表）を推移中心に読む。現金給与総額310,699円（前年同月比+3.6%）、実質賃金+0.9%。締めは考える練習つき。</p>
+        </div>
+      </div>
+      <div class="player"><p class="audio-note">音声はポッドキャストアプリで聞けます（AntennaPod／Apple PodcastsにRSSアドレスを追加）。RSS: <a href="https://muse.ai/podcasts/feed/1411108495416892/a1bc8427-4039-472c-b777-c82126447737">https://muse.ai/podcasts/feed/1411108495416892/a1bc8427-4039-472c-b777-c82126447737</a></p>お使いのブラウザは音声再生に対応していません。</audio></div>
+      <div class="card-foot"><span>出典：厚生労働省 公式発表</span><span class="playing-ind"><span class="eq"><i></i><i></i><i></i></span>再生中</span></div>
+    </article>
+
+    <!-- 第9回 -->
+    <article class="card" data-frame="15" data-title="1次情報だけ 第9回 カナダの雇用統計 2026年11月分を原文で読む">
+      <div class="card-top">
+        <div class="ep-no"><div class="num">9</div><div class="label">第9回</div></div>
+        <div class="ep-main">
+          <div class="badges"><span class="badge frame">15分枠</span><span class="badge area">カナダ</span><span class="badge">約12分35秒</span></div>
+          <h2><span class="show-name">1次情報だけ 第9回</span>カナダの雇用統計 2026年11月分を原文で読む</h2>
+          <p class="desc">カナダ統計局『Labour Force Survey, November 2026』（2026年12月4日発表）を推移中心に読む。就業者+24,000人、失業率6.4%、参加率64.7%。締めは考える練習つき。</p>
+        </div>
+      </div>
+      <div class="player"><p class="audio-note">音声はポッドキャストアプリで聞けます（AntennaPod／Apple PodcastsにRSSアドレスを追加）。RSS: <a href="https://muse.ai/podcasts/feed/1411108495416892/a1bc8427-4039-472c-b777-c82126447737">https://muse.ai/podcasts/feed/1411108495416892/a1bc8427-4039-472c-b777-c82126447737</a></p>お使いのブラウザは音声再生に対応していません。</audio></div>
+      <div class="card-foot"><span>出典：カナダ統計局 公式発表</span><span class="playing-ind"><span class="eq"><i></i><i></i><i></i></span>再生中</span></div>
+    </article>
+
+    <!-- 第8回 -->
+    <article class="card" data-frame="10" data-title="1次情報だけ 第8回 ユーロ圏の物価上昇率 2026年11月分を原文で読む">
+      <div class="card-top">
+        <div class="ep-no"><div class="num">8</div><div class="label">第8回</div></div>
+        <div class="ep-main">
+          <div class="badges"><span class="badge frame">10分枠</span><span class="badge area">ユーロ圏</span><span class="badge">約8分22秒</span></div>
+          <h2><span class="show-name">1次情報だけ 第8回</span>ユーロ圏の物価上昇率 2026年11月分を原文で読む</h2>
+          <p class="desc">Eurostat『Euro area annual inflation down to 3.7%』（2026年12月1日発表、2026年11月分速報値）を推移中心に読む。総合HICP 3.7%、エネルギー18.1%、コア2.4%。締めは考える練習つき。</p>
+        </div>
+      </div>
+      <div class="player"><p class="audio-note">音声はポッドキャストアプリで聞けます（AntennaPod／Apple PodcastsにRSSアドレスを追加）。RSS: <a href="https://muse.ai/podcasts/feed/1411108495416892/a1bc8427-4039-472c-b777-c82126447737">https://muse.ai/podcasts/feed/1411108495416892/a1bc8427-4039-472c-b777-c82126447737</a></p>お使いのブラウザは音声再生に対応していません。</audio></div>
+      <div class="card-foot"><span>出典：Eurostat 公式発表</span><span class="playing-ind"><span class="eq"><i></i><i></i><i></i></span>再生中</span></div>
+    </article>
+
+    <!-- 第7回 -->
+    <article class="card" data-frame="5" data-title="1次情報だけ 第7回 景気動向指数 2026年10月分を原文で読む">
+      <div class="card-top">
+        <div class="ep-no"><div class="num">7</div><div class="label">第7回</div></div>
+        <div class="ep-main">
+          <div class="badges"><span class="badge frame">5分枠</span><span class="badge area">日本</span><span class="badge">約6分19秒</span></div>
+          <h2><span class="show-name">1次情報だけ 第7回</span>景気動向指数 2026年10月分を原文で読む</h2>
+          <p class="desc">内閣府『景気動向指数（2026年10月分速報）』（2026年12月7日発表）を推移中心に読む。CI一致指数119.2、基調判断「改善を示している」。締めは考える練習つき。</p>
+        </div>
+      </div>
+      <div class="player"><p class="audio-note">音声はポッドキャストアプリで聞けます（AntennaPod／Apple PodcastsにRSSアドレスを追加）。RSS: <a href="https://muse.ai/podcasts/feed/1411108495416892/a1bc8427-4039-472c-b777-c82126447737">https://muse.ai/podcasts/feed/1411108495416892/a1bc8427-4039-472c-b777-c82126447737</a></p>お使いのブラウザは音声再生に対応していません。</audio></div>
+      <div class="card-foot"><span>出典：内閣府 公式発表</span><span class="playing-ind"><span class="eq"><i></i><i></i><i></i></span>再生中</span></div>
+    </article>
+
+    <!-- 第6回 -->
+    <article class="card" data-frame="15" data-title="1次情報だけ 第6回 オーストラリアの雇用統計を原文で読む">
+      <div class="card-top">
+        <div class="ep-no"><div class="num">6</div><div class="label">第6回</div></div>
+        <div class="ep-main">
+          <div class="badges"><span class="badge frame">15分枠</span><span class="badge area">オーストラリア</span><span class="badge">約12分16秒</span></div>
+          <h2><span class="show-name">1次情報だけ 第6回</span>オーストラリアの雇用統計を原文で読む</h2>
+          <p class="desc">オーストラリア統計局（ABS）『Labour Force, Australia, October 2026』（2026年11月19日発表）を推移中心に読みます。締めは考える練習つき。</p>
+        </div>
+      </div>
+      <div class="player"><p class="audio-note">音声はポッドキャストアプリで聞けます（AntennaPod／Apple PodcastsにRSSアドレスを追加）。RSS: <a href="https://muse.ai/podcasts/feed/1411108495416892/a1bc8427-4039-472c-b777-c82126447737">https://muse.ai/podcasts/feed/1411108495416892/a1bc8427-4039-472c-b777-c82126447737</a></p>お使いのブラウザは音声再生に対応していません。</audio></div>
+      <div class="card-foot"><span>出典：ABS 公式発表</span><span class="playing-ind"><span class="eq"><i></i><i></i><i></i></span>再生中</span></div>
+    </article>
+
+    <!-- 第5回 -->
+    <article class="card" data-frame="10" data-title="1次情報だけ 第5回 中国の製造業PMI 2026年11月分を原文で読む">
+      <div class="card-top">
+        <div class="ep-no"><div class="num">5</div><div class="label">第5回</div></div>
+        <div class="ep-main">
+          <div class="badges"><span class="badge frame">10分枠</span><span class="badge area">中国</span><span class="badge">約8分30秒</span></div>
+          <h2><span class="show-name">1次情報だけ 第5回</span>中国の製造業PMI 2026年11月分を原文で読む</h2>
+          <p class="desc">中国国家統計局『2026年11月中国采购经理指数运行情况』（2026年11月30日発表）を推移中心に読みます。締めは考える練習つき。</p>
+        </div>
+      </div>
+      <div class="player"><p class="audio-note">音声はポッドキャストアプリで聞けます（AntennaPod／Apple PodcastsにRSSアドレスを追加）。RSS: <a href="https://muse.ai/podcasts/feed/1411108495416892/a1bc8427-4039-472c-b777-c82126447737">https://muse.ai/podcasts/feed/1411108495416892/a1bc8427-4039-472c-b777-c82126447737</a></p>お使いのブラウザは音声再生に対応していません。</audio></div>
+      <div class="card-foot"><span>出典：中国国家統計局 公式発表</span><span class="playing-ind"><span class="eq"><i></i><i></i><i></i></span>再生中</span></div>
+    </article>
+
+    <!-- 第4回 -->
+    <article class="card" data-frame="5" data-title="1次情報だけ 第4回 有効求人倍率 2026年10月分を原文で読む">
+      <div class="card-top">
+        <div class="ep-no"><div class="num">4</div><div class="label">第4回</div></div>
+        <div class="ep-main">
+          <div class="badges"><span class="badge frame">5分枠</span><span class="badge area">日本</span><span class="badge">約5分</span></div>
+          <h2><span class="show-name">1次情報だけ 第4回</span>有効求人倍率 2026年10月分を原文で読む</h2>
+          <p class="desc">厚生労働省『一般職業紹介状況（令和8年10月分）』（2026年12月1日発表）を推移中心に読みます。締めは考える練習つき。</p>
+        </div>
+      </div>
+      <div class="player"><p class="audio-note">音声はポッドキャストアプリで聞けます（AntennaPod／Apple PodcastsにRSSアドレスを追加）。RSS: <a href="https://muse.ai/podcasts/feed/1411108495416892/a1bc8427-4039-472c-b777-c82126447737">https://muse.ai/podcasts/feed/1411108495416892/a1bc8427-4039-472c-b777-c82126447737</a></p>お使いのブラウザは音声再生に対応していません。</audio></div>
+      <div class="card-foot"><span>出典：厚生労働省 公式発表</span><span class="playing-ind"><span class="eq"><i></i><i></i><i></i></span>再生中</span></div>
+    </article>
+
+    <!-- 第3回 -->
+    <article class="card" data-frame="15" data-title="1次情報だけ 第3回 イギリスの雇用統計を原文で読む">
+      <div class="card-top">
+        <div class="ep-no"><div class="num">3</div><div class="label">第3回</div></div>
+        <div class="ep-main">
+          <div class="badges"><span class="badge frame">15分枠</span><span class="badge area">イギリス</span><span class="badge">約12分28秒</span></div>
+          <h2><span class="show-name">1次情報だけ 第3回</span>イギリスの雇用統計を原文で読む</h2>
+          <p class="desc">英国国家統計局（ONS）『Labour market overview, UK: November 2026』（2026年11月17日発表）を推移中心に読みます。締めは考える練習つき。</p>
+        </div>
+      </div>
+      <div class="player"><p class="audio-note">音声はポッドキャストアプリで聞けます（AntennaPod／Apple PodcastsにRSSアドレスを追加）。RSS: <a href="https://muse.ai/podcasts/feed/1411108495416892/a1bc8427-4039-472c-b777-c82126447737">https://muse.ai/podcasts/feed/1411108495416892/a1bc8427-4039-472c-b777-c82126447737</a></p>お使いのブラウザは音声再生に対応していません。</audio></div>
+      <div class="card-foot"><span>出典：ONS 公式発表</span><span class="playing-ind"><span class="eq"><i></i><i></i><i></i></span>再生中</span></div>
+    </article>
+
+    <!-- 第2回 -->
+    <article class="card" data-frame="10" data-title="1次情報だけ 第2回 米国の雇用統計 2026年11月分を原文で読む">
+      <div class="card-top">
+        <div class="ep-no"><div class="num">2</div><div class="label">第2回</div></div>
+        <div class="ep-main">
+          <div class="badges"><span class="badge frame">10分枠</span><span class="badge area">米国</span><span class="badge">約8分36秒</span></div>
+          <h2><span class="show-name">1次情報だけ 第2回</span>米国の雇用統計 2026年11月分を原文で読む</h2>
+          <p class="desc">米国労働統計局（BLS）『THE EMPLOYMENT SITUATION — NOVEMBER 2026』（2026年12月4日発表）を推移中心に読みます。締めは考える練習つき。</p>
+        </div>
+      </div>
+      <div class="player"><p class="audio-note">音声はポッドキャストアプリで聞けます（AntennaPod／Apple PodcastsにRSSアドレスを追加）。RSS: <a href="https://muse.ai/podcasts/feed/1411108495416892/a1bc8427-4039-472c-b777-c82126447737">https://muse.ai/podcasts/feed/1411108495416892/a1bc8427-4039-472c-b777-c82126447737</a></p>お使いのブラウザは音声再生に対応していません。</audio></div>
+      <div class="card-foot"><span>出典：BLS 公式発表</span><span class="playing-ind"><span class="eq"><i></i><i></i><i></i></span>再生中</span></div>
+    </article>
+
+    <!-- 第1回 -->
+    <article class="card" data-frame="5" data-title="1次情報だけ 第1回 労働力調査 2026年10月分を原文で読む">
+      <div class="card-top">
+        <div class="ep-no"><div class="num">1</div><div class="label">第1回</div></div>
+        <div class="ep-main">
+          <div class="badges"><span class="badge frame">5分枠</span><span class="badge area">日本</span><span class="badge">約5分20秒</span></div>
+          <h2><span class="show-name">1次情報だけ 第1回</span>労働力調査 2026年10月分を原文で読む</h2>
+          <p class="desc">総務省統計局『労働力調査（基本集計）2026年10月分 結果の概要』（2026年12月1日公表）を、数字の量を絞って推移中心に読みます。締めは考える練習つき。</p>
+        </div>
+      </div>
+      <div class="player"><p class="audio-note">音声はポッドキャストアプリで聞けます（AntennaPod／Apple PodcastsにRSSアドレスを追加）。RSS: <a href="https://muse.ai/podcasts/feed/1411108495416892/a1bc8427-4039-472c-b777-c82126447737">https://muse.ai/podcasts/feed/1411108495416892/a1bc8427-4039-472c-b777-c82126447737</a></p>お使いのブラウザは音声再生に対応していません。</audio></div>
+      <div class="card-foot"><span>出典：総務省統計局 公式PDF</span><span class="playing-ind"><span class="eq"><i></i><i></i><i></i></span>再生中</span></div>
+    </article>
+
+    <!-- 第0回 -->
+    <article class="card" data-frame="0" data-title="1次情報だけ 第0回 ニュースで見たあの数字、出典どこ？">
+      <div class="card-top">
+        <div class="ep-no"><div class="num">0</div><div class="label">第0回</div></div>
+        <div class="ep-main">
+          <div class="badges"><span class="badge frame">番組紹介</span><span class="badge area">はじめに</span><span class="badge">約5分</span></div>
+          <h2><span class="show-name">1次情報だけ 第0回</span>ニュースで見たあの数字、出典どこ？</h2>
+          <p class="desc">一次情報だけを根拠にする番組の始め方として、一次資料への直接アクセス、ニュースから出典を遡る方法、複数ソースのクロスチェックなどを紹介します。</p>
+        </div>
+      </div>
+      <div class="player"><p class="audio-note">音声はポッドキャストアプリで聞けます（AntennaPod／Apple PodcastsにRSSアドレスを追加）。RSS: <a href="https://muse.ai/podcasts/feed/1411108495416892/a1bc8427-4039-472c-b777-c82126447737">https://muse.ai/podcasts/feed/1411108495416892/a1bc8427-4039-472c-b777-c82126447737</a></p>お使いのブラウザは音声再生に対応していません。</audio></div>
+      <div class="card-foot"><span>まずはこちらから</span><span class="playing-ind"><span class="eq"><i></i><i></i><i></i></span>再生中</span></div>
+    </article>
+
+    <div class="empty" id="empty">該当するエピソードはありません。</div>
+  </main>
+
+  <div class="howto">
+    <h3>聞き方</h3>
+    <p>聞きたい回の再生ボタンを押すだけです。同時に2本は再生されません。時間がない日は5分枠、じっくり聞きたい日は15分枠がおすすめです。「考える練習」の答え合わせは、次の回の冒頭に入っています。</p>
+  </div>
+
+  <footer>
+    <p>番組『1次情報だけ』 — 一次資料そのものを読むポッドキャスト。5分＝日本、10分＝日本と関係の深い外国、15分＝関係の薄い国も含めた3本構成です。<br>
+    RSSフィード：<a href="https://muse.ai/podcasts/feed/1411108495416892/a1bc8427-4039-472c-b777-c82126447737" target="_blank" rel="noopener">https://muse.ai/podcasts/feed/1411108495416892/a1bc8427-4039-472c-b777-c82126447737</a><br>
+    ポッドキャストアプリにこのURLを登録すると、追加された回を受け取れます。毎日朝に自動更新中です。</p>
+  </footer>
+</div>
+
+<script>
+(function(){
+  var cards = Array.prototype.slice.call(document.querySelectorAll('.card'));
+  var audios = Array.prototype.slice.call(document.querySelectorAll('audio'));
+  var nowBar = document.getElementById('nowBar');
+  var nowTitle = document.getElementById('nowTitle');
+  var nowStop = document.getElementById('nowStop');
+  var currentAudio = null;
+
+  function clearPlaying(){
+    cards.forEach(function(c){ c.classList.remove('playing'); });
+    nowBar.classList.remove('show');
+    currentAudio = null;
+  }
+  function showError(audio, card){
+    if(!card) return;
+    var box = card.querySelector('.player');
+    if(!box) return;
+    var err = box.querySelector('.load-err');
+    if(!err){
+      err = document.createElement('p');
+      err.className = 'load-err';
+      err.textContent = '音声を読み込めませんでした。通信環境を確認して、ページを再読み込みしてもう一度お試しください。';
+      box.appendChild(err);
+    }
+    err.classList.add('show');
+  }
+  function hideError(card){
+    if(!card) return;
+    var err = card.querySelector('.load-err');
+    if(err) err.classList.remove('show');
+  }
+  audios.forEach(function(audio){
+    var card = audio.closest('.card');
+    audio.addEventListener('play', function(){
+      audios.forEach(function(a){ if(a!==audio && !a.paused){ a.pause(); } });
+    });
+    audio.addEventListener('playing', function(){
+      cards.forEach(function(c){ c.classList.remove('playing'); });
+      if(card){ card.classList.add('playing'); hideError(card); }
+      currentAudio = audio;
+      nowTitle.textContent = card ? card.getAttribute('data-title') : '再生中';
+      nowBar.classList.add('show');
+    });
+    audio.addEventListener('error', function(){
+      if(card) card.classList.remove('playing');
+      if(currentAudio===audio) clearPlaying();
+      showError(audio, card);
+    }, true);
+    audio.addEventListener('pause', function(){
+      if(currentAudio===audio && audio.paused && !audio.ended){
+        // keep bar visible but remove playing highlight if paused manually? keep highlight for resume clarity, only clear on ended
+      }
+    });
+    audio.addEventListener('ended', function(){
+      if(card) card.classList.remove('playing');
+      if(currentAudio===audio) clearPlaying();
+    });
+  });
+  nowStop.addEventListener('click', function(){
+    if(currentAudio){ currentAudio.pause(); currentAudio.currentTime = 0; }
+    clearPlaying();
+  });
+
+  // Filters
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var countLine = document.getElementById('countLine');
+  var empty = document.getElementById('empty');
+  var labels = { all:'全46本を表示中 ・ 新しい順', '5':'5分枠 ・ 15本を表示中', '10':'10分枠 ・ 15本を表示中', '15':'15分枠 ・ 15本を表示中', '0':'第0回 ・ 番組紹介を表示中' };
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      var f = chip.getAttribute('data-filter');
+      var visible = 0;
+      cards.forEach(function(card){
+        var show = (f==='all' || card.getAttribute('data-frame')===f);
+        card.style.display = show ? '' : 'none';
+        if(show) visible++;
+      });
+      empty.classList.toggle('show', visible===0);
+      countLine.textContent = labels[f] || (visible + '本を表示中');
+    });
+  });
+})();
+</script>
+<p style="max-width:780px;margin:12px auto;padding:0 18px;font-family:sans-serif"><a href="../">← 今日の原文（読める版）</a></p></body>
+</html>
