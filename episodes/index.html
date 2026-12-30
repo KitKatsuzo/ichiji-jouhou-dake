@@ -87,6 +87,34 @@
     border:1px solid var(--line);background:var(--surface);padding:9px 13px;border-radius:999px;
   }
   .dot{width:7px;height:7px;border-radius:50%;background:#2e9e5b;display:inline-block}
+  .today-banner{
+    margin-top:18px;background:var(--accent);color:#fff;border-radius:16px;
+    padding:16px 18px;display:flex;gap:14px;align-items:center;flex-wrap:wrap;
+    box-shadow:var(--shadow);
+  }
+  @media (prefers-color-scheme: dark){ .today-banner{color:#fff} }
+  .today-banner .new-pill{
+    background:#fff;color:var(--accent);font-weight:900;font-size:12px;letter-spacing:.14em;
+    padding:5px 10px;border-radius:999px;flex-shrink:0;
+  }
+  .today-banner .tb-main{flex:1;min-width:200px;line-height:1.4}
+  .today-banner .tb-date{font-family:"Noto Serif JP",serif;font-weight:900;font-size:20px}
+  .today-banner .tb-sub{font-size:13.5px;opacity:.92;margin-top:2px}
+  .today-banner .tb-links{display:flex;gap:8px;flex-wrap:wrap}
+  .today-banner .tb-links a{
+    color:#fff;text-decoration:none;font-size:13px;font-weight:700;
+    border:1.5px solid rgba(255,255,255,.65);border-radius:999px;padding:7px 12px;min-height:36px;
+    display:inline-flex;align-items:center;
+  }
+  .today-banner .tb-links a:hover,.today-banner .tb-links a:focus-visible{background:rgba(255,255,255,.16)}
+  .list-heading{
+    display:flex;align-items:center;gap:12px;margin-top:10px;
+    font-size:13px;font-weight:700;color:var(--ink-2);
+  }
+  .list-heading::before,.list-heading::after{content:"";flex:1;height:1px;background:var(--line)}
+  .badge.new{background:var(--accent);color:#fff;letter-spacing:.06em}
+  .card.today{border-color:var(--accent);box-shadow:0 0 0 1.5px var(--accent), var(--shadow)}
+  .card.today .ep-no .num{color:var(--accent)}
 
   /* Now playing bar */
   .now-bar{
@@ -192,7 +220,19 @@
         <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4 4.4v3.1c7.2 0 12.5 5.3 12.5 12.5h3.1C19.6 11.4 12.6 4.4 4 4.4zm0 6.2v3.1a6.3 6.3 0 0 1 6.3 6.3h3.1c0-5.2-4.2-9.4-9.4-9.4zM6.2 15a2.4 2.4 0 1 0 0 4.8 2.4 2.4 0 0 0 0-4.8z"/></svg>
         RSSフィードを開く
       </a>
-      <span class="update-note"><span class="dot"></span>毎日朝に自動更新中です。最新は2026年12月27日の第49〜51回</span>
+      <span class="update-note"><span class="dot"></span>毎日朝に自動更新中です</span>
+    </div>
+    <div class="today-banner" aria-label="本日の更新">
+      <span class="new-pill">NEW</span>
+      <div class="tb-main">
+        <div class="tb-date">2026年12月30日（水）更新</div>
+        <div class="tb-sub">今日の3回（第58〜60回）を追加しました。下の一覧で「2026年12月30日 NEW」と表示しています。</div>
+      </div>
+      <nav class="tb-links" aria-label="今日の回へ移動">
+        <a href="#ep58">第58回 日本</a>
+        <a href="#ep59">第59回 韓国</a>
+        <a href="#ep60">第60回 ブラジル</a>
+      </nav>
     </div>
   </header>
 
@@ -207,16 +247,144 @@
   <section class="filters" aria-label="長さで絞り込む">
     <p>聞きたい長さで選ぶ</p>
     <div class="chips" role="group" aria-label="絞り込み">
-      <button class="chip" type="button" data-filter="all" aria-pressed="true">すべて（52本）</button>
+      <button class="chip" type="button" data-filter="all" aria-pressed="true">すべて（61本）</button>
       <button class="chip" type="button" data-filter="5" aria-pressed="false">5分枠 ・ 日本</button>
       <button class="chip" type="button" data-filter="10" aria-pressed="false">10分枠 ・ 関係の深い外国</button>
       <button class="chip" type="button" data-filter="15" aria-pressed="false">15分枠 ・ 世界</button>
       <button class="chip" type="button" data-filter="0" aria-pressed="false">第0回 ・ 番組紹介</button>
     </div>
-    <div class="count-line" id="countLine">全52本を表示中 ・ 新しい順</div>
+    <div class="count-line" id="countLine">全61本を表示中 ・ 新しい順</div>
   </section>
 
   <main class="list" id="list">
+
+    <!-- 第60回（2026年12月30日更新） -->
+    <article class="card today" id="ep60" data-frame="15" data-title="1次情報だけ 第60回 ブラジルの失業率 2026年9〜11月を原文で読む">
+      <div class="card-top">
+        <div class="ep-no"><div class="num">60</div><div class="label">第60回</div></div>
+        <div class="ep-main">
+          <div class="badges"><span class="badge new">2026年12月30日 NEW</span><span class="badge frame">15分枠</span><span class="badge area">ブラジル</span><span class="badge">14分31秒</span></div>
+          <h2><span class="show-name">1次情報だけ 第60回</span>ブラジルの失業率 2026年9〜11月を原文で読む</h2>
+          <p class="desc">IBGE継続全国家計標本調査（2026年9〜11月期）を原文で読む。失業率5.0%の最低記録と、前年比では安定・季節性・インフォーマル37.4%という内訳。</p>
+        </div>
+      </div>
+      <div class="player"><p class="audio-note">音声はポッドキャストアプリで聞けます（AntennaPod／Apple PodcastsにRSSアドレスを追加）。RSS: <a href="https://muse.ai/podcasts/feed/1411108495416892/a1bc8427-4039-472c-b777-c82126447737">https://muse.ai/podcasts/feed/1411108495416892/a1bc8427-4039-472c-b777-c82126447737</a></p>お使いのブラウザは音声再生に対応していません。</audio></div>
+      <div class="card-foot"><span class="src">出典：ブラジル地理統計院（IBGE）2026年12月29日発表（公式英語版）<br><a href="https://agenciadenoticias.ibge.gov.br/en/agencia-news/2184-news-agency/news/49202-unemployment-drops-to-5-0-in-quarter-ending-in-november-the-lowest-rate-in-time-series" target="_blank" rel="noopener">https://agenciadenoticias.ibge.gov.br/en/agencia-news/2184-news-agency/news/49202-unemployment-drops-to-5-0-in-quarter-ending-in-november-the-lowest-rate-in-time-series</a></span><span class="playing-ind"><span class="eq"><i></i><i></i><i></i></span>再生中</span></div>
+    </article>
+
+    <!-- 第59回（2026年12月30日更新） -->
+    <article class="card today" id="ep59" data-frame="10" data-title="1次情報だけ 第59回 韓国の企業景況感 2026年12月を原文で読む">
+      <div class="card-top">
+        <div class="ep-no"><div class="num">59</div><div class="label">第59回</div></div>
+        <div class="ep-main">
+          <div class="badges"><span class="badge new">2026年12月30日 NEW</span><span class="badge frame">10分枠</span><span class="badge area">韓国</span><span class="badge">9分36秒</span></div>
+          <h2><span class="show-name">1次情報だけ 第59回</span>韓国の企業景況感 2026年12月を原文で読む</h2>
+          <p class="desc">韓国銀行の企業景気調査と経済心理指数を原文で読む。水準は長期平均超えなのに方向は下向き。</p>
+        </div>
+      </div>
+      <div class="player"><p class="audio-note">音声はポッドキャストアプリで聞けます（AntennaPod／Apple PodcastsにRSSアドレスを追加）。RSS: <a href="https://muse.ai/podcasts/feed/1411108495416892/a1bc8427-4039-472c-b777-c82126447737">https://muse.ai/podcasts/feed/1411108495416892/a1bc8427-4039-472c-b777-c82126447737</a></p>お使いのブラウザは音声再生に対応していません。</audio></div>
+      <div class="card-foot"><span class="src">出典：韓国銀行 2026年12月29日発表（韓国語・英語原文）<br><a href="https://www.bok.or.kr/eng/bbs/E0000634/view.do?nttId=11068255" target="_blank" rel="noopener">https://www.bok.or.kr/eng/bbs/E0000634/view.do?nttId=11068255</a></span><span class="playing-ind"><span class="eq"><i></i><i></i><i></i></span>再生中</span></div>
+    </article>
+
+    <!-- 第58回（2026年12月30日更新） -->
+    <article class="card today" id="ep58" data-frame="5" data-title="1次情報だけ 第58回 日銀の主な意見 2026年12月会合を原文で読む">
+      <div class="card-top">
+        <div class="ep-no"><div class="num">58</div><div class="label">第58回</div></div>
+        <div class="ep-main">
+          <div class="badges"><span class="badge new">2026年12月30日 NEW</span><span class="badge frame">5分枠</span><span class="badge area">日本</span><span class="badge">5分18秒</span></div>
+          <h2><span class="show-name">1次情報だけ 第58回</span>日銀の主な意見 2026年12月会合を原文で読む</h2>
+          <p class="desc">日本銀行「金融政策決定会合における主な意見」を原文で読む。利上げ継続の見出しと据え置き意見・消費の弱さ・利下げ言及までの幅。</p>
+        </div>
+      </div>
+      <div class="player"><p class="audio-note">音声はポッドキャストアプリで聞けます（AntennaPod／Apple PodcastsにRSSアドレスを追加）。RSS: <a href="https://muse.ai/podcasts/feed/1411108495416892/a1bc8427-4039-472c-b777-c82126447737">https://muse.ai/podcasts/feed/1411108495416892/a1bc8427-4039-472c-b777-c82126447737</a></p>お使いのブラウザは音声再生に対応していません。</audio></div>
+      <div class="card-foot"><span class="src">出典：日本銀行 2026年12月28日公表<br><a href="https://www.boj.or.jp/mopo/mpmsche_minu/opinion_2026/opi261218.pdf" target="_blank" rel="noopener">https://www.boj.or.jp/mopo/mpmsche_minu/opinion_2026/opi261218.pdf</a></span><span class="playing-ind"><span class="eq"><i></i><i></i><i></i></span>再生中</span></div>
+    </article>
+
+    <div class="list-heading" id="pastHeading"><span>これ以前の回（第57回まで）</span></div>
+
+    <!-- 第57回（2026年12月29日更新） -->
+    <article class="card" data-frame="15" data-title="1次情報だけ 第57回 メキシコの商品貿易収支 2026年11月分を原文で読む">
+      <div class="card-top">
+        <div class="ep-no"><div class="num">57</div><div class="label">第57回</div></div>
+        <div class="ep-main">
+          <div class="badges"><span class="badge frame">15分枠</span><span class="badge area">メキシコ</span><span class="badge">15分30秒</span></div>
+          <h2><span class="show-name">1次情報だけ 第57回</span>メキシコの商品貿易収支 2026年11月分を原文で読む</h2>
+          <p class="desc">原数値の黒字拡大と季節調整の黒字縮小、米国向けと電気・電子機器への偏りを原文で読む。</p>
+        </div>
+      </div>
+      <div class="player"><p class="audio-note">音声はポッドキャストアプリで聞けます（AntennaPod／Apple PodcastsにRSSアドレスを追加）。RSS: <a href="https://muse.ai/podcasts/feed/1411108495416892/a1bc8427-4039-472c-b777-c82126447737">https://muse.ai/podcasts/feed/1411108495416892/a1bc8427-4039-472c-b777-c82126447737</a></p>お使いのブラウザは音声再生に対応していません。</audio></div>
+      <div class="card-foot"><span class="src">出典：INEGI「Balanza Comercial de Mercancías de México」2026年11月分、2026年12月23日発表（スペイン語原文・速報値）<br><a href="https://www.inegi.org.mx/contenidos/saladeprensa/boletines/2026/comext_o/balcom_o2026_12.pdf" target="_blank" rel="noopener">https://www.inegi.org.mx/contenidos/saladeprensa/boletines/2026/comext_o/balcom_o2026_12.pdf</a></span><span class="playing-ind"><span class="eq"><i></i><i></i><i></i></span>再生中</span></div>
+    </article>
+
+    <!-- 第56回（2026年12月29日更新） -->
+    <article class="card" data-frame="10" data-title="1次情報だけ 第56回 米国の財貿易と在庫 2026年11月分速報を原文で読む">
+      <div class="card-top">
+        <div class="ep-no"><div class="num">56</div><div class="label">第56回</div></div>
+        <div class="ep-main">
+          <div class="badges"><span class="badge frame">10分枠</span><span class="badge area">米国</span><span class="badge">9分50秒</span></div>
+          <h2><span class="show-name">1次情報だけ 第56回</span>米国の財貿易と在庫 2026年11月分速報を原文で読む</h2>
+          <p class="desc">財の貿易赤字拡大の中心は資本財輸入、在庫の月次変化は誤差の範囲という原文の判断を読む。</p>
+        </div>
+      </div>
+      <div class="player"><p class="audio-note">音声はポッドキャストアプリで聞けます（AntennaPod／Apple PodcastsにRSSアドレスを追加）。RSS: <a href="https://muse.ai/podcasts/feed/1411108495416892/a1bc8427-4039-472c-b777-c82126447737">https://muse.ai/podcasts/feed/1411108495416892/a1bc8427-4039-472c-b777-c82126447737</a></p>お使いのブラウザは音声再生に対応していません。</audio></div>
+      <div class="card-foot"><span class="src">出典：米国センサス局「Monthly Advance Economic Indicators Report, November 2026」2026年12月28日発表（英語原文）<br><a href="https://www.census.gov/econ/indicators/advance_report.pdf" target="_blank" rel="noopener">https://www.census.gov/econ/indicators/advance_report.pdf</a></span><span class="playing-ind"><span class="eq"><i></i><i></i><i></i></span>再生中</span></div>
+    </article>
+
+    <!-- 第55回（2026年12月29日更新） -->
+    <article class="card" data-frame="5" data-title="1次情報だけ 第55回 鉱工業生産 2026年11月分を原文で読む">
+      <div class="card-top">
+        <div class="ep-no"><div class="num">55</div><div class="label">第55回</div></div>
+        <div class="ep-main">
+          <div class="badges"><span class="badge frame">5分枠</span><span class="badge area">日本</span><span class="badge">5分31秒</span></div>
+          <h2><span class="show-name">1次情報だけ 第55回</span>鉱工業生産 2026年11月分を原文で読む</h2>
+          <p class="desc">生産は前月比プラスでも出荷減・在庫増、基調判断は「生産は一進一退」。</p>
+        </div>
+      </div>
+      <div class="player"><p class="audio-note">音声はポッドキャストアプリで聞けます（AntennaPod／Apple PodcastsにRSSアドレスを追加）。RSS: <a href="https://muse.ai/podcasts/feed/1411108495416892/a1bc8427-4039-472c-b777-c82126447737">https://muse.ai/podcasts/feed/1411108495416892/a1bc8427-4039-472c-b777-c82126447737</a></p>お使いのブラウザは音声再生に対応していません。</audio></div>
+      <div class="card-foot"><span class="src">出典：経済産業省「鉱工業指数 2026年11月分 結果の概要（速報）」2026年12月28日発表<br><a href="https://www.meti.go.jp/statistics/tyo/iip/result-1.html" target="_blank" rel="noopener">https://www.meti.go.jp/statistics/tyo/iip/result-1.html</a></span><span class="playing-ind"><span class="eq"><i></i><i></i><i></i></span>再生中</span></div>
+    </article>
+
+    <!-- 第54回 -->
+    <article class="card" data-frame="15" data-title="1次情報だけ 第54回 イギリスの公共部門財政 2026年11月分を原文で読む">
+      <div class="card-top">
+        <div class="ep-no"><div class="num">54</div><div class="label">第54回</div></div>
+        <div class="ep-main">
+          <div class="badges"><span class="badge frame">15分枠</span><span class="badge area">イギリス</span><span class="badge">14分47秒</span></div>
+          <h2><span class="show-name">1次情報だけ 第54回</span>イギリスの公共部門財政 2026年11月分を原文で読む</h2>
+          <p class="desc">「借入が減った」見出しの裏で、現金は入っていない学生ローンの会計記録59億ポンドが押し下げ、経常赤字・現金調達・債務残高は増えた。</p>
+        </div>
+      </div>
+      <div class="player"><p class="audio-note">音声はポッドキャストアプリで聞けます（AntennaPod／Apple PodcastsにRSSアドレスを追加）。RSS: <a href="https://muse.ai/podcasts/feed/1411108495416892/a1bc8427-4039-472c-b777-c82126447737">https://muse.ai/podcasts/feed/1411108495416892/a1bc8427-4039-472c-b777-c82126447737</a></p>お使いのブラウザは音声再生に対応していません。</audio></div>
+      <div class="card-foot"><span class="src">出典：英国国家統計局（ONS）「Public sector finances, UK: November 2026」2026年12月22日発表<br><a href="https://www.ons.gov.uk/economy/governmentpublicsectorandtaxes/publicsectorfinance/bulletins/publicsectorfinances/latest" target="_blank" rel="noopener">https://www.ons.gov.uk/economy/governmentpublicsectorandtaxes/publicsectorfinance/bulletins/publicsectorfinances/latest</a></span><span class="playing-ind"><span class="eq"><i></i><i></i><i></i></span>再生中</span></div>
+    </article>
+
+    <!-- 第53回（2026年12月28日更新） -->
+    <article class="card" data-frame="10" data-title="1次情報だけ 第53回 中国の工業企業利益 2026年1〜11月を原文で読む">
+      <div class="card-top">
+        <div class="ep-no"><div class="num">53</div><div class="label">第53回</div></div>
+        <div class="ep-main">
+          <div class="badges"><span class="badge frame">10分枠</span><span class="badge area">中国</span><span class="badge">10分33秒</span></div>
+          <h2><span class="show-name">1次情報だけ 第53回</span>中国の工業企業利益 2026年1〜11月を原文で読む</h2>
+          <p class="desc">累計+14.8%の見出しと11月単月+4.9%への鈍化、電子業界1つが押し上げの大半を占める偏りが見える。</p>
+        </div>
+      </div>
+      <div class="player"><p class="audio-note">音声はポッドキャストアプリで聞けます（AntennaPod／Apple PodcastsにRSSアドレスを追加）。RSS: <a href="https://muse.ai/podcasts/feed/1411108495416892/a1bc8427-4039-472c-b777-c82126447737">https://muse.ai/podcasts/feed/1411108495416892/a1bc8427-4039-472c-b777-c82126447737</a></p>お使いのブラウザは音声再生に対応していません。</audio></div>
+      <div class="card-foot"><span class="src">出典：中国国家統計局「2026年1—11月份全国规模以上工业企业利润增长14.8%」2026年12月27日発表<br><a href="https://www.stats.gov.cn/sj/zxfb/202612/t20261227_1966160.html" target="_blank" rel="noopener">https://www.stats.gov.cn/sj/zxfb/202612/t20261227_1966160.html</a></span><span class="playing-ind"><span class="eq"><i></i><i></i><i></i></span>再生中</span></div>
+    </article>
+
+    <!-- 第52回（2026年12月28日更新） -->
+    <article class="card" data-frame="5" data-title="1次情報だけ 第52回 労働力調査 2026年11月分を原文で読む">
+      <div class="card-top">
+        <div class="ep-no"><div class="num">52</div><div class="label">第52回</div></div>
+        <div class="ep-main">
+          <div class="badges"><span class="badge frame">5分枠</span><span class="badge area">日本</span><span class="badge">5分39秒</span></div>
+          <h2><span class="show-name">1次情報だけ 第52回</span>労働力調査 2026年11月分を原文で読む</h2>
+          <p class="desc">前年同月比では就業者増・完全失業者減でも、季節調整値の前月比では就業者減・完全失業者増と向きが逆。正規は37か月ぶりの減少で非正規が増えた。</p>
+        </div>
+      </div>
+      <div class="player"><p class="audio-note">音声はポッドキャストアプリで聞けます（AntennaPod／Apple PodcastsにRSSアドレスを追加）。RSS: <a href="https://muse.ai/podcasts/feed/1411108495416892/a1bc8427-4039-472c-b777-c82126447737">https://muse.ai/podcasts/feed/1411108495416892/a1bc8427-4039-472c-b777-c82126447737</a></p>お使いのブラウザは音声再生に対応していません。</audio></div>
+      <div class="card-foot"><span class="src">出典：総務省統計局「労働力調査（基本集計）2026年（令和8年）11月分 結果の概要」2026年12月25日公表<br><a href="https://www.stat.go.jp/data/roudou/sokuhou/tsuki/pdf/gaiyou.pdf" target="_blank" rel="noopener">https://www.stat.go.jp/data/roudou/sokuhou/tsuki/pdf/gaiyou.pdf</a></span><span class="playing-ind"><span class="eq"><i></i><i></i><i></i></span>再生中</span></div>
+    </article>
 
     <!-- 第51回 -->
     <article class="card" data-frame="15" data-title="1次情報だけ 第51回 ポーランドの小売売上 2026年11月分を原文で読む">
@@ -1029,7 +1197,7 @@
   var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
   var countLine = document.getElementById('countLine');
   var empty = document.getElementById('empty');
-  var labels = { all:'全52本を表示中 ・ 新しい順', '5':'5分枠 ・ 17本を表示中', '10':'10分枠 ・ 17本を表示中', '15':'15分枠 ・ 17本を表示中', '0':'第0回 ・ 番組紹介を表示中' };
+  var labels = { all:'全61本を表示中 ・ 新しい順', '5':'5分枠 ・ 20本を表示中', '10':'10分枠 ・ 20本を表示中', '15':'15分枠 ・ 20本を表示中', '0':'第0回 ・ 番組紹介を表示中' };
   chips.forEach(function(chip){
     chip.addEventListener('click', function(){
       chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
@@ -1042,6 +1210,12 @@
         if(show) visible++;
       });
       empty.classList.toggle('show', visible===0);
+      var pastHeading = document.getElementById('pastHeading');
+      if(pastHeading){
+        var todayVisible = cards.some(function(c){ return c.classList.contains('today') && c.style.display !== 'none'; });
+        var pastVisible = cards.some(function(c){ return !c.classList.contains('today') && c.style.display !== 'none'; });
+        pastHeading.style.display = (todayVisible && pastVisible) ? '' : 'none';
+      }
       countLine.textContent = labels[f] || (visible + '本を表示中');
     });
   });
