@@ -197,14 +197,21 @@ body[data-mode="easy"] .origonly,body[data-mode="points"] .origonly{display:none
 body[data-mode="points"] .askbox{display:none}
 body[data-mode="easy"] .panel-easy{display:block}
 body[data-mode="points"] .panel-points{display:block}
+
+.archbtn{display:block;background:var(--box);border:1.5px solid var(--accent);border-radius:14px;padding:14px 18px;margin-top:10px;color:var(--ink);text-decoration:none;font-weight:700;font-size:1.05rem;line-height:1.5}
+.archbtn small{display:block;font-weight:400;font-size:.9rem;color:var(--sub);margin-top:2px}
+.archday{margin-top:20px}
+.archday h4{font-family:"Hiragino Mincho ProN","Yu Mincho",serif;font-size:1.05rem;margin:0 0 8px;line-height:1.5}
+.archkind{display:block;font-family:"Hiragino Kaku Gothic ProN","Yu Gothic",sans-serif;font-size:.82rem;font-weight:400;color:var(--sub)}
+.archday .minitoc{margin-top:0}
 </style>
 </head><body data-mode="original"><script>try{var m=localStorage.getItem('ichiji-mode');if(m==='easy'||m==='points'){document.body.setAttribute('data-mode',m);}}catch(e){}</script><main id="top">
 <section id="list">
 <div class="updatebar"><span class="newbadge">NEW</span><p class="updatedate">2027年1月1日（金）更新<span>｜今日の3回</span></p><p class="updatesub">本日公開：第64回 日本・第65回 中国・第66回 南アフリカ</p></div>
 <header><p class="kicker">清水ロッジ運営グループ・経済レポート勉強　今日のお題（2027年1月1日）</p>
 <h1 class="site">解説の前に、資料の数字を。</h1>
-<p class="intro">『1次情報だけ』の今日の3資料。解説や台本ではなく、発表元の資料そのものをこのページに掲載しています。有効求人倍率は<b>日本語の原文抜粋</b>、中国と南アフリカは<b>日本語訳</b>です。音声で聞く場合はポッドキャストアプリに追加してください（初回だけ数分・手順は3資料のカードの下）。まず「なぜこの資料か」と数字の要点を見て、そのまま本文へ進めます。毎日朝自動更新中です。</p></header>
-<div class="modeswitch" role="group" aria-label="読み方の切り替え"><span class="modelabel">読み方（3回共通）</span><div class="modebtns"><button type="button" data-setmode="original" aria-pressed="true">原文</button><button type="button" data-setmode="easy" aria-pressed="false">わかりやすく</button><button type="button" data-setmode="points" aria-pressed="false">要点だけ</button></div></div><p class="modenote" style="margin:-12px 0 20px">「原文」は資料そのもの（日本語の原文抜粋・日本語訳）。「わかりやすく」「要点だけ」は原文をもとにした言い換えです。選んだ読み方は3回すべてに共通で、この端末に覚えます。</p>
+<p class="intro">『1次情報だけ』の今日の3資料。解説や台本ではなく、発表元の資料そのものをこのページに掲載しています。有効求人倍率は<b>日本語の原文抜粋</b>、中国と南アフリカは<b>日本語訳</b>です。音声で聞く場合はポッドキャストアプリに追加してください（初回だけ数分・手順は3資料のカードの下）。まず「なぜこの資料か」と数字の要点を見て、そのまま本文へ進めます。過去回（第37〜63回）も下のアーカイブから読めます。毎日朝自動更新中です。</p></header>
+<div class="modeswitch" role="group" aria-label="読み方の切り替え"><span class="modelabel">読み方（全回共通）</span><div class="modebtns"><button type="button" data-setmode="original" aria-pressed="true">原文</button><button type="button" data-setmode="easy" aria-pressed="false">わかりやすく</button><button type="button" data-setmode="points" aria-pressed="false">要点だけ</button></div></div><p class="modenote" style="margin:-12px 0 20px">「原文」は資料そのもの（日本語の原文抜粋・日本語訳）。「わかりやすく」「要点だけ」は原文をもとにした言い換えです。選んだ読み方は全回に共通で、この端末に覚えます。</p>
 
 <div class="start">
 <a class="startbtn" href="#ep64">まず5分の有効求人倍率を読む →<small>倍率は1.20倍に上昇。ただし求人は横ばいで、求職者が減ったことが主因でした。</small></a>
@@ -213,6 +220,7 @@ body[data-mode="points"] .panel-points{display:block}
 <a href="#ep65"><span class="badge">中国</span><span class="newbadge">NEW</span><span class="t">第65回 中国の製造業PMI 2026年12月分</span><span class="d">12/31発表</span><span class="arr">→</span></a>
 <a href="#ep66"><span class="badge">南アフリカ</span><span class="newbadge">NEW</span><span class="t">第66回 南アフリカの貿易統計 2026年11月分</span><span class="d">12/31発表</span><span class="arr">→</span></a>
 </nav>
+<a class="archbtn" href="#archive">過去回の原文を読む（第37〜63回）→<small>日付別アーカイブ。第43〜63回は掲載当時の原文抜粋／日本語訳、第37〜42回は要点と出典原文リンクです。</small></a>
 </div>
 
 <article class="card">
@@ -307,12 +315,16 @@ body[data-mode="points"] .panel-points{display:block}
 <div class="step"><b>2. 気になる国へ</b><br>中国は生産と注文・企業規模の食い違い、南アフリカは含める範囲で符号が逆転する貿易。日本→中国→南アフリカの順がおすすめです。</div>
 <div class="step"><b>3. 問いを持ち寄る</b><br>各回の最後の「考える問い」への自分の答えを、LINEグループで共有してください。</div>
 </div>
-<div class="listen">
-<h3>過去回もまとめて聞く場合</h3>
-<p>このページは2027年1月1日のお題用で、原文抜粋・日本語訳を載せているのは今日の3資料だけです。過去回を含め全67本（第0〜66回）は音声のみで、ポッドキャストアプリに追加するとまとめて聞けます。追加の手順と配信用アドレスは<a href="#antenna">上の「画面を閉じて聞くなら、ポッドキャストアプリに番組を追加」</a>にあります。毎日朝自動更新中です。</p>
+<div class="listen" id="archive">
+<h3>過去回の原文アーカイブ（第37〜63回）</h3>
+<p>今日の3回だけでなく、過去の回もこのページで読めます。<b>第43〜63回</b>（2026年12月25日〜31日掲載）は、掲載当時の原文抜粋・日本語訳をそのまま収録しています（読み方3モードも使えます）。<b>第37〜42回</b>（12月22日・24日掲載）は原文抜粋の保存データが残っていないため、数字の要点と出典原文へのリンクを表示しています。</p>
+<div class="archday"><h4>2026年12月31日（木）<span class="archkind">掲載当時の原文抜粋／日本語訳</span></h4><nav class="minitoc" aria-label="2026年12月31日（木）の過去回"><a href="#ep63"><span class="badge">チリ</span><span class="t">第63回 チリの失業率 2026年9〜11月を日本語訳で読む</span><span class="arr">→</span></a><a href="#ep62"><span class="badge">韓国</span><span class="t">第62回 韓国の産業活動動向 2026年11月分を日本語訳で読む</span><span class="arr">→</span></a><a href="#ep61"><span class="badge">日本</span><span class="t">第61回 商業動態統計 2026年11月分を原文で読む</span><span class="arr">→</span></a></nav></div><div class="archday"><h4>2026年12月30日（水）<span class="archkind">掲載当時の原文抜粋／日本語訳</span></h4><nav class="minitoc" aria-label="2026年12月30日（水）の過去回"><a href="#ep60"><span class="badge">ブラジル</span><span class="t">第60回 ブラジルの失業率 2026年9〜11月を日本語訳で読む</span><span class="arr">→</span></a><a href="#ep59"><span class="badge">韓国</span><span class="t">第59回 韓国の企業景況感 2026年12月を日本語訳で読む</span><span class="arr">→</span></a><a href="#ep58"><span class="badge">日本</span><span class="t">第58回 日銀の主な意見 2026年12月会合を原文で読む</span><span class="arr">→</span></a></nav></div><div class="archday"><h4>2026年12月29日（火）<span class="archkind">掲載当時の原文抜粋／日本語訳</span></h4><nav class="minitoc" aria-label="2026年12月29日（火）の過去回"><a href="#ep57"><span class="badge">メキシコ</span><span class="t">第57回 メキシコの商品貿易収支 2026年11月分を日本語訳で読む</span><span class="arr">→</span></a><a href="#ep56"><span class="badge">米国</span><span class="t">第56回 米国の財貿易と在庫 2026年11月分速報を日本語訳で読む</span><span class="arr">→</span></a><a href="#ep55"><span class="badge">日本</span><span class="t">第55回 鉱工業生産 2026年11月分を原文で読む</span><span class="arr">→</span></a></nav></div><div class="archday"><h4>2026年12月28日（月）<span class="archkind">掲載当時の原文抜粋／日本語訳</span></h4><nav class="minitoc" aria-label="2026年12月28日（月）の過去回"><a href="#ep54"><span class="badge">イギリス</span><span class="t">第54回 イギリスの公共部門財政 2026年11月分を日本語訳で読む</span><span class="arr">→</span></a><a href="#ep53"><span class="badge">中国</span><span class="t">第53回 中国の工業企業利益 2026年1〜11月を日本語訳で読む</span><span class="arr">→</span></a><a href="#ep52"><span class="badge">日本</span><span class="t">第52回 労働力調査 2026年11月分を原文で読む</span><span class="arr">→</span></a></nav></div><div class="archday"><h4>2026年12月27日（日）<span class="archkind">掲載当時の原文抜粋／日本語訳</span></h4><nav class="minitoc" aria-label="2026年12月27日（日）の過去回"><a href="#ep51"><span class="badge">ポーランド</span><span class="t">第51回 ポーランドの小売売上 2026年11月分を日本語訳で読む</span><span class="arr">→</span></a><a href="#ep50"><span class="badge">米国</span><span class="t">第50回 米国の新築住宅販売 2026年11月分を日本語訳で読む</span><span class="arr">→</span></a><a href="#ep49"><span class="badge">日本</span><span class="t">第49回 東京都区部の消費者物価 2026年12月分・中旬速報を原文で読む</span><span class="arr">→</span></a></nav></div><div class="archday"><h4>2026年12月26日（土）<span class="archkind">掲載当時の原文抜粋／日本語訳</span></h4><nav class="minitoc" aria-label="2026年12月26日（土）の過去回"><a href="#ep48"><span class="badge">メキシコ</span><span class="t">第48回 メキシコの消費者物価 12月前半を日本語訳で読む</span><span class="arr">→</span></a><a href="#ep47"><span class="badge">米国</span><span class="t">第47回 米国の耐久財受注 2026年11月分を日本語訳で読む</span><span class="arr">→</span></a><a href="#ep46"><span class="badge">日本</span><span class="t">第46回 令和9年度予算政府案を原文で読む</span><span class="arr">→</span></a></nav></div><div class="archday"><h4>2026年12月25日（金）<span class="archkind">掲載当時の原文抜粋／日本語訳</span></h4><nav class="minitoc" aria-label="2026年12月25日（金）の過去回"><a href="#ep45"><span class="badge">カナダ</span><span class="t">第45回 カナダの産業別GDP 2026年10月分を日本語訳で読む</span><span class="arr">→</span></a><a href="#ep44"><span class="badge">米国</span><span class="t">第44回 米国の個人所得と支出 2026年11月分を日本語訳で読む</span><span class="arr">→</span></a><a href="#ep43"><span class="badge">日本</span><span class="t">第43回 令和9年度の政府経済見通しを原文で読む</span><span class="arr">→</span></a></nav></div><div class="archday"><h4>2026年12月24日（木）<span class="archkind">要点と出典原文リンク（原文抜粋の保存なし）</span></h4><nav class="minitoc" aria-label="2026年12月24日（木）の過去回"><a href="#ep42"><span class="badge">ドイツ</span><span class="t">第42回 ドイツの輸出入物価 2026年11月分を原文で読む</span><span class="arr">→</span></a><a href="#ep41"><span class="badge">米国</span><span class="t">第41回 米国のGDP 2026年7〜9月期・第3次推計を原文で読む</span><span class="arr">→</span></a><a href="#ep40"><span class="badge">日本</span><span class="t">第40回 日本の消費者物価 2026年11月分を原文で読む</span><span class="arr">→</span></a></nav></div><div class="archday"><h4>2026年12月22日（火）<span class="archkind">要点と出典原文リンク（原文抜粋の保存なし）</span></h4><nav class="minitoc" aria-label="2026年12月22日（火）の過去回"><a href="#ep39"><span class="badge">イギリス</span><span class="t">第39回 イギリスのGDP 2026年7〜9月期を原文で読む</span><span class="arr">→</span></a><a href="#ep38"><span class="badge">韓国</span><span class="t">第38回 韓国の輸出 2026年12月1〜20日を原文で読む</span><span class="arr">→</span></a><a href="#ep37"><span class="badge">日本</span><span class="t">第37回 日銀の金融政策決定 2026年12月を原文で読む</span><span class="arr">→</span></a></nav></div>
+<details class="antmore"><summary>第0〜36回（音声のみ・原文データなし）</summary>
+<p>読める版が始まる前の回で、原文データは残っていません。音声は<a href="#antenna">ポッドキャストアプリへの追加</a>でまとめて聞けます（全67本・第0〜66回）。</p>
+<ul><li>第36回 ニュージーランドのGDP 2026年9月四半期を原文で読む</li><li>第35回 中国の経済 2026年11月分を原文で読む</li><li>第34回 貿易統計 2026年11月分を原文で読む</li><li>第33回 カナダの消費者物価 2026年11月分を原文で読む</li><li>第32回 米国の生産者物価 2026年11月分を原文で読む</li><li>第31回 家計調査 2026年10月分を原文で読む</li><li>第30回 インドの消費者物価指数 2026年11月分を原文で読む</li><li>第29回 ユーロ圏の工業生産者物価 2026年10月分を原文で読む</li><li>第28回 日銀短観 2026年12月調査を原文で読む</li><li>第27回 フィリピン消費者物価指数2026年11月を原文で読む</li><li>第26回 中国の消費者物価と工業生産者出荷価格2026年11月を原文で読む</li><li>第25回 景気ウォッチャー調査2026年11月を原文で読む</li><li>第24回 ブラジル消費者物価指数2026年11月を原文で読む</li><li>第23回 米雇用情勢2026年11月を原文で読む</li><li>第22回 消費動向調査2026年11月を原文で読む</li><li>第21回 イギリス月次GDPを原文で読む</li><li>第20回 米FOMC声明と経済見通しを原文で読む</li><li>第19回 法人企業景気予測調査を原文で読む</li><li>第18回 チリの消費者物価 2026年11月分を原文で読む</li><li>第17回 米国の消費者物価 2026年11月分を原文で読む</li><li>第16回 日本の企業物価 2026年11月分を原文で読む</li><li>第15回 メキシコの消費者物価 2026年11月分を原文で読む</li><li>第14回 ユーロ圏のGDP 2026年第3四半期を原文で読む</li><li>第13回 日本のGDP 2026年7-9月期を原文で読む</li><li>第12回 ドイツの鉱工業生産 2026年10月分を原文で読む</li><li>第11回 中国の貿易統計 2026年11月分を原文で読む</li><li>第10回 毎月勤労統計調査 2026年10月分を原文で読む</li><li>第9回 カナダの雇用統計 2026年11月分を原文で読む</li><li>第8回 ユーロ圏の物価上昇率 2026年11月分を原文で読む</li><li>第7回 景気動向指数 2026年10月分を原文で読む</li><li>第6回 オーストラリアの雇用統計を原文で読む</li><li>第5回 中国の製造業PMI 2026年11月分を原文で読む</li><li>第4回 有効求人倍率 2026年10月分を原文で読む</li><li>第3回 イギリスの雇用統計を原文で読む</li><li>第2回 米国の雇用統計 2026年11月分を原文で読む</li><li>第1回 労働力調査 2026年10月分を原文で読む</li><li>第0回 ニュースで見たあの数字、出典どこ？</li></ul></details>
 <p class="note">感想や「この資料を読んでほしい」があれば、LINEグループで教えてください。</p>
 </div>
-<footer>『1次情報だけ』は、公式資料を日本語で読むためのページです。有効求人倍率は原文抜粋、中国と南アフリカは発表内容の日本語訳を掲載しています（読みやすさのため改行・見出しの階層のみ調整し、図表のダウンロード案内など本文でない部分は除いた箇所があります）。中国・南アフリカの日本語訳は公式訳ではなく、このページ用に訳したものです。日本の数字は季節調整値で新季節指数による改定の可能性があり、ハローワークの求人・求職が対象です。中国の数字は季節調整済みの拡散指数で50%が拡張／収縮の境目、南アフリカの数字は速報値で季節調整がなくモノのみ、一時的な金輸入は収支計算から除外されています（各回に明記）。</footer>
+<footer>『1次情報だけ』は、公式資料を日本語で読むためのページです。有効求人倍率は原文抜粋、中国と南アフリカは発表内容の日本語訳を掲載しています（読みやすさのため改行・見出しの階層のみ調整し、図表のダウンロード案内など本文でない部分は除いた箇所があります）。中国・南アフリカの日本語訳は公式訳ではなく、このページ用に訳したものです。日本の数字は季節調整値で新季節指数による改定の可能性があり、ハローワークの求人・求職が対象です。中国の数字は季節調整済みの拡散指数で50%が拡張／収縮の境目、南アフリカの数字は速報値で季節調整がなくモノのみ、一時的な金輸入は収支計算から除外されています（各回に明記）。過去回アーカイブは各掲載日の原文抜粋・日本語訳をそのまま収録したもので、第37〜42回は原文抜粋の保存データがないため要点と出典リンクのみです。</footer>
 </section>
 
 <article class="article" id="ep64" data-toc="#ep64-toc" data-next="#ep65" data-nextlabel="次：第65回 中国 →" hidden>
@@ -321,7 +333,7 @@ body[data-mode="points"] .panel-points{display:block}
  <p class="meta"><span class="badge">日本</span><span class="newbadge">NEW</span><span>第64回</span><span>2026年12月25日発表</span></p>
  <h1>有効求人倍率 2026年11月分を原文で読む</h1>
  <p class="lead big">有効求人倍率は1.20倍で前月から0.01ポイント上昇しました。ただし有効求人は横ばいで、求職者が0.2%減ったことが倍率上昇の主因です。倍率の中身を分けて原文抜粋で読む。</p>
- <div class="modeswitch" role="group" aria-label="読み方の切り替え"><span class="modelabel">読み方（3回共通）</span><div class="modebtns"><button type="button" data-setmode="original" aria-pressed="true">原文</button><button type="button" data-setmode="easy" aria-pressed="false">わかりやすく</button><button type="button" data-setmode="points" aria-pressed="false">要点だけ</button></div></div>
+ <div class="modeswitch" role="group" aria-label="読み方の切り替え"><span class="modelabel">読み方（全回共通）</span><div class="modebtns"><button type="button" data-setmode="original" aria-pressed="true">原文</button><button type="button" data-setmode="easy" aria-pressed="false">わかりやすく</button><button type="button" data-setmode="points" aria-pressed="false">要点だけ</button></div></div>
  <div class="thread"><p><b>なぜこの資料か（3資料中1つ目・日本の現在地）</b></p><p>見出しは「有効求人倍率1.20倍に上昇」だが、原文では有効求人は横ばいで、求職者が減ったことが倍率上昇の主因。倍率の中身を分けて読める。</p></div>
  <div class="ep-listen"><p><b>この回を音声で聞くならポッドキャストアプリで</b>（第64回・5分22秒）</p><p>AndroidはAntennaPod、iPhoneはApple Podcasts。追加済みの人はそのまま再生してください。まだの人は初回だけ数分の追加が必要です。</p><a class="bglink" href="#antenna">追加手順を見る →</a></div>
  <h3 class="origonly">数字の要点</h3><dl class="points origonly"><div class="point"><dt>有効求人倍率（季節調整値）</dt><dd>1.20倍<small>前月から0.01ポイント上昇（5月1.17倍→9月・10月1.19倍→11月1.20倍）</small></dd></div><div class="point"><dt>有効求人／有効求職者</dt><dd>横ばい／-0.2%<small>有効求人は前月比0.0%増。倍率上昇の主因は求職者の減少</small></dd></div><div class="point"><dt>新規求人倍率（季節調整値）</dt><dd>2.16倍<small>0.07ポイント上昇。新規求人（原数値）は前年同月比+3.2%</small></dd></div><div class="point"><dt>新規求人の推移</dt><dd>+3.2%でプラス転換<small>9月-0.4%、10月-0.1%から前年同月比でプラスへ</small></dd></div><div class="point"><dt>就職件数／充足率</dt><dd>-2.1%／10.5%<small>就職件数は前年同月比-2.1%、充足率（季節調整値）は0.2ポイント低下</small></dd></div><div class="point"><dt>新規求人の産業別</dt><dd>製造業+13.2%・情報通信業+12.2%<small>建設業+7.0%、卸売業・小売業-6.6%、教育・学習支援業-2.5%、運輸業・郵便業-1.2%（前年同月比）</small></dd></div><div class="point"><dt>都道府県別（就業地別）</dt><dd>最高 山梨県1.83倍／最低 大阪府0.97倍<small>全国1.20倍の裏で地域差が大きい</small></dd></div><div class="point"><dt>正社員有効求人倍率（季節調整値）</dt><dd>1.02倍<small>分母に派遣・契約社員希望者を含むため、厳密な正社員倍率より低く出る旨の注記あり</small></dd></div></dl>
@@ -358,7 +370,7 @@ body[data-mode="points"] .panel-points{display:block}
  <p class="meta"><span class="badge">中国</span><span class="newbadge">NEW</span><span>第65回</span><span>2026年12月31日発表</span></p>
  <h1>中国の製造業PMI 2026年12月分を日本語訳で読む</h1>
  <p class="lead big">製造業PMIは49.5%で前月比+0.1ポイント、3か月連続で50未満でした。生産51.2%に対し新注文49.3%、大型50.8%に対し小型47.0%と、強さと弱さが同居しています。見出しと原文の差を訳文で読む。</p>
- <div class="modeswitch" role="group" aria-label="読み方の切り替え"><span class="modelabel">読み方（3回共通）</span><div class="modebtns"><button type="button" data-setmode="original" aria-pressed="true">原文</button><button type="button" data-setmode="easy" aria-pressed="false">わかりやすく</button><button type="button" data-setmode="points" aria-pressed="false">要点だけ</button></div></div>
+ <div class="modeswitch" role="group" aria-label="読み方の切り替え"><span class="modelabel">読み方（全回共通）</span><div class="modebtns"><button type="button" data-setmode="original" aria-pressed="true">原文</button><button type="button" data-setmode="easy" aria-pressed="false">わかりやすく</button><button type="button" data-setmode="points" aria-pressed="false">要点だけ</button></div></div>
  <div class="thread"><p><b>なぜこの資料か（3資料中2つ目・関係の深い外国）</b></p><p>見出しは「持ち直し」だが製造業PMIは3か月連続で50未満。生産の強さと注文・価格・中小企業の弱さが同居し、見出しと原文の差がはっきり見える。</p></div>
  <div class="ep-listen"><p><b>この回を音声で聞くならポッドキャストアプリで</b>（第65回・10分19秒）</p><p>AndroidはAntennaPod、iPhoneはApple Podcasts。追加済みの人はそのまま再生してください。まだの人は初回だけ数分の追加が必要です。</p><a class="bglink" href="#antenna">追加手順を見る →</a></div>
  <h3 class="origonly">数字の要点</h3><dl class="points origonly"><div class="point"><dt>製造業PMI</dt><dd>49.5%<small>前月比+0.1ポイント（10月49.3→11月49.4→12月49.5、3か月連続50未満）</small></dd></div><div class="point"><dt>生産指数／新注文</dt><dd>51.2%／49.3%<small>生産は+0.7ポイント、新注文は-0.1ポイント。差1.9ポイント</small></dd></div><div class="point"><dt>新輸出注文／輸入</dt><dd>48.5%／46.5%<small>どちらも50未満</small></dd></div><div class="point"><dt>企業規模別</dt><dd>大型50.8%／中型48.1%／小型47.0%<small>大型+1.2ポイント、中型-1.7ポイント、小型-0.8ポイント</small></dd></div><div class="point"><dt>主要原材料購入価格／出荷価格</dt><dd>47.1%／45.2%<small>購入価格-2.4ポイント（10月56.8から急落）、出荷価格-1.1ポイント</small></dd></div><div class="point"><dt>業種別</dt><dd>装備製造業50.2%・高技術製造業50.4%<small>消費財50.0%、高エネルギー消費業種47.7%</small></dd></div><div class="point"><dt>非製造業／総合PMI産出指数</dt><dd>50.0%／50.4%<small>非製造業のうちサービス50.2%、建築48.8%</small></dd></div></dl>
@@ -395,7 +407,7 @@ body[data-mode="points"] .panel-points{display:block}
  <p class="meta"><span class="badge">南アフリカ</span><span class="newbadge">NEW</span><span>第66回</span><span>2026年12月31日発表</span></p>
  <h1>南アフリカの貿易統計 2026年11月分を日本語訳で読む</h1>
  <p class="lead big">11月は黒字34億ランドで、10月改定後黒字112億ランドから急縮小しました。ただし近隣4か国（BELN）を除くと赤字97億ランドで、符号が逆転します。単月と累計、前月比と前年同月比で判断が変わる統計を訳文で読む。</p>
- <div class="modeswitch" role="group" aria-label="読み方の切り替え"><span class="modelabel">読み方（3回共通）</span><div class="modebtns"><button type="button" data-setmode="original" aria-pressed="true">原文</button><button type="button" data-setmode="easy" aria-pressed="false">わかりやすく</button><button type="button" data-setmode="points" aria-pressed="false">要点だけ</button></div></div>
+ <div class="modeswitch" role="group" aria-label="読み方の切り替え"><span class="modelabel">読み方（全回共通）</span><div class="modebtns"><button type="button" data-setmode="original" aria-pressed="true">原文</button><button type="button" data-setmode="easy" aria-pressed="false">わかりやすく</button><button type="button" data-setmode="points" aria-pressed="false">要点だけ</button></div></div>
  <div class="thread"><p><b>なぜこの資料か（3資料中3つ目・関係の薄い国を深く読む）</b></p><p>見出しは「黒字が急縮小」だが、原文では近隣4か国（BELN）を含むと黒字・除くと赤字で符号が逆転し、単月と累計、前月比と前年同月比でも判断が正反対になる。</p></div>
  <div class="ep-listen"><p><b>この回を音声で聞くならポッドキャストアプリで</b>（第66回・13分51秒）</p><p>AndroidはAntennaPod、iPhoneはApple Podcasts。追加済みの人はそのまま再生してください。まだの人は初回だけ数分の追加が必要です。</p><a class="bglink" href="#antenna">追加手順を見る →</a></div>
  <h3 class="origonly">数字の要点</h3><dl class="points origonly"><div class="point"><dt>11月の収支（BELN含む）</dt><dd>黒字34億ランド<small>輸出1,934億ランド・輸入1,900億ランド。10月改定後黒字112億ランドから急縮小</small></dd></div><div class="point"><dt>10月の改定</dt><dd>116億→112億ランド<small>10月当初発表116億ランドは修正申告で下方修正</small></dd></div><div class="point"><dt>前月比</dt><dd>輸出-3.6%／輸入+0.3%<small>輸出は貨物自動車・石炭・柑橘類減、輸入は石油製品・自動データ処理機械・原油増</small></dd></div><div class="point"><dt>前年同月比</dt><dd>輸出+4.2%／輸入+26.6%<small>輸入急増の理由は原文に説明なし</small></dd></div><div class="point"><dt>1〜11月累計</dt><dd>黒字1,810億ランド<small>前年1,670億ランドを上回る</small></dd></div><div class="point"><dt>BELN除く／BELN向けのみ</dt><dd>赤字97億ランド／黒字131億ランド<small>BELN除く輸出1,742億・輸入1,839億ランド。累計黒字の6割超が近隣向け</small></dd></div><div class="point"><dt>輸出の品目構成</dt><dd>鉱物製品24.93%・貴石・貴金属類23.80%<small>2品目で輸出の約半分。貴石類黒字439億ランド</small></dd></div><div class="point"><dt>機械類／特別措置</dt><dd>機械類赤字255億ランド<small>特別措置（自動車生産・開発プログラム）の輸入102億ランド</small></dd></div></dl>
@@ -426,6 +438,988 @@ body[data-mode="points"] .panel-points{display:block}
  <div class="panel panel-points"><h3>要点だけ</h3><p class="disclaimer">これは原文ではなく、原文をもとにした言い換えです。資料そのものは「原文」モードで読めます。</p><ul><li>11月黒字34億ランド（10月112億ランドから縮小）。輸出前月比-3.6%、輸入+0.3%。</li><li>近隣4か国を除くと赤字97億ランド。累計黒字1,810億ランドは前年超え。</li><li>鉱物製品と貴石・貴金属類で輸出の約半分。速報値で改定されうる。</li></ul><p class="asktitle">考える問い</p><ol><li>11月の黒字縮小は一時的な落ち込みか、流れの転換か</li><li>近隣4か国を除く赤字97億ランドと含めた黒字34億ランド、どちらを貿易の姿と見るべきか</li><li>鉱物製品と貴石・貴金属で輸出の約半分を占める構造は強みか弱みか</li></ol></div>
  <div class="askbox"><p>考える問い</p><ol><li>11月の黒字縮小は一時的な落ち込みか、流れの転換か</li><li>近隣4か国を除く赤字97億ランドと含めた黒字34億ランド、どちらを貿易の姿と見るべきか</li><li>鉱物製品と貴石・貴金属で輸出の約半分を占める構造は強みか弱みか</li></ol></div>
  <div class="nextnav"><a class="nextbtn" href="#top"><small>3資料おわり</small>一覧に戻って、考える問いを持ち寄る →</a></div>
+</article>
+<article class="article" id="ep63" hidden data-next="#archive" data-nextlabel="過去回一覧へ">
+ <p class="back"><a href="#archive">← 過去回一覧に戻る</a></p>
+ <p class="note">過去回アーカイブ｜2026年12月31日（木）掲載</p>
+ <p class="meta"><span class="badge">チリ</span><span>第63回</span><span>2026年12月30日発表</span></p>
+ <h1>チリの失業率 2026年9〜11月を日本語訳で読む</h1>
+ <p class="lead big">失業率は9.7%で前の移動四半期の10.0%から下がりました。ただし前年同期比では+1.3ポイントの悪化で、就業者の増加は女性のみ、インフォーマルは基準変更で系列自体が変わっています。見出しと原文の幅を訳文で読む。</p>
+ <div class="modeswitch" role="group" aria-label="読み方の切り替え"><span class="modelabel">読み方（全回共通）</span><div class="modebtns"><button type="button" data-setmode="original" aria-pressed="true">原文</button><button type="button" data-setmode="easy" aria-pressed="false">わかりやすく</button><button type="button" data-setmode="points" aria-pressed="false">要点だけ</button></div></div>
+ <div class="thread"><p><b>なぜこの資料か（3資料中3つ目・関係の薄い国を深く読む）</b></p><p>失業率が9%台へ下がった見出しに対し、前年比では悪化し、就業者の増加は女性のみ、インフォーマルは基準変更で系列自体が変わった。見出しと原文の幅が大きい。</p></div>
+ <div class="ep-listen"><p><b>この回を音声で聞くならポッドキャストアプリで</b>（第63回・13分42秒）</p><p>AndroidはAntennaPod、iPhoneはApple Podcasts。追加済みの人はそのまま再生してください。まだの人は初回だけ数分の追加が必要です。</p><a class="bglink" href="#antenna">追加手順を見る →</a></div>
+ <h3 class="origonly">数字の要点</h3><dl class="points origonly"><div class="point"><dt>失業率</dt><dd>9.7%<small>前移動四半期10.0%、前年同期比+1.3ポイント。季節調整9.8%（-0.1ポイント）</small></dd></div><div class="point"><dt>失業者／就業者</dt><dd>100万8,358人／943万4,054人<small>失業者+16.6%、就業者+0.3%（前年比+3万2,472人）、労働力+1.7%</small></dd></div><div class="point"><dt>女性／男性の失業率</dt><dd>10.2%／9.2%<small>女性+1.4ポイント、男性+1.1ポイント。就業者増は女性のみと公式明記</small></dd></div><div class="point"><dt>参加率／就業率</dt><dd>62.4%／56.4%<small>首都圏の失業率は10.0%（+1.1ポイント）</small></dd></div><div class="point"><dt>業種別</dt><dd>運輸+12.3%・教育+4.4%・商業+3.3%<small>その他サービス-11.7%、農業漁業-7.3%</small></dd></div><div class="point"><dt>地位別</dt><dd>依存的請負者+9.6%・自営+2.5%<small>民間給与-0.1%、公的給与-5.0%</small></dd></div><div class="point"><dt>インフォーマル就業率</dt><dd>22.6%（新系列）<small>前年比+0.4ポイント、女性24.4%、男性21.2%。インフォーマル部門16.3%</small></dd></div><div class="point"><dt>労働時間</dt><dd>平均実労働時間36.5時間<small>総労働時間-0.5%</small></dd></div></dl>
+ <div class="sourcebox"><p class="sourcelabel">出典（1次情報）</p>
+ <p>チリ国家統計院（INE）全国雇用調査2026年9〜11月期<br>2026年12月30日発表（スペイン語原文）</p>
+ <p><a href="https://www.ine.gob.cl/sala-de-prensa/prensa/general/noticia/2026/12/30/la-tasa-de-desocupaci%C3%B3n-nacional-fue-9-7-en-el-trimestre-septiembre-noviembre-de-2026" target="_blank" rel="noopener">INEの発表ページを開く ↗</a><br><a href="https://www.ine.gob.cl/docs/default-source/ocupacion-y-desocupacion/boletines/2026/nacional/ene-nacional-338.pdf" target="_blank" rel="noopener">速報PDFを開く ↗</a><br><span class="note">リンク先はスペイン語です（原文はスペイン語）。このページの日本語訳は公式訳ではなく、このページ用に訳したものです。訳だけで読めるので、開かなくても大丈夫です。3か月移動四半期で、単月ではありません。</span></p></div>
+ <nav class="toc origonly" id="ep63-toc" aria-label="この資料の目次"><p>この資料の目次（タップで移動）</p><ol><li><a href="#ep63-s1">失業率と就業者</a></li><li><a href="#ep63-s2">性別・参加率・就業率</a></li><li><a href="#ep63-s3">業種と地位</a></li><li><a href="#ep63-s4">主な数字の表</a></li><li><a href="#ep63-s5">インフォーマルと注記</a></li></ol></nav>
+ <h3 class="origonly">日本語訳（INEの発表）</h3>
+ <div class="original origonly">
+ <p class="origtitle">チリの失業率 2026年9〜11月期</p>
+ <p class="origsub">チリ国家統計院（INE）　2026年12月30日発表（スペイン語原文の日本語訳・公式訳ではありません）</p>
+ <h4 id="ep63-s1">失業率と就業者</h4>
+ <p>失業率は9.7%で、前移動四半期の10.0%から下がりました。前年同期比では+1.3ポイントです。季節調整では9.8%で、-0.1ポイントでした。</p>
+ <p>労働力は前年比+1.7%に対し就業者は+0.3%、失業者は+16.6%で100万8,358人でした。就業者は943万4,054人で、前年比+3万2,472人です。</p>
+ <div class="fignote"><b>図表は省略しています。</b>原文の図表は載せず、本文と下の数字表で代替しています。</div>
+ <h4 id="ep63-s2">性別・参加率・就業率</h4>
+ <p>女性の失業率は10.2%（+1.4ポイント）、男性は9.2%（+1.1ポイント）でした。就業者の増加は女性のみと公式に明記されています。参加率は62.4%、就業率は56.4%です。</p>
+ <h4 id="ep63-s3">業種と地位</h4>
+ <p>業種別では運輸+12.3%、教育+4.4%、商業+3.3%で、その他サービス-11.7%、農業漁業-7.3%でした。地位別では依存的請負者+9.6%、自営+2.5%で、民間給与-0.1%、公的給与-5.0%です。</p>
+ <h4 id="ep63-s4">主な数字の表</h4>
+ <p class="scrollhint">表は横にスクロールして読めます →</p><div class="tablewrap"><table><caption>主な数字（2026年9〜11月期、移動四半期）</caption><tr><th>区分</th><th>数字</th><th>比べ方</th></tr><tr><th>失業率</th><td>9.7%</td><td>前移動四半期10.0%、前年同期比+1.3ポイント</td></tr><tr><th>季節調整失業率</th><td>9.8%</td><td>-0.1ポイント</td></tr><tr><th>失業者</th><td>100万8,358人</td><td>+16.6%</td></tr><tr><th>就業者</th><td>943万4,054人</td><td>+0.3%（前年比+3万2,472人）</td></tr><tr><th>労働力</th><td>—</td><td>+1.7%</td></tr><tr><th>女性／男性の失業率</th><td>10.2%／9.2%</td><td>+1.4ポイント／+1.1ポイント</td></tr><tr><th>参加率／就業率</th><td>62.4%／56.4%</td><td>—</td></tr><tr><th>運輸／教育／商業</th><td>+12.3%／+4.4%／+3.3%</td><td>業種別</td></tr><tr><th>その他サービス／農業漁業</th><td>-11.7%／-7.3%</td><td>業種別</td></tr><tr><th>依存的請負者／自営</th><td>+9.6%／+2.5%</td><td>地位別</td></tr><tr><th>民間給与／公的給与</th><td>-0.1%／-5.0%</td><td>地位別</td></tr><tr><th>インフォーマル就業率</th><td>22.6%（新系列）</td><td>前年比+0.4ポイント。女性24.4%、男性21.2%</td></tr><tr><th>インフォーマル部門</th><td>16.3%</td><td>—</td></tr><tr><th>総労働時間／平均実労働時間</th><td>-0.5%／36.5時間</td><td>—</td></tr><tr><th>首都圏の失業率</th><td>10.0%</td><td>+1.1ポイント</td></tr></table></div>
+ <h4 id="ep63-s5">インフォーマルと注記</h4>
+ <p>インフォーマル就業率は22.6%で、新系列では前年比+0.4ポイントでした（女性24.4%、男性21.2%）。インフォーマル部門は16.3%です。総労働時間は-0.5%、平均実労働時間は36.5時間、首都圏の失業率は10.0%（+1.1ポイント）でした。</p>
+ <p class="small">注記：2026年12月にILO2023年基準へ更新し、系列は2020年1〜3月期まで遡及作成されています。旧基準の公表水準とは直接比べられません。3か月移動四半期で、単月ではありません。</p>
+ </div>
+ <div class="panel panel-easy"><h3>わかりやすく</h3><p class="disclaimer">これは原文ではなく、原文をもとにした言い換えです。資料そのものは「原文」モードで読めます。</p><p>チリの家計調査による雇用の数字です。9月から11月の3か月をまとめたもので、11月単月ではありません。原文はスペイン語です。</p><ul><li>失業率は9.7%で、前の3か月（10.0%）より下がりました。ただし一年前より1.3ポイント高く、失業者は100万人を超えています。季節の動きを取り除くと9.8%で、下がり方は小さくなります。</li><li>働く人は一年で0.3%増えましたが、増えたのは女性のみと公式に書かれています。民間と公的の給与で働く人は減り、依存的請負者と自営が増えました。</li><li>正式な契約のない働き方（インフォーマル）は22.6%です。ただし2026年12月に測り方が新しくなったので、以前に公表された数字とそのまま比べることはできません。</li></ul></div>
+ <div class="panel panel-points"><h3>要点だけ</h3><p class="disclaimer">これは原文ではなく、原文をもとにした言い換えです。資料そのものは「原文」モードで読めます。</p><ul><li>失業率9.7%（前移動四半期10.0%、前年比+1.3ポイント）。季節調整9.8%。失業者100万8,358人。</li><li>就業者+0.3%は女性のみ。依存的請負者+9.6%・自営+2.5%、民間給与-0.1%・公的給与-5.0%。</li><li>インフォーマル22.6%は新基準の系列で、旧基準の公表水準と直接比べられない。</li></ul><p class="asktitle">考える問い</p><ol><li>失業率が9%台へ下がったことは労働市場の転換点と言えるか</li><li>就業者の増加は安定した雇用の広がりと言えるか</li><li>インフォーマル22.6%を以前の数字と比べて良し悪しを語るには何を確認すべきか</li></ol></div>
+ <div class="askbox"><p>考える問い</p><ol><li>失業率が9%台へ下がったことは労働市場の転換点と言えるか</li><li>就業者の増加は安定した雇用の広がりと言えるか</li><li>インフォーマル22.6%を以前の数字と比べて良し悪しを語るには何を確認すべきか</li></ol></div>
+ <div class="nextnav"><a class="nextbtn" href="#archive"><small>過去回アーカイブ</small>過去回一覧に戻る →</a><p class="back"><a href="#top">← 今日の一覧に戻る</a></p></div>
+</article>
+<article class="article" id="ep62" hidden data-next="#ep63" data-nextlabel="次：第63回 →">
+ <p class="back"><a href="#archive">← 過去回一覧に戻る</a></p>
+ <p class="note">過去回アーカイブ｜2026年12月31日（木）掲載</p>
+ <p class="meta"><span class="badge">韓国</span><span>第62回</span><span>2026年12月30日発表</span></p>
+ <h1>韓国の産業活動動向 2026年11月分を日本語訳で読む</h1>
+ <p class="lead big">全産業生産は前月比+0.6%で増加に転じました。ただし鉱工業生産は-0.2%、小売販売は-1.8%、設備投資は-1.3%で、先行指数も下がっています。部門の食い違いを訳文で読む。</p>
+ <div class="modeswitch" role="group" aria-label="読み方の切り替え"><span class="modelabel">読み方（全回共通）</span><div class="modebtns"><button type="button" data-setmode="original" aria-pressed="true">原文</button><button type="button" data-setmode="easy" aria-pressed="false">わかりやすく</button><button type="button" data-setmode="points" aria-pressed="false">要点だけ</button></div></div>
+ <div class="thread"><p><b>なぜこの資料か（3資料中2つ目・関係の深い外国）</b></p><p>全産業生産は増加に転じた見出しでも、製造業・小売・設備投資は減り、先行指数も下がった。部門の食い違いが原文で確認できる。</p></div>
+ <div class="ep-listen"><p><b>この回を音声で聞くならポッドキャストアプリで</b>（第62回・9分7秒）</p><p>AndroidはAntennaPod、iPhoneはApple Podcasts。追加済みの人はそのまま再生してください。まだの人は初回だけ数分の追加が必要です。</p><a class="bglink" href="#antenna">追加手順を見る →</a></div>
+ <h3 class="origonly">数字の要点</h3><dl class="points origonly"><div class="point"><dt>全産業生産</dt><dd>前月比+0.6%で増加転換<small>前年同月比+5.7%</small></dd></div><div class="point"><dt>鉱工業生産</dt><dd>-0.2%（前年比+8.6%）<small>半導体・自動車は前月比で減少側、半導体は前年比で増加側</small></dd></div><div class="point"><dt>サービス業生産</dt><dd>+1.0%（前年比+4.1%）<small>宿泊・飲食店は前年比で減少側</small></dd></div><div class="point"><dt>小売販売</dt><dd>-1.8%で2か月連続減<small>耐久・非耐久・準耐久すべて減。前年比-3.3%</small></dd></div><div class="point"><dt>設備投資</dt><dd>-1.3%（前年比+20.1%）<small>国内機械受注は前年比+15.6%</small></dd></div><div class="point"><dt>建設出来高／建設受注</dt><dd>+4.3%／+5.6%<small>建設出来高は前年比+12.5%</small></dd></div><div class="point"><dt>景気指数（循環変動値）</dt><dd>同行+0.3ポイント／先行-0.4ポイント<small>今の景気と先行きで向きが違う</small></dd></div></dl>
+ <div class="sourcebox"><p class="sourcelabel">出典（1次情報）</p>
+ <p>韓国国家データ処「2026年11月 産業活動動向」<br>2026年12月30日発表（韓国語原文）</p>
+ <p><a href="https://www.korea.kr/briefing/policyBriefingView.do?newsId=156795930" target="_blank" rel="noopener">公式ブリーフィングを開く ↗</a><br><a href="https://mods.go.kr/board.es?mid=a10301050100&amp;act=view&amp;bid=216&amp;list_no=448740" target="_blank" rel="noopener">国家データ処の公式ページを開く ↗</a><br><span class="note">リンク先は韓国語です（原文は韓国語）。このページの日本語訳は公式訳ではなく、このページ用に訳したものです。訳だけで読めるので、開かなくても大丈夫です。公式ブリーフィング本文と公式サイト要約で確認できた数字のみを使っています。</span></p></div>
+ <nav class="toc origonly" id="ep62-toc" aria-label="この資料の目次"><p>この資料の目次（タップで移動）</p><ol><li><a href="#ep62-s1">全産業生産と鉱工業</a></li><li><a href="#ep62-s2">サービス・小売・設備投資</a></li><li><a href="#ep62-s3">建設と景気指数</a></li><li><a href="#ep62-s4">主な数字の表</a></li><li><a href="#ep62-s5">注記</a></li></ol></nav>
+ <h3 class="origonly">日本語訳（韓国国家データ処の発表）</h3>
+ <div class="original origonly">
+ <p class="origtitle">2026年11月 産業活動動向</p>
+ <p class="origsub">韓国国家データ処　2026年12月30日発表（韓国語原文の日本語訳・公式訳ではありません）</p>
+ <h4 id="ep62-s1">全産業生産と鉱工業</h4>
+ <p>全産業生産は前月比+0.6%で増加に転じ、前年同月比では+5.7%でした。鉱工業生産は前月比-0.2%、前年同月比+8.6%です。半導体・自動車は前月比で減少側、半導体は前年比で増加側でした。</p>
+ <div class="fignote"><b>図表は省略しています。</b>原文の図表は載せず、本文と下の数字表で代替しています。</div>
+ <h4 id="ep62-s2">サービス・小売・設備投資</h4>
+ <p>サービス業生産は前月比+1.0%、前年同月比+4.1%でした。宿泊・飲食店は前年比で減少側です。</p>
+ <p>小売販売は前月比-1.8%で2か月連続の減少となり、耐久・非耐久・準耐久のすべてが減りました。前年同月比では-3.3%です。設備投資は前月比-1.3%、前年同月比+20.1%で、国内機械受注は前年比+15.6%でした。</p>
+ <h4 id="ep62-s3">建設と景気指数</h4>
+ <p>建設出来高は前月比+4.3%、前年同月比+12.5%、建設受注は+5.6%でした。同行指数循環変動値は+0.3ポイント、先行指数循環変動値は-0.4ポイントです。</p>
+ <h4 id="ep62-s4">主な数字の表</h4>
+ <p class="scrollhint">表は横にスクロールして読めます →</p><div class="tablewrap"><table><caption>主な数字（2026年11月分）</caption><tr><th>区分</th><th>前月比</th><th>前年同月比</th></tr><tr><th>全産業生産</th><td>+0.6%（増加転換）</td><td>+5.7%</td></tr><tr><th>鉱工業生産</th><td>-0.2%</td><td>+8.6%</td></tr><tr><th>サービス業生産</th><td>+1.0%</td><td>+4.1%</td></tr><tr><th>小売販売</th><td>-1.8%（2か月連続減）</td><td>-3.3%</td></tr><tr><th>設備投資</th><td>-1.3%</td><td>+20.1%</td></tr><tr><th>国内機械受注</th><td>—</td><td>+15.6%</td></tr><tr><th>建設出来高</th><td>+4.3%</td><td>+12.5%</td></tr><tr><th>建設受注</th><td>+5.6%</td><td>—</td></tr><tr><th>同行指数循環変動値</th><td>+0.3ポイント</td><td>—</td></tr><tr><th>先行指数循環変動値</th><td>-0.4ポイント</td><td>—</td></tr></table></div>
+ <h4 id="ep62-s5">注記</h4>
+ <p class="small">注記：公式ブリーフィング本文と公式サイト要約で確認できた数字のみを使い、報道でしか確認できない詳細は入れていません。</p>
+ </div>
+ <div class="panel panel-easy"><h3>わかりやすく</h3><p class="disclaimer">これは原文ではなく、原文をもとにした言い換えです。資料そのものは「原文」モードで読めます。</p><p>韓国の生産・消費・投資をまとめた月次の公式発表です。原文は韓国語です。</p><ul><li>全産業の生産は前の月より0.6%増えて増加に転じました。ただし鉱工業の生産は0.2%減で、半導体と自動車は前の月より減る側でした。</li><li>小売販売は1.8%減って2か月連続の減少、設備投資も1.3%減りました。一方でサービス業の生産は1.0%増、建設出来高は4.3%増えています。</li><li>今の景気を示す同行指数は上がりましたが、先行きを示す先行指数は下がりました。設備投資は一年前と比べると20.1%増で、比べる期間で印象が大きく変わります。</li></ul></div>
+ <div class="panel panel-points"><h3>要点だけ</h3><p class="disclaimer">これは原文ではなく、原文をもとにした言い換えです。資料そのものは「原文」モードで読めます。</p><ul><li>全産業生産+0.6%で増加転換、前年同月比+5.7%。鉱工業-0.2%。</li><li>小売販売-1.8%で2か月連続減、設備投資-1.3%（前年比+20.1%）。</li><li>サービス業+1.0%、建設出来高+4.3%。同行+0.3ポイント、先行-0.4ポイント。</li></ul><p class="asktitle">考える問い</p><ol><li>全産業生産+0.6%を反発と読むか部門の食い違いと読むか</li><li>設備投資の前月比-1.3%と前年同月比+20.1%をどう読むか</li><li>同行+0.3ポイントと先行-0.4ポイントを先行き判断にどう使うか</li></ol></div>
+ <div class="askbox"><p>考える問い</p><ol><li>全産業生産+0.6%を反発と読むか部門の食い違いと読むか</li><li>設備投資の前月比-1.3%と前年同月比+20.1%をどう読むか</li><li>同行+0.3ポイントと先行-0.4ポイントを先行き判断にどう使うか</li></ol></div>
+ <div class="nextnav"><a class="nextbtn" href="#ep63"><small>次の過去回</small>第63回 チリの失業率 2026年9〜11月を日本語訳で読む →</a><p class="back"><a href="#archive">← 過去回一覧に戻る</a></p></div>
+</article>
+<article class="article" id="ep61" hidden data-next="#ep62" data-nextlabel="次：第62回 →">
+ <p class="back"><a href="#archive">← 過去回一覧に戻る</a></p>
+ <p class="note">過去回アーカイブ｜2026年12月31日（木）掲載</p>
+ <p class="meta"><span class="badge">日本</span><span>第61回</span><span>2026年12月28日公表</span></p>
+ <h1>商業動態統計 2026年11月分を原文で読む</h1>
+ <p class="lead big">商業販売額は57兆7,500億円で前年同月比+8.8%、ただし季節調整済前月比は-1.6%でした。卸売は+11.0%、小売は+2.2%と勢いも大きく違います。物差しの選び方で文が変わる統計を原文抜粋で読む。</p>
+ <div class="modeswitch" role="group" aria-label="読み方の切り替え"><span class="modelabel">読み方（全回共通）</span><div class="modebtns"><button type="button" data-setmode="original" aria-pressed="true">原文</button><button type="button" data-setmode="easy" aria-pressed="false">わかりやすく</button><button type="button" data-setmode="points" aria-pressed="false">要点だけ</button></div></div>
+ <div class="thread"><p><b>なぜこの資料か（3資料中1つ目・日本の現在地）</b></p><p>前年同月比では伸びが拡大するのに季節調整済前月比では低下に転じ、卸売と小売でも勢いが大きく違う。物差しの選び方で文が変わる。</p></div>
+ <div class="ep-listen"><p><b>この回を音声で聞くならポッドキャストアプリで</b>（第61回・5分5秒）</p><p>AndroidはAntennaPod、iPhoneはApple Podcasts。追加済みの人はそのまま再生してください。まだの人は初回だけ数分の追加が必要です。</p><a class="bglink" href="#antenna">追加手順を見る →</a></div>
+ <h3 class="origonly">数字の要点</h3><dl class="points origonly"><div class="point"><dt>商業販売額</dt><dd>57兆7,500億円<small>前年同月比+8.8%、季節調整済前月比-1.6%（10月は前年比+6.9%・季調済前月比+3.6%）</small></dd></div><div class="point"><dt>卸売業</dt><dd>44兆1,050億円・+11.0%<small>季節調整済前月比-1.7%</small></dd></div><div class="point"><dt>小売業</dt><dd>13兆6,450億円・+2.2%<small>10月の+3.7%から縮小。季節調整済前月比-0.9%</small></dd></div><div class="point"><dt>機械器具</dt><dd>卸売+18.6%／小売-9.9%<small>同じ業種でも卸売と小売で逆向き</small></dd></div><div class="point"><dt>衣服・身の回り品（卸売）</dt><dd>-5.5%<small>卸売で唯一の減少</small></dd></div><div class="point"><dt>小売の内訳</dt><dd>自動車+7.9%・燃料+6.3%<small>飲食料品+0.4%、各種商品（百貨店など）-1.5%</small></dd></div><div class="point"><dt>百貨店・スーパー</dt><dd>1兆9,690億円・-1.1%<small>既存店-1.0%、季節調整済前月比-1.3%。百貨店5,617億円・全店-1.4%・既存店+0.7%</small></dd></div></dl>
+ <div class="sourcebox"><p class="sourcelabel">出典（1次情報）</p>
+ <p>経済産業省「商業動態統計速報 2026年11月分」<br>2026年12月28日公表</p>
+ <p><a href="https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040558884&amp;fileKind=2" target="_blank" rel="noopener">速報のファイルを開く（e-Stat） ↗</a><br><a href="https://www.meti.go.jp/statistics/tyo/syoudou/result/sokuho_2.html" target="_blank" rel="noopener">経済産業省の公式ページを開く ↗</a><br><span class="note">このページには速報の主な数字を抜粋しています。図表は省略し、下の数字表で代替しています。速報値で、確報で改定されうる数字です。</span></p></div>
+ <nav class="toc origonly" id="ep61-toc" aria-label="この資料の目次"><p>この資料の目次（タップで移動）</p><ol><li><a href="#ep61-s1">商業全体</a></li><li><a href="#ep61-s2">卸売業と小売業</a></li><li><a href="#ep61-s3">業種別・百貨店とスーパー</a></li><li><a href="#ep61-s4">主な数字の表</a></li><li><a href="#ep61-s5">注記</a></li></ol></nav>
+ <h3 class="origonly">原文抜粋（商業動態統計速報）</h3>
+ <div class="original origonly">
+ <p class="origtitle">商業動態統計速報 2026年11月分</p>
+ <p class="origsub">経済産業省　2026年12月28日公表</p>
+ <h4 id="ep61-s1">商業全体</h4>
+ <p>商業販売額は57兆7,500億円で、前年同月比+8.8%でした。季節調整済前月比では-1.6%です。10月は前年同月比+6.9%、季節調整済前月比+3.6%でした。</p>
+ <div class="fignote"><b>図表は省略しています。</b>原文の図表は載せず、本文と下の数字表で代替しています。</div>
+ <h4 id="ep61-s2">卸売業と小売業</h4>
+ <p>卸売業は44兆1,050億円で前年同月比+11.0%、季節調整済前月比-1.7%でした。小売業は13兆6,450億円で前年同月比+2.2%（10月の+3.7%から縮小）、季節調整済前月比-0.9%でした。</p>
+ <h4 id="ep61-s3">業種別・百貨店とスーパー</h4>
+ <p>機械器具は卸売で+18.6%、小売で-9.9%でした。衣服・身の回り品の卸売は-5.5%で、卸売で唯一の減少です。小売では自動車+7.9%、燃料+6.3%、飲食料品+0.4%、各種商品（百貨店など）-1.5%でした。</p>
+ <p>百貨店・スーパーは1兆9,690億円で-1.1%、既存店-1.0%、季節調整済前月比-1.3%でした。百貨店は5,617億円で、全店-1.4%、既存店+0.7%です。</p>
+ <h4 id="ep61-s4">主な数字の表</h4>
+ <p class="scrollhint">表は横にスクロールして読めます →</p><div class="tablewrap"><table><caption>主な数字（2026年11月分、速報値）</caption><tr><th>区分</th><th>販売額</th><th>前年同月比</th><th>季節調整済前月比</th></tr><tr><th>商業全体</th><td>57兆7,500億円</td><td>+8.8%</td><td>-1.6%</td></tr><tr><th>卸売業</th><td>44兆1,050億円</td><td>+11.0%</td><td>-1.7%</td></tr><tr><th>小売業</th><td>13兆6,450億円</td><td>+2.2%</td><td>-0.9%</td></tr><tr><th>機械器具（卸売／小売）</th><td>—</td><td>+18.6%／-9.9%</td><td>—</td></tr><tr><th>衣服・身の回り品（卸売）</th><td>—</td><td>-5.5%</td><td>—</td></tr><tr><th>自動車／燃料（小売）</th><td>—</td><td>+7.9%／+6.3%</td><td>—</td></tr><tr><th>飲食料品／各種商品（小売）</th><td>—</td><td>+0.4%／-1.5%</td><td>—</td></tr><tr><th>百貨店・スーパー</th><td>1兆9,690億円</td><td>-1.1%（既存店-1.0%）</td><td>-1.3%</td></tr><tr><th>百貨店</th><td>5,617億円</td><td>全店-1.4%（既存店+0.7%）</td><td>—</td></tr></table></div>
+ <h4 id="ep61-s5">注記</h4>
+ <p class="small">注記：速報値で、確報で改定されうる数字です。名目販売額で、数量ではありません。前年同月比はリンク係数調整、季節調整済前月比は2020年=100の指数によるものです。</p>
+ </div>
+ <div class="panel panel-easy"><h3>わかりやすく</h3><p class="disclaimer">これは原文ではなく、原文をもとにした言い換えです。資料そのものは「原文」モードで読めます。</p><p>卸売と小売の販売額を毎月調べる経済産業省の統計です。速報値なので、後で出る確報で数字が直ることがあります。金額の統計で、物価の変化は取り除かれていません。</p><ul><li>商業全体の販売額は57兆7,500億円で、一年前より8.8%増えました。ただし季節の動きを取り除いて前の月と比べると1.6%減っています。比べる相手で向きが変わります。</li><li>卸売は11.0%増と大きく伸びましたが、小売は2.2%増にとどまり、伸びは前の月より小さくなりました。機械器具は卸売で18.6%増、小売で9.9%減と逆向きです。</li><li>百貨店は全店で1.4%減、同じ店同士の既存店では0.7%増でした。店の数や顔ぶれの変化が入るかどうかで結論が変わります。</li></ul></div>
+ <div class="panel panel-points"><h3>要点だけ</h3><p class="disclaimer">これは原文ではなく、原文をもとにした言い換えです。資料そのものは「原文」モードで読めます。</p><ul><li>商業販売額57兆7,500億円、前年同月比+8.8%、季節調整済前月比-1.6%。</li><li>卸売+11.0%に対し小売+2.2%。機械器具は卸売+18.6%、小売-9.9%。</li><li>百貨店は全店-1.4%、既存店+0.7%。速報値で改定されうる。</li></ul><p class="asktitle">考える問い</p><ol><li>前年同月比+8.8%と季調済前月比-1.6%、どちらを今の勢いと見るか</li><li>卸売+11.0%と小売+2.2%の差は企業同士の取引と店頭のどちらが先に動いた姿か</li><li>百貨店の全店-1.4%と既存店+0.7%、どちらで店の実力を測るべきか</li></ol></div>
+ <div class="askbox"><p>考える問い</p><ol><li>前年同月比+8.8%と季調済前月比-1.6%、どちらを今の勢いと見るか</li><li>卸売+11.0%と小売+2.2%の差は企業同士の取引と店頭のどちらが先に動いた姿か</li><li>百貨店の全店-1.4%と既存店+0.7%、どちらで店の実力を測るべきか</li></ol></div>
+ <div class="nextnav"><a class="nextbtn" href="#ep62"><small>次の過去回</small>第62回 韓国の産業活動動向 2026年11月分を日本語訳で読む →</a><p class="back"><a href="#archive">← 過去回一覧に戻る</a></p></div>
+</article>
+<article class="article" id="ep60" hidden data-next="#ep61" data-nextlabel="次：第61回 →">
+ <p class="back"><a href="#archive">← 過去回一覧に戻る</a></p>
+ <p class="note">過去回アーカイブ｜2026年12月30日（水）掲載</p>
+ <p class="meta"><span class="badge">ブラジル</span><span>第60回</span><span>2026年12月29日発表</span></p>
+ <h1>ブラジルの失業率 2026年9〜11月を日本語訳で読む</h1>
+ <p class="lead big">失業率は5.0%で2012年開始の系列で最低、就業者は1億380万人で最高でした。ただし前年同期とは「安定」で、農業と工業では就業者が減り、インフォーマルは37.4%残っています。記録の見出しと内訳を訳文で読む。</p>
+ <div class="modeswitch" role="group" aria-label="読み方の切り替え"><span class="modelabel">読み方（全回共通）</span><div class="modebtns"><button type="button" data-setmode="original" aria-pressed="true">原文</button><button type="button" data-setmode="easy" aria-pressed="false">わかりやすく</button><button type="button" data-setmode="points" aria-pressed="false">要点だけ</button></div></div>
+ <div class="thread"><p><b>なぜこの資料か（3資料中3つ目・関係の薄い国を深く読む）</b></p><p>失業率5.0%で系列最低・就業者と所得が最高という記録の見出しと、前年比では安定・年の後半の季節性・農業と工業の減少・インフォーマル37.4%という原文の内訳の食い違いが見える。</p></div>
+ <div class="ep-listen"><p><b>この回を音声で聞くならポッドキャストアプリで</b>（第60回・14分31秒）</p><p>AndroidはAntennaPod、iPhoneはApple Podcasts。追加済みの人はそのまま再生してください。まだの人は初回だけ数分の追加が必要です。</p><a class="bglink" href="#antenna">追加手順を見る →</a></div>
+ <h3 class="origonly">数字の要点</h3><dl class="points origonly"><div class="point"><dt>失業率</dt><dd>5.0%（系列最低）<small>前四半期5.3%から-0.3ポイント、前年同期5.2%とは「安定」</small></dd></div><div class="point"><dt>就業者／失業者</dt><dd>1億380万人（最高）／550万人<small>就業者は前四半期比+31.6万人、前年比+77.5万人</small></dd></div><div class="point"><dt>就業比率</dt><dd>59.0%で安定<small>就業者の最高記録と合わせて読む</small></dd></div><div class="point"><dt>業種別</dt><dd>有意に増えた業種なし<small>農業等-20.2万人・一般工業-24.5万人</small></dd></div><div class="point"><dt>前年比で増えた業種</dt><dd>運輸・倉庫・郵便のみ<small>+7.6%、+45.2万人</small></dd></div><div class="point"><dt>平均実質所得／実質賃金総額</dt><dd>3,843レアル（最高）／3,940億レアル（記録）<small>所得は前四半期安定、前年比+2.8%</small></dd></div><div class="point"><dt>インフォーマル／不完全活用率</dt><dd>37.4%（3,880万人）／12.7%（1,440万人）<small>仕事探しを諦めた人240万人、労働力外6,660万人</small></dd></div></dl>
+ <div class="sourcebox"><p class="sourcelabel">出典（1次情報）</p>
+ <p>ブラジル地理統計院（IBGE）継続全国家計標本調査（PNAD Contínua）2026年9〜11月期<br>2026年12月29日発表（公式英語版）</p>
+ <p><a href="https://agenciadenoticias.ibge.gov.br/en/agencia-news/2184-news-agency/news/49202-unemployment-drops-to-5-0-in-quarter-ending-in-november-the-lowest-rate-in-time-series" target="_blank" rel="noopener">IBGEの公式英語版を開く ↗</a><br><span class="note">リンク先は英語です（公式英語版）。このページの日本語訳は公式訳ではなく、このページ用に訳したものです。訳だけで読めるので、開かなくても大丈夫です。直近3か月の移動四半期で、単月ではありません。</span></p></div>
+ <nav class="toc origonly" id="ep60-toc" aria-label="この資料の目次"><p>この資料の目次（タップで移動）</p><ol><li><a href="#ep60-s1">失業率と就業者</a></li><li><a href="#ep60-s2">業種別</a></li><li><a href="#ep60-s3">主な数字の表</a></li><li><a href="#ep60-s4">所得と働き方</a></li><li><a href="#ep60-s5">測定条件と注記</a></li></ol></nav>
+ <h3 class="origonly">日本語訳（IBGEの発表）</h3>
+ <div class="original origonly">
+ <p class="origtitle">ブラジルの失業率 2026年9〜11月期</p>
+ <p class="origsub">IBGE　2026年12月29日発表（公式英語版の日本語訳・公式訳ではありません）</p>
+ <h4 id="ep60-s1">失業率と就業者</h4>
+ <p>失業率は5.0%で、2012年開始の系列で最低でした。前四半期の5.3%から-0.3ポイント、前年同期の5.2%とは「安定」とされています。</p>
+ <p>失業者は550万人、就業者は1億380万人で最高でした。就業者は前四半期比+31.6万人、前年比+77.5万人で、就業比率は59.0%で安定しています。</p>
+ <div class="fignote"><b>図表は省略しています。</b>原文の図表は載せず、本文と下の数字表で代替しています。</div>
+ <h4 id="ep60-s2">業種別</h4>
+ <p>業種別では、有意に増えた業種はありませんでした。農業等は-20.2万人、一般工業は-24.5万人です。前年比で増えたのは運輸・倉庫・郵便のみ（+7.6%、+45.2万人）でした。</p>
+ <h4 id="ep60-s3">主な数字の表</h4>
+ <p class="scrollhint">表は横にスクロールして読めます →</p><div class="tablewrap"><table><caption>主な数字（2026年9〜11月期、移動四半期）</caption><tr><th>区分</th><th>数字</th><th>比べ方</th></tr><tr><th>失業率</th><td>5.0%（系列最低）</td><td>前四半期5.3%から-0.3ポイント、前年同期5.2%とは安定</td></tr><tr><th>就業者／失業者</th><td>1億380万人（最高）／550万人</td><td>就業者は前四半期比+31.6万人、前年比+77.5万人</td></tr><tr><th>就業比率</th><td>59.0%</td><td>安定</td></tr><tr><th>農業等／一般工業</th><td>-20.2万人／-24.5万人</td><td>有意に増えた業種なし</td></tr><tr><th>運輸・倉庫・郵便</th><td>+45.2万人</td><td>前年比+7.6%。前年比で増えたのはこの業種のみ</td></tr><tr><th>平均実質所得</th><td>3,843レアル（最高）</td><td>前四半期安定、前年比+2.8%</td></tr><tr><th>実質賃金総額</th><td>3,940億レアル（記録）</td><td>—</td></tr><tr><th>インフォーマル</th><td>37.4%（3,880万人）</td><td>—</td></tr><tr><th>不完全活用率</th><td>12.7%（1,440万人）</td><td>仕事探しを諦めた人240万人</td></tr></table></div>
+ <h4 id="ep60-s4">所得と働き方</h4>
+ <p>平均実質所得は3,843レアルで最高でした（前四半期安定、前年比+2.8%）。実質賃金総額は3,940億レアルで記録です。</p>
+ <p>インフォーマルは37.4%（3,880万人）、不完全活用率は12.7%（1,440万人）でした。仕事探しを諦めた人は240万人、労働力外は6,660万人です。</p>
+ <h4 id="ep60-s5">測定条件と注記</h4>
+ <p class="small">注記：直近3か月の移動四半期で、単月ではありません。発表文は季節調整率を提示しておらず、分析官が年の後半の季節性に言及しています。標本21.1万世帯の家計調査推計です。</p>
+ </div>
+ <div class="panel panel-easy"><h3>わかりやすく</h3><p class="disclaimer">これは原文ではなく、原文をもとにした言い換えです。資料そのものは「原文」モードで読めます。</p><p>ブラジルの家計調査による雇用の数字です。9月から11月の3か月をまとめたもので、11月単月ではありません。</p><ul><li>失業率は5.0%で、2012年に始まった系列で最も低くなりました。ただし一年前（5.2%）と比べると「安定」と発表文は書いていて、年の後半は仕事が増えやすい季節だという説明も付いています。</li><li>働く人は1億380万人で最も多く、平均所得も最も高くなりました。一方で、農業と工業では働く人が減り、有意に増えた業種はありませんでした。</li><li>正式な契約のない働き方（インフォーマル）は37.4%残っています。記録の見出しと、働き方の形は分けて読む必要があります。</li></ul></div>
+ <div class="panel panel-points"><h3>要点だけ</h3><p class="disclaimer">これは原文ではなく、原文をもとにした言い換えです。資料そのものは「原文」モードで読めます。</p><ul><li>失業率5.0%で系列最低（前四半期5.3%、前年同期5.2%とは「安定」）。就業者1億380万人で最高、就業比率59.0%で安定。</li><li>有意に増えた業種なし。農業等-20.2万人・一般工業-24.5万人。前年比で増えたのは運輸・倉庫・郵便のみ。</li><li>平均実質所得3,843レアル・賃金総額3,940億レアルで最高。インフォーマル37.4%、不完全活用率12.7%。</li></ul><p class="asktitle">考える問い</p><ol><li>失業率5.0%の最低記録は雇用の強さか季節の山か</li><li>就業者最高は広い業種にわたる拡大と言えるか</li><li>所得・賃金総額の最高記録は働き方の安定まで意味するか</li></ol></div>
+ <div class="askbox"><p>考える問い</p><ol><li>失業率5.0%の最低記録は雇用の強さか季節の山か？</li><li>就業者最高は広い業種にわたる拡大と言えるか？</li><li>所得・賃金総額の最高記録は働き方の安定まで意味するか？</li></ol></div>
+ <div class="nextnav"><a class="nextbtn" href="#ep61"><small>次の過去回</small>第61回 商業動態統計 2026年11月分を原文で読む →</a><p class="back"><a href="#archive">← 過去回一覧に戻る</a></p></div>
+</article>
+<article class="article" id="ep59" hidden data-next="#ep60" data-nextlabel="次：第60回 →">
+ <p class="back"><a href="#archive">← 過去回一覧に戻る</a></p>
+ <p class="note">過去回アーカイブ｜2026年12月30日（水）掲載</p>
+ <p class="meta"><span class="badge">韓国</span><span>第59回</span><span>2026年12月29日発表</span></p>
+ <h1>韓国の企業景況感 2026年12月を日本語訳で読む</h1>
+ <p class="lead big">全産業の企業景況感指数（CBSI）は100.7で前月比-2.8、2か月連続の低下です。ただし水準は長期平均の100をまだ上回り、2027年1月見通しは97.7でした。水準・方向・先行きで文が変わる指数を訳文で読む。</p>
+ <div class="modeswitch" role="group" aria-label="読み方の切り替え"><span class="modelabel">読み方（全回共通）</span><div class="modebtns"><button type="button" data-setmode="original" aria-pressed="true">原文</button><button type="button" data-setmode="easy" aria-pressed="false">わかりやすく</button><button type="button" data-setmode="points" aria-pressed="false">要点だけ</button></div></div>
+ <div class="thread"><p><b>なぜこの資料か（3資料中2つ目・関係の深い外国）</b></p><p>大きな落ち込みの見出しに対し、水準は長期平均100をまだ上回る。水準・方向・先行きで文が変わること、10月から新標本であることが原文注記で確認できる。</p></div>
+ <div class="ep-listen"><p><b>この回を音声で聞くならポッドキャストアプリで</b>（第59回・9分36秒）</p><p>AndroidはAntennaPod、iPhoneはApple Podcasts。追加済みの人はそのまま再生してください。まだの人は初回だけ数分の追加が必要です。</p><a class="bglink" href="#antenna">追加手順を見る →</a></div>
+ <h3 class="origonly">数字の要点</h3><dl class="points origonly"><div class="point"><dt>全産業CBSI</dt><dd>100.7（前月比-2.8）<small>10月104.2→11月103.5→12月100.7、2か月連続低下</small></dd></div><div class="point"><dt>製造業／非製造業</dt><dd>100.8（-4.0）／100.6（-1.9）<small>水準はどちらも長期平均100超え</small></dd></div><div class="point"><dt>製造業の項目別</dt><dd>業況75・新規受注87・生産92<small>在庫101（+2、逆向き系列）</small></dd></div><div class="point"><dt>非製造業の項目別</dt><dd>売上86・収益性84<small>どちらも前月比-1</small></dd></div><div class="point"><dt>2027年1月見通し</dt><dd>97.7<small>前回12月見通し102.0から-4.3。製造業99.6・非製造業96.3</small></dd></div><div class="point"><dt>ESI／循環変動成分</dt><dd>97.7（-2.2）／100.8（+0.7）<small>循環変動成分は季節・不規則要因を除いたもの</small></dd></div></dl>
+ <div class="sourcebox"><p class="sourcelabel">出典（1次情報）</p>
+ <p>韓国銀行「2026年12月 企業景気調査結果と経済心理指数（ESI）」<br>2026年12月29日発表（韓国語・英語原文）</p>
+ <p><a href="https://www.bok.or.kr/eng/bbs/E0000634/view.do?nttId=11068255&searchCnd=1&searchKwd=&depth2=400417&depth=400417&pageUnit=10&pageIndex=1&programType=newsDataEng&menuNo=400423&oldMenuNo=400417" target="_blank" rel="noopener">韓国銀行の英語ページを開く ↗</a><br><a href="https://www.bok.or.kr/fileSrc/eng/dcece0fb8c824505948cce137d2d9923/2/eaff67568c024095944b11be344de1bd.pdf" target="_blank" rel="noopener">添付PDF（英語）を開く ↗</a><br><span class="note">リンク先は英語です（原文は韓国語・英語）。このページの日本語訳は公式訳ではなく、このページ用に訳したものです。訳だけで読めるので、開かなくても大丈夫です。アンケートによる心理の指数で、実績ではありません。</span></p></div>
+ <nav class="toc origonly" id="ep59-toc" aria-label="この資料の目次"><p>この資料の目次（タップで移動）</p><ol><li><a href="#ep59-s1">全産業CBSI</a></li><li><a href="#ep59-s2">製造業・非製造業と項目別</a></li><li><a href="#ep59-s3">主な数字の表</a></li><li><a href="#ep59-s4">1月見通しとESI</a></li><li><a href="#ep59-s5">調査方法と注記</a></li></ol></nav>
+ <h3 class="origonly">日本語訳（韓国銀行の発表）</h3>
+ <div class="original origonly">
+ <p class="origtitle">2026年12月 企業景気調査結果と経済心理指数（ESI）</p>
+ <p class="origsub">韓国銀行　2026年12月29日発表（韓国語・英語原文の日本語訳・公式訳ではありません）</p>
+ <h4 id="ep59-s1">全産業CBSI</h4>
+ <p>12月の全産業CBSIは100.7で、前月比-2.8でした。10月104.2、11月103.5、12月100.7と推移し、2か月連続の低下です。6〜9月は97.7〜99.6で100未満でした。</p>
+ <div class="fignote"><b>図表は省略しています。</b>原文の図表は載せず、本文と下の数字表で代替しています。</div>
+ <h4 id="ep59-s2">製造業・非製造業と項目別</h4>
+ <p>製造業は100.8で前月比-4.0、非製造業は100.6で同-1.9でした。</p>
+ <p>項目別では、製造業の業況75（-4）、新規受注87（-4）、生産92（-3）、在庫101（+2、逆向き系列）、非製造業の売上86（-1）、収益性84（-1）です。</p>
+ <h4 id="ep59-s3">主な数字の表</h4>
+ <p class="scrollhint">表は横にスクロールして読めます →</p><div class="tablewrap"><table><caption>主な数字（2026年12月、CBSIの100は長期平均）</caption><tr><th>区分</th><th>指数</th><th>前月比</th></tr><tr><th>全産業CBSI</th><td>100.7</td><td>-2.8</td></tr><tr><th>製造業</th><td>100.8</td><td>-4.0</td></tr><tr><th>非製造業</th><td>100.6</td><td>-1.9</td></tr><tr><th>製造業・業況／新規受注／生産</th><td>75／87／92</td><td>-4／-4／-3</td></tr><tr><th>製造業・在庫（逆向き系列）</th><td>101</td><td>+2</td></tr><tr><th>非製造業・売上／収益性</th><td>86／84</td><td>-1／-1</td></tr><tr><th>2027年1月見通し</th><td>97.7</td><td>前回12月見通し102.0から-4.3</td></tr><tr><th>ESI／循環変動成分</th><td>97.7／100.8</td><td>-2.2／+0.7</td></tr></table></div>
+ <h4 id="ep59-s4">1月見通しとESI</h4>
+ <p>2027年1月見通しは97.7で、前回の12月見通し102.0から-4.3でした。内訳は製造業99.6、非製造業96.3です。</p>
+ <p>ESIは97.7で前月比-2.2、季節・不規則要因を除いた循環変動成分は100.8で同+0.7でした。</p>
+ <h4 id="ep59-s5">調査方法と注記</h4>
+ <p class="small">注記：調査は12月10〜17日に実施され、対象3,639社・回答3,471社でした。CBSIの100は2003年1月〜2025年12月の長期平均です。10月実績から新標本になっています。アンケートによる心理の指数で、実績ではありません。</p>
+ </div>
+ <div class="panel panel-easy"><h3>わかりやすく</h3><p class="disclaimer">これは原文ではなく、原文をもとにした言い換えです。資料そのものは「原文」モードで読めます。</p><p>韓国の企業に「景気はどうか」を聞いたアンケートの指数です。売上や生産の実績ではなく、気持ちの数字です。100が2003年以降の長期平均です。</p><ul><li>全産業は100.7で、前月から2.8ポイント下がり、2か月連続の低下です。ただし水準はまだ100を超えています。「悪化した」と「悪い水準にある」は別の話です。</li><li>製造業は100.8で4.0ポイント低下、新規受注と生産の項目も下がりました。非製造業は100.6で1.9ポイント低下です。</li><li>来年1月の見通しは97.7と100を下回りましたが、季節の動きを取り除いた成分は100.8で上がっています。10月から調査の標本が新しくなっている点にも注意が必要です。</li></ul></div>
+ <div class="panel panel-points"><h3>要点だけ</h3><p class="disclaimer">これは原文ではなく、原文をもとにした言い換えです。資料そのものは「原文」モードで読めます。</p><ul><li>全産業CBSI 100.7（-2.8、2か月連続低下）。水準は長期平均100超え。</li><li>製造業100.8（-4.0）、非製造業100.6（-1.9）。新規受注87・生産92、在庫101（逆向き系列）。</li><li>2027年1月見通し97.7、ESI 97.7、循環変動成分100.8（+0.7）。10月から新標本。</li></ul><p class="asktitle">考える問い</p><ol><li>100.7で100超なのに-2.8を良いと読むか悪化と読むか</li><li>新規受注・生産の低下と在庫（逆向き系列）の上昇をどう読むか</li><li>1月見通し97.7と循環変動成分100.8のどちらを先行き判断に使うか</li></ol></div>
+ <div class="askbox"><p>考える問い</p><ol><li>100.7で100超なのに-2.8を良いと読むか悪化と読むか？</li><li>新規受注・生産の低下と在庫（逆向き系列）の上昇をどう読むか？</li><li>1月見通し97.7と循環変動成分100.8のどちらを先行き判断に使うか？</li></ol></div>
+ <div class="nextnav"><a class="nextbtn" href="#ep60"><small>次の過去回</small>第60回 ブラジルの失業率 2026年9〜11月を日本語訳で読む →</a><p class="back"><a href="#archive">← 過去回一覧に戻る</a></p></div>
+</article>
+<article class="article" id="ep58" hidden data-next="#ep59" data-nextlabel="次：第59回 →">
+ <p class="back"><a href="#archive">← 過去回一覧に戻る</a></p>
+ <p class="note">過去回アーカイブ｜2026年12月30日（水）掲載</p>
+ <p class="meta"><span class="badge">日本</span><span>第58回</span><span>2026年12月28日公表</span></p>
+ <h1>日銀の主な意見 2026年12月会合を原文で読む</h1>
+ <p class="lead big">政策金利は1.25%程度から1.5%程度へ引き上げられました（賛成7・反対2）。ただし主な意見には、利上げ継続の意見と並んで据え置きの意見、消費の弱さ、利下げに触れる意見まで載っています。決まった方向と委員の迷いの幅を分けて読む。</p>
+ <div class="modeswitch" role="group" aria-label="読み方の切り替え"><span class="modelabel">読み方（全回共通）</span><div class="modebtns"><button type="button" data-setmode="original" aria-pressed="true">原文</button><button type="button" data-setmode="easy" aria-pressed="false">わかりやすく</button><button type="button" data-setmode="points" aria-pressed="false">要点だけ</button></div></div>
+ <div class="thread"><p><b>なぜこの資料か（3資料中1つ目・日本の現在地）</b></p><p>「利上げ継続・引き締めまで相当な距離」の見出しに対し、原文には据え置き意見、消費の弱さ、利下げに触れる意見まで並ぶ。決まった方向と委員の迷いの幅を分けて読める。</p></div>
+ <div class="ep-listen"><p><b>この回を音声で聞くならポッドキャストアプリで</b>（第58回・5分18秒）</p><p>AndroidはAntennaPod、iPhoneはApple Podcasts。追加済みの人はそのまま再生してください。まだの人は初回だけ数分の追加が必要です。</p><a class="bglink" href="#antenna">追加手順を見る →</a></div>
+ <h3 class="origonly">数字の要点</h3><dl class="points origonly"><div class="point"><dt>政策金利</dt><dd>1.25%程度→1.5%程度<small>賛成7・反対2（12月18日決定文）</small></dd></div><div class="point"><dt>基調的な物価上昇率</dt><dd>2%程度<small>金融環境は緩和的で、利上げ継続が適当という意見</small></dd></div><div class="point"><dt>引き締めまでの距離</dt><dd>「相当な距離」<small>円安で見送るリスクは大きいという意見も</small></dd></div><div class="point"><dt>個人消費</dt><dd>2四半期連続減少<small>10月以降はほぼ横ばい</small></dd></div><div class="point"><dt>生鮮食品とエネルギーを除く物価</dt><dd>伸び率は低下<small>基調は必ずしも加速していないという見方</small></dd></div><div class="point"><dt>資料の性質</dt><dd>発言者名なし<small>本人が要約し議長が編集。決定や議事要旨ではない</small></dd></div></dl>
+ <div class="sourcebox"><p class="sourcelabel">出典（1次情報）</p>
+ <p>日本銀行「金融政策決定会合における主な意見」（2026年12月17・18日会合）<br>2026年12月28日公表</p>
+ <p><a href="https://www.boj.or.jp/mopo/mpmsche_minu/opinion_2026/opi261218.pdf" target="_blank" rel="noopener">日本銀行「主な意見」のPDFを開く ↗</a><br><a href="https://www.boj.or.jp/mopo/mpmdeci/mpr_2026/k261218a.pdf" target="_blank" rel="noopener">12月18日の決定文のPDFを開く ↗</a><br><span class="note">このページには決定の数字と主な意見の論点を抜粋しています。図表は省略し、下の論点表で代替しています。「主な意見」は発言者名なし・本人が要約し議長が編集した資料で、決定や議事要旨ではありません。</span></p></div>
+ <nav class="toc origonly" id="ep58-toc" aria-label="この資料の目次"><p>この資料の目次（タップで移動）</p><ol><li><a href="#ep58-s1">決定と資料の性質</a></li><li><a href="#ep58-s2">利上げ継続の意見</a></li><li><a href="#ep58-s3">据え置きと消費の弱さ</a></li><li><a href="#ep58-s4">主な数字・論点の表</a></li><li><a href="#ep58-s5">注記</a></li></ol></nav>
+ <h3 class="origonly">原文抜粋（日本銀行の主な意見）</h3>
+ <div class="original origonly">
+ <p class="origtitle">金融政策決定会合における主な意見</p>
+ <p class="origsub">日本銀行　2026年12月17・18日会合　2026年12月28日公表</p>
+ <h4 id="ep58-s1">決定と資料の性質</h4>
+ <p>政策金利は従来の1.25%程度から1.5%程度へ引き上げられました（賛成7・反対2、12月18日決定文）。</p>
+ <p>「主な意見」は発言者名なしで、本人が要約し議長が編集した資料です。決定そのものでも、議事要旨でもありません。意見の幅を読むための資料です。</p>
+ <div class="fignote"><b>図表は省略しています。</b>原文の図表は載せず、本文と下の論点表で代替しています。</div>
+ <h4 id="ep58-s2">利上げ継続の意見</h4>
+ <p>基調的な物価上昇率は2%程度で、金融環境は緩和的であるため、利上げ継続が適当であるという意見があります。引き締めゾーンまで相当な距離がある、円安で見送るリスクは大きい、という意見も並びます。</p>
+ <h4 id="ep58-s3">据え置きと消費の弱さ</h4>
+ <p>一方で、据え置き・現状維持の意見もあります。個人消費は2四半期連続で減少し、10月以降はほぼ横ばいです。生鮮食品とエネルギーを除く物価は伸び率が低下し、基調は必ずしも加速していないという見方もあります。</p>
+ <p>来年春の消費税減税の影響を確認する必要があることや、景気の勢いが転換した場合の利下げに触れる意見も載っています。</p>
+ <h4 id="ep58-s4">主な数字・論点の表</h4>
+ <p class="scrollhint">表は横にスクロールして読めます →</p><div class="tablewrap"><table><caption>主な数字・論点（2026年12月会合）</caption><tr><th>区分</th><th>数字・意見</th></tr><tr><th>政策金利</th><td>1.25%程度→1.5%程度（賛成7・反対2）</td></tr><tr><th>基調的な物価上昇率</th><td>2%程度。金融環境は緩和的で利上げ継続が適当という意見</td></tr><tr><th>引き締めまでの距離</th><td>相当な距離。円安で見送るリスクは大きいという意見</td></tr><tr><th>個人消費</th><td>2四半期連続減少、10月以降ほぼ横ばい</td></tr><tr><th>生鮮食品とエネルギーを除く物価</th><td>伸び率は低下。基調は必ずしも加速していないという見方</td></tr><tr><th>その他の論点</th><td>来年春の消費税減税の影響確認、勢い転換時の利下げ言及</td></tr></table></div>
+ <h4 id="ep58-s5">注記</h4>
+ <p class="small">注記：「主な意見」は発言者名なし・本人が要約し議長が編集した資料で、決定や議事要旨ではありません。</p>
+ </div>
+ <div class="panel panel-easy"><h3>わかりやすく</h3><p class="disclaimer">これは原文ではなく、原文をもとにした言い換えです。資料そのものは「原文」モードで読めます。</p><p>日本銀行が金利を決めた会合で、委員たちが何を言ったかを名前なしで並べた公式資料です。決定そのものではなく、意見の幅を読むための資料です。</p><ul><li>金利は1.25%程度から1.5%程度へ上がりました（賛成7・反対2）。物価の基調が2%程度で、金融環境はまだ緩和的だから利上げを続けるのが適当だ、引き締めまでは相当な距離がある、という意見があります。</li><li>一方で、今回は据え置いて様子を見てもよいという意見もあります。個人消費は2四半期続けて減り、10月以降もほぼ横ばいです。</li><li>景気の勢いが転換したら利下げも含めて対応する必要がある、という意見まで載っています。見出しの「利上げ継続」だけでは幅が見えません。</li></ul></div>
+ <div class="panel panel-points"><h3>要点だけ</h3><p class="disclaimer">これは原文ではなく、原文をもとにした言い換えです。資料そのものは「原文」モードで読めます。</p><ul><li>政策金利1.25%程度→1.5%程度（賛成7・反対2）。</li><li>利上げ継続・引き締めまで相当な距離という意見と、据え置き・現状維持の意見が並ぶ。</li><li>個人消費は2四半期連続減少・10月以降ほぼ横ばい。勢い転換時の利下げ言及もある。</li></ul><p class="asktitle">考える問い</p><ol><li>1.5%程度でも緩和的という意見と消費の弱さ、重く見るのは金利か消費か</li><li>円安による物価の上振れと過去の利上げの時間差の影響、どちらが先に表れるか</li><li>利上げ継続と利下げも含める対応の境目をどこで見分けるか</li></ol></div>
+ <div class="askbox"><p>考える問い</p><ol><li>1.5%程度でも緩和的という意見と消費の弱さ、重く見るのは金利か消費か？</li><li>円安による物価の上振れと過去の利上げの時間差の影響、どちらが先に表れるか？</li><li>利上げ継続と利下げも含める対応の境目をどこで見分けるか？</li></ol></div>
+ <div class="nextnav"><a class="nextbtn" href="#ep59"><small>次の過去回</small>第59回 韓国の企業景況感 2026年12月を日本語訳で読む →</a><p class="back"><a href="#archive">← 過去回一覧に戻る</a></p></div>
+</article>
+<article class="article" id="ep57" hidden data-next="#ep58" data-nextlabel="次：第58回 →">
+ <p class="back"><a href="#archive">← 過去回一覧に戻る</a></p>
+ <p class="note">過去回アーカイブ｜2026年12月29日（火）掲載</p>
+ <p class="meta"><span class="badge">メキシコ</span><span>第57回</span><span>2026年12月23日発表</span></p>
+ <h1>メキシコの商品貿易収支 2026年11月分を日本語訳で読む</h1>
+ <p class="lead big">輸出は前年同月比+44.3%、黒字は1,257.9百万ドル。ただし原数値の黒字は拡大する一方で季節調整値の黒字は縮小し、輸出急増は米国向けと電気・電子機器に偏っています。速報を訳文で読む。</p>
+ <div class="modeswitch" role="group" aria-label="読み方の切り替え"><span class="modelabel">読み方（全回共通）</span><div class="modebtns"><button type="button" data-setmode="original" aria-pressed="true">原文</button><button type="button" data-setmode="easy" aria-pressed="false">わかりやすく</button><button type="button" data-setmode="points" aria-pressed="false">要点だけ</button></div></div>
+ <div class="thread"><p><b>なぜこの資料か（3資料中3つ目・関係の薄い国を深く読む）</b></p><p>原数値の黒字は拡大する一方で季節調整値の黒字は縮小し、輸出急増の中身も米国向けと電気・電子機器に偏る。物差しと偏りで結論が変わることが原文で追える。</p></div>
+ <div class="ep-listen"><p><b>この回を音声で聞くならポッドキャストアプリで</b>（第57回・15分30秒）</p><p>AndroidはAntennaPod、iPhoneはApple Podcasts。追加済みの人はそのまま再生してください。まだの人は初回だけ数分の追加が必要です。</p><a class="bglink" href="#antenna">追加手順を見る →</a></div>
+ <h3 class="origonly">数字の要点</h3><dl class="points origonly"><div class="point"><dt>輸出／輸入（11月）</dt><dd>81,321.3百万ドル（+44.3%）／80,063.4百万ドル（+43.6%）<small>前年同月比。黒字は1,257.9百万ドル</small></dd></div><div class="point"><dt>黒字（原数値）</dt><dd>298→1,258百万ドルへ拡大<small>10月から11月</small></dd></div><div class="point"><dt>黒字（季節調整値）</dt><dd>1,816→783百万ドルへ縮小<small>季節調整の前月比は輸出+1.19%、輸入+2.52%</small></dd></div><div class="point"><dt>米国向け非石油輸出</dt><dd>+54.9%（シェア85.44%）<small>その他向けは+0.3%</small></dd></div><div class="point"><dt>電気・電子機器／自動車</dt><dd>+119.9%／+0.7%<small>中間財輸入は+51.4%</small></dd></div><div class="point"><dt>累計1〜11月</dt><dd>黒字10,810百万ドル<small>前年同期は赤字2,258百万ドル。非石油黒字44,199百万ドル、石油赤字33,389百万ドル</small></dd></div></dl>
+ <div class="sourcebox"><p class="sourcelabel">出典（1次情報）</p>
+ <p>INEGI（SAT・経済省・メキシコ中央銀行と共同作成）「Balanza Comercial de Mercancías de México」2026年11月分<br>2026年12月23日発表（スペイン語、速報値）</p>
+ <p><a href="https://www.inegi.org.mx/contenidos/saladeprensa/boletines/2026/comext_o/balcom_o2026_12.pdf" target="_blank" rel="noopener">発表元のスペイン語PDFを開く ↗</a><br><span class="note">リンク先はスペイン語です。このページの日本語訳は公式訳ではなく、このページ用に訳したものです。訳だけで読めるので、開かなくても大丈夫です。速報値で、改定される可能性があります。</span></p></div>
+ <nav class="toc origonly" id="ep57-toc" aria-label="この資料の目次"><p>この資料の目次（タップで移動）</p><ol><li><a href="#ep57-s1">11月の輸出入と黒字</a></li><li><a href="#ep57-s2">季節調整値では逆向き</a></li><li><a href="#ep57-s3">主な数字の表</a></li><li><a href="#ep57-s4">米国向けと品目の偏り</a></li><li><a href="#ep57-s5">累計と注記</a></li></ol></nav>
+ <h3 class="origonly">日本語訳（INEGIの発表）</h3>
+ <div class="original origonly">
+ <p class="origtitle">メキシコの商品貿易収支 2026年11月分</p>
+ <p class="origsub">INEGI　2026年12月23日発表（スペイン語原文の日本語訳・公式訳ではありません）</p>
+ <h4 id="ep57-s1">11月の輸出入と黒字</h4>
+ <p>11月の輸出は81,321.3百万ドルで前年同月比+44.3%、輸入は80,063.4百万ドルで同+43.6%、黒字は1,257.9百万ドルでした。</p>
+ <div class="fignote"><b>図表は省略しています。</b>原文の図表は載せず、本文と下の数字表で代替しています。</div>
+ <h4 id="ep57-s2">季節調整値では逆向き</h4>
+ <p>原数値の黒字は10月の298百万ドルから11月の1,258百万ドルへ拡大する一方、季節調整値の黒字は1,816百万ドルから783百万ドルへ縮小しました。季節調整値の前月比は、輸出+1.19%、輸入+2.52%です。</p>
+ <h4 id="ep57-s3">主な数字の表</h4>
+ <p class="scrollhint">表は横にスクロールして読めます →</p><div class="tablewrap"><table><caption>主な数字（2026年11月、速報値）</caption><tr><th>区分</th><th>数字</th><th>比べ方</th></tr><tr><th>輸出</th><td>81,321.3百万ドル</td><td>前年同月比+44.3%、季節調整前月比+1.19%</td></tr><tr><th>輸入</th><td>80,063.4百万ドル</td><td>前年同月比+43.6%、季節調整前月比+2.52%</td></tr><tr><th>黒字（原数値）</th><td>1,257.9百万ドル</td><td>10月298百万ドルから拡大</td></tr><tr><th>黒字（季節調整値）</th><td>783百万ドル</td><td>10月1,816百万ドルから縮小</td></tr><tr><th>米国向け非石油輸出</th><td>シェア85.44%</td><td>+54.9%（その他+0.3%）</td></tr><tr><th>電気・電子機器／自動車</th><td>+119.9%／+0.7%</td><td>中間財輸入+51.4%</td></tr></table></div>
+ <h4 id="ep57-s4">米国向けと品目の偏り</h4>
+ <p>非石油輸出の米国向けは+54.9%に対しその他は+0.3%で、米国シェアは85.44%でした。電気・電子機器は+119.9%に対し自動車は+0.7%、中間財輸入は+51.4%です。</p>
+ <h4 id="ep57-s5">累計と注記</h4>
+ <p>累計1〜11月は黒字10,810百万ドル（前年同期は赤字2,258百万ドル）で、非石油黒字44,199百万ドルに対し石油赤字33,389百万ドルでした。</p>
+ <p class="small">注記：速報値で、改定される可能性があります。</p>
+ </div>
+ <div class="panel panel-easy"><h3>わかりやすく</h3><p class="disclaimer">これは原文ではなく、原文をもとにした言い換えです。資料そのものは「原文」モードで読めます。</p><p>メキシコの「もの」の輸出入の速報です。比べ方によって黒字の向きが逆に見えます。</p><ul><li>11月の輸出は81,321.3百万ドルで前年同月比+44.3%、輸入は80,063.4百万ドルで+43.6%、黒字は1,257.9百万ドルでした。</li><li>そのままの数字では黒字は10月の298百万ドルから広がりましたが、季節の動きをならすと黒字は1,816百万ドルから783百万ドルへ縮んでいます。</li><li>輸出の伸びは米国向け（+54.9%、シェア85.44%）と電気・電子機器（+119.9%）に偏り、自動車は+0.7%でした。1〜11月の累計では非石油が黒字44,199百万ドル、石油が赤字33,389百万ドルです。速報値で改定の可能性があります。</li></ul></div>
+ <div class="panel panel-points"><h3>要点だけ</h3><p class="disclaimer">これは原文ではなく、原文をもとにした言い換えです。資料そのものは「原文」モードで読めます。</p><ul><li>11月輸出81,321.3百万ドル（+44.3%）、輸入80,063.4百万ドル（+43.6%）、黒字1,257.9百万ドル。</li><li>原数値の黒字は298→1,258百万ドルへ拡大、季節調整の黒字は1,816→783百万ドルへ縮小。</li><li>米国向け+54.9%（シェア85.44%）、電気・電子機器+119.9%、自動車+0.7%。速報値。</li></ul><p class="asktitle">考える問い</p><ol><li>貿易の勢いは強まっていると言ってよいのはどの物差しか</li><li>輸出急増は売り先と品目が広がった結果と言えるか</li><li>黒字は石油の弱さが消えたことを意味するか</li></ol></div>
+ <div class="askbox"><p>考える問い</p><ol><li>貿易の勢いは強まっていると言ってよいのはどの物差しか？</li><li>輸出急増は売り先と品目が広がった結果と言えるか？</li><li>黒字は石油の弱さが消えたことを意味するか？</li></ol></div>
+ <div class="nextnav"><a class="nextbtn" href="#ep58"><small>次の過去回</small>第58回 日銀の主な意見 2026年12月会合を原文で読む →</a><p class="back"><a href="#archive">← 過去回一覧に戻る</a></p></div>
+</article>
+<article class="article" id="ep56" hidden data-next="#ep57" data-nextlabel="次：第57回 →">
+ <p class="back"><a href="#archive">← 過去回一覧に戻る</a></p>
+ <p class="note">過去回アーカイブ｜2026年12月29日（火）掲載</p>
+ <p class="meta"><span class="badge">米国</span><span>第56回</span><span>2026年12月28日発表</span></p>
+ <h1>米国の財貿易と在庫 2026年11月分速報を日本語訳で読む</h1>
+ <p class="lead big">財の貿易赤字は1,627億ドルへ拡大しました。ただし輸入増の中心は消費財ではなく資本財で、卸売・小売在庫の前月比は原文で「ゼロと区別できない」誤差の範囲です。速報を訳文で読む。</p>
+ <div class="modeswitch" role="group" aria-label="読み方の切り替え"><span class="modelabel">読み方（全回共通）</span><div class="modebtns"><button type="button" data-setmode="original" aria-pressed="true">原文</button><button type="button" data-setmode="easy" aria-pressed="false">わかりやすく</button><button type="button" data-setmode="points" aria-pressed="false">要点だけ</button></div></div>
+ <div class="thread"><p><b>なぜこの資料か（3資料中2つ目・関係の深い外国）</b></p><p>財の貿易赤字拡大の中心が消費財ではなく資本財輸入にある偏りと、在庫の月次変化が原文注記で「ゼロと区別できない」誤差の範囲にあることが、見出しの断定と原文の判断の差として確認できる。</p></div>
+ <div class="ep-listen"><p><b>この回を音声で聞くならポッドキャストアプリで</b>（第56回・9分50秒）</p><p>AndroidはAntennaPod、iPhoneはApple Podcasts。追加済みの人はそのまま再生してください。まだの人は初回だけ数分の追加が必要です。</p><a class="bglink" href="#antenna">追加手順を見る →</a></div>
+ <h3 class="origonly">数字の要点</h3><dl class="points origonly"><div class="point"><dt>財の貿易赤字</dt><dd>1,627億ドル（+8.7%）<small>10月1,497億ドルから+130億ドル。9月1,352億ドル、前年同月868億ドル</small></dd></div><div class="point"><dt>財輸出／財輸入</dt><dd>2,109億ドル（-3.0%）／3,736億ドル（+1.8%）<small>前月比。前年同月比は輸出+14.5%、輸入+37.8%</small></dd></div><div class="point"><dt>資本財輸入／消費財輸入</dt><dd>前年同月比+76.9%／+2.4%<small>前月比は資本財+5.2%、消費財+0.1%</small></dd></div><div class="point"><dt>資本財輸出</dt><dd>前年同月比+30.0%<small>輸入だけでなく輸出も増えた</small></dd></div><div class="point"><dt>卸売在庫</dt><dd>1兆280億ドル（前月比+0.2%）<small>±0.4%でゼロと区別できない。前年同月比+8.5%</small></dd></div><div class="point"><dt>小売在庫</dt><dd>8,916億ドル（前月比-0.1%）<small>±0.2%でゼロと区別できない。前年同月比+4.6%</small></dd></div></dl>
+ <div class="sourcebox"><p class="sourcelabel">出典（1次情報）</p>
+ <p>米国センサス局「Monthly Advance Economic Indicators Report, November 2026」<br>2026年12月28日発表（英語、Release Number: CB26-208）</p>
+ <p><a href="https://www.census.gov/econ/indicators/advance_report.pdf" target="_blank" rel="noopener">発表元の英語PDFを開く ↗</a><br><span class="note">リンク先は英語です。このページの日本語訳は公式訳ではなく、このページ用に訳したものです。訳だけで読めるので、開かなくても大丈夫です。貿易は財のみでサービスは含まれません。在庫は標本調査で、改定があります。</span></p></div>
+ <nav class="toc origonly" id="ep56-toc" aria-label="この資料の目次"><p>この資料の目次（タップで移動）</p><ol><li><a href="#ep56-s1">財の貿易赤字</a></li><li><a href="#ep56-s2">資本財と消費財</a></li><li><a href="#ep56-s3">主な数字の表</a></li><li><a href="#ep56-s4">在庫と誤差</a></li><li><a href="#ep56-s5">測定条件と注記</a></li></ol></nav>
+ <h3 class="origonly">日本語訳（米国センサス局の速報）</h3>
+ <div class="original origonly">
+ <p class="origtitle">米国の財貿易と在庫 2026年11月分速報</p>
+ <p class="origsub">米国センサス局　2026年12月28日発表（英語原文の日本語訳・公式訳ではありません）</p>
+ <h4 id="ep56-s1">財の貿易赤字</h4>
+ <p>11月の財の貿易赤字は1,627億ドルで、10月の1,497億ドルから130億ドル（+8.7%）拡大しました。9月は1,352億ドル、前年同月は868億ドルでした。</p>
+ <p>財輸出は2,109億ドルで前月比-3.0%（10月+4.1%）、前年同月比+14.5%です。財輸入は3,736億ドルで前月比+1.8%（10月+6.7%）、前年同月比+37.8%でした。</p>
+ <div class="fignote"><b>図表は省略しています。</b>原文の図表は載せず、本文と下の数字表で代替しています。</div>
+ <h4 id="ep56-s2">資本財と消費財</h4>
+ <p>資本財輸入は前年同月比+76.9%（前月比+5.2%）に対し、消費財輸入は同+2.4%（前月比+0.1%）でした。資本財輸出は前年同月比+30.0%です。</p>
+ <h4 id="ep56-s3">主な数字の表</h4>
+ <p class="scrollhint">表は横にスクロールして読めます →</p><div class="tablewrap"><table><caption>主な数字（2026年11月、季節調整済み・価格未調整）</caption><tr><th>区分</th><th>数字</th><th>前月比</th><th>前年同月比</th></tr><tr><th>財の貿易赤字</th><td>1,627億ドル</td><td>+8.7%（+130億ドル）</td><td>前年同月868億ドル</td></tr><tr><th>財輸出</th><td>2,109億ドル</td><td>-3.0%</td><td>+14.5%</td></tr><tr><th>財輸入</th><td>3,736億ドル</td><td>+1.8%</td><td>+37.8%</td></tr><tr><th>資本財輸入</th><td>—</td><td>+5.2%</td><td>+76.9%</td></tr><tr><th>消費財輸入</th><td>—</td><td>+0.1%</td><td>+2.4%</td></tr><tr><th>卸売在庫</th><td>1兆280億ドル</td><td>+0.2%（±0.4%）</td><td>+8.5%</td></tr><tr><th>小売在庫</th><td>8,916億ドル</td><td>-0.1%（±0.2%）</td><td>+4.6%</td></tr></table></div>
+ <h4 id="ep56-s4">在庫と誤差</h4>
+ <p>卸売在庫は1兆280億ドルで前月比+0.2%（±0.4%）、前年同月比+8.5%でした。90%信頼区間がゼロを含み、「ゼロと区別できない」と原文に明記されています。耐久財は+1.1%、非耐久財は-1.2%です。</p>
+ <p>小売在庫は8,916億ドルで前月比-0.1%（±0.2%）、前年同月比+4.6%でした。こちらも「ゼロと区別できない」範囲です。</p>
+ <h4 id="ep56-s5">測定条件と注記</h4>
+ <p class="small">注記：季節調整済み・価格未調整です。貿易は財のみでほぼ完全集計（完全版は次回FT-900）、在庫は標本調査で改定があります。輸入は関税・運賃・保険を含まず、輸出は港までの費用を含みます。</p>
+ </div>
+ <div class="panel panel-easy"><h3>わかりやすく</h3><p class="disclaimer">これは原文ではなく、原文をもとにした言い換えです。資料そのものは「原文」モードで読めます。</p><p>アメリカの「もの」の輸出入と、卸売・小売の在庫の速報です。サービスは含まれていません。</p><ul><li>11月の財の貿易赤字は1,627億ドルで、10月の1,497億ドルから広がりました。輸出は前月比-3.0%、輸入は+1.8%です。</li><li>輸入の増え方の中心は、消費財（前年同月比+2.4%）ではなく、機械などの資本財（同+76.9%）です。何を輸入しているかで読みが変わります。</li><li>卸売在庫は前月比+0.2%、小売在庫は-0.1%ですが、どちらも原文で「ゼロと区別できない」誤差の範囲と明記されています。増えた・減ったと断定できる数字ではありません。標本調査なので改定もあります。</li></ul></div>
+ <div class="panel panel-points"><h3>要点だけ</h3><p class="disclaimer">これは原文ではなく、原文をもとにした言い換えです。資料そのものは「原文」モードで読めます。</p><ul><li>財の貿易赤字1,627億ドル（10月1,497億ドル、+8.7%）。輸出-3.0%、輸入+1.8%（前月比）。</li><li>資本財輸入は前年同月比+76.9%、消費財輸入は同+2.4%。資本財輸出は同+30.0%。</li><li>卸売在庫+0.2%・小売在庫-0.1%（前月比）はどちらも誤差の範囲で、ゼロと区別できない。財のみ、サービス含まず。</li></ul><p class="asktitle">考える問い</p><ol><li>資本財輸入+76.9%は将来の生産力を高める投資か国内で作れないものへの依存の深化か</li><li>卸売在庫+8.5%（前年比）でも前月比+0.2%が誤差の範囲のとき積み上がり続けていると言えるか</li><li>サービスを含まない財の赤字だけで対外収支全体が同じだけ悪化したと言えるか</li></ol></div>
+ <div class="askbox"><p>考える問い</p><ol><li>資本財輸入+76.9%は将来の生産力を高める投資か国内で作れないものへの依存の深化か？</li><li>卸売在庫+8.5%（前年比）でも前月比+0.2%が誤差の範囲のとき積み上がり続けていると言えるか？</li><li>サービスを含まない財の赤字だけで対外収支全体が同じだけ悪化したと言えるか？</li></ol></div>
+ <div class="nextnav"><a class="nextbtn" href="#ep57"><small>次の過去回</small>第57回 メキシコの商品貿易収支 2026年11月分を日本語訳で読む →</a><p class="back"><a href="#archive">← 過去回一覧に戻る</a></p></div>
+</article>
+<article class="article" id="ep55" hidden data-next="#ep56" data-nextlabel="次：第56回 →">
+ <p class="back"><a href="#archive">← 過去回一覧に戻る</a></p>
+ <p class="note">過去回アーカイブ｜2026年12月29日（火）掲載</p>
+ <p class="meta"><span class="badge">日本</span><span>第55回</span><span>2026年12月28日発表</span></p>
+ <h1>鉱工業生産 2026年11月分を原文で読む</h1>
+ <p class="lead big">生産指数は102.6で前月比+0.2%。ただし基調判断は「生産は一進一退」で、出荷は-1.3%、在庫は+2.4%でした。2027年1月の生産計画+13.6%と、計画・実績のずれまで原文抜粋で読む。</p>
+ <div class="modeswitch" role="group" aria-label="読み方の切り替え"><span class="modelabel">読み方（全回共通）</span><div class="modebtns"><button type="button" data-setmode="original" aria-pressed="true">原文</button><button type="button" data-setmode="easy" aria-pressed="false">わかりやすく</button><button type="button" data-setmode="points" aria-pressed="false">要点だけ</button></div></div>
+ <div class="thread"><p><b>なぜこの資料か（3資料中1つ目・日本の現在地）</b></p><p>「生産2か月ぶり増」の見出しに対し原文の基調判断は「生産は一進一退」で、出荷は減り在庫が増えた。大きな1月計画と計画・実績のずれも原文で確認できる。</p></div>
+ <div class="ep-listen"><p><b>この回を音声で聞くならポッドキャストアプリで</b>（第55回・5分31秒）</p><p>AndroidはAntennaPod、iPhoneはApple Podcasts。追加済みの人はそのまま再生してください。まだの人は初回だけ数分の追加が必要です。</p><a class="bglink" href="#antenna">追加手順を見る →</a></div>
+ <h3 class="origonly">数字の要点</h3><dl class="points origonly"><div class="point"><dt>生産指数</dt><dd>102.6（前月比+0.2%）<small>9月+2.0%→10月-1.6%→11月+0.2%。基調判断「生産は一進一退」</small></dd></div><div class="point"><dt>出荷／在庫</dt><dd>100.1（-1.3%）／101.0（+2.4%）<small>前月比。在庫率は110.8で+5.3%</small></dd></div><div class="point"><dt>前年同月比（原指数）</dt><dd>生産+4.8%・出荷+2.4%・在庫+3.0%<small>2020年=100の数量指数</small></dd></div><div class="point"><dt>生産計画</dt><dd>12月+2.4%／2027年1月+13.6%<small>補正値は12月+1.8%</small></dd></div><div class="point"><dt>計画と実績</dt><dd>11月は補正値2.3%に対し実績+0.2%<small>計画はそのまま実績にはならない</small></dd></div><div class="point"><dt>DI</dt><dd>-4.4（前月-8.1）<small>強気24.7%・弱気29.1%</small></dd></div></dl>
+ <div class="sourcebox"><p class="sourcelabel">出典（1次情報）</p>
+ <p>経済産業省「鉱工業指数 2026年11月分 結果の概要（速報）」および「製造工業生産予測指数 2026年12月調査」<br>2026年12月28日発表</p>
+ <p><a href="https://www.meti.go.jp/statistics/tyo/iip/result-1.html" target="_blank" rel="noopener">経済産業省の鉱工業指数のページを開く ↗</a><br><a href="https://www.meti.go.jp/statistics/tyo/yosoku/result-1.html" target="_blank" rel="noopener">製造工業生産予測指数のページを開く ↗</a><br><span class="note">このページには基調判断・生産・出荷・在庫・生産計画・注記を抜粋しています。図表は省略し、下の数字表で代替しています。速報のため、確報で改定される可能性があります。</span></p></div>
+ <nav class="toc origonly" id="ep55-toc" aria-label="この資料の目次"><p>この資料の目次（タップで移動）</p><ol><li><a href="#ep55-s1">基調判断と生産</a></li><li><a href="#ep55-s2">出荷・在庫・在庫率</a></li><li><a href="#ep55-s3">主な数字の表</a></li><li><a href="#ep55-s4">生産計画とDI</a></li><li><a href="#ep55-s5">注記</a></li></ol></nav>
+ <h3 class="origonly">原文抜粋（経済産業省の結果の概要）</h3>
+ <div class="original origonly">
+ <p class="origtitle">鉱工業指数 2026年11月分 結果の概要（速報）</p>
+ <p class="origsub">経済産業省　2026年12月28日発表</p>
+ <h4 id="ep55-s1">基調判断と生産</h4>
+ <p>基調判断は「生産は一進一退」です。生産指数は102.6で、前月比+0.2%でした。9月+2.0%、10月-1.6%、11月+0.2%と推移しています。</p>
+ <div class="fignote"><b>図表は省略しています。</b>原文の図表は載せず、本文と下の数字表で代替しています。</div>
+ <h4 id="ep55-s2">出荷・在庫・在庫率</h4>
+ <p>出荷は100.1で前月比-1.3%、在庫は101.0で同+2.4%、在庫率は110.8で同+5.3%でした。</p>
+ <p>前年同月比（原指数）では、生産+4.8%、出荷+2.4%、在庫+3.0%です。</p>
+ <h4 id="ep55-s3">主な数字の表</h4>
+ <p class="scrollhint">表は横にスクロールして読めます →</p><div class="tablewrap"><table><caption>主な数字（2026年11月、2020年=100）</caption><tr><th>区分</th><th>指数</th><th>前月比（季節調整済み）</th><th>前年同月比（原指数）</th></tr><tr><th>生産</th><td>102.6</td><td>+0.2%</td><td>+4.8%</td></tr><tr><th>出荷</th><td>100.1</td><td>-1.3%</td><td>+2.4%</td></tr><tr><th>在庫</th><td>101.0</td><td>+2.4%</td><td>+3.0%</td></tr><tr><th>在庫率</th><td>110.8</td><td>+5.3%</td><td>—</td></tr></table></div>
+ <h4 id="ep55-s4">生産計画とDI</h4>
+ <p>生産計画は12月+2.4%、2027年1月+13.6%です。補正値は12月+1.8%で、11月は補正値2.3%に対し実績+0.2%でした。</p>
+ <p>DIは-4.4（前月-8.1）で、強気24.7%、弱気29.1%です。</p>
+ <h4 id="ep55-s5">注記</h4>
+ <p class="small">注記：2020年=100の数量指数です。前月比は季節調整済み、前年同月比は原指数です。速報のため、確報で改定される可能性があります。</p>
+ </div>
+ <div class="panel panel-easy"><h3>わかりやすく</h3><p class="disclaimer">これは原文ではなく、原文をもとにした言い換えです。資料そのものは「原文」モードで読めます。</p><p>日本の工場などがどれだけ作り、どれだけ出荷し、どれだけ在庫を抱えたかを示す公式指数です。2020年の水準を100としています。</p><ul><li>11月の生産は102.6で、前月より0.2%増えました。ただし9月+2.0%、10月-1.6%の後の小さな増加で、経済産業省の判断は「生産は一進一退」です。</li><li>出荷は前月比-1.3%と減り、在庫は+2.4%増えました。作った分がそのまま売れたわけではない、という読み分けが必要です。</li><li>企業の生産計画では2027年1月に+13.6%と大きく増える見込みですが、11月は計画の補正値2.3%に対し実績が+0.2%でした。計画はそのまま実績にはなりません。速報値なので、後で改定されることもあります。</li></ul></div>
+ <div class="panel panel-points"><h3>要点だけ</h3><p class="disclaimer">これは原文ではなく、原文をもとにした言い換えです。資料そのものは「原文」モードで読めます。</p><ul><li>生産102.6・前月比+0.2%（9月+2.0%→10月-1.6%→11月+0.2%）、基調判断「生産は一進一退」。</li><li>出荷-1.3%、在庫+2.4%、在庫率110.8・+5.3%（いずれも前月比）。</li><li>生産計画は12月+2.4%、2027年1月+13.6%。ただし11月は補正値2.3%に対し実績+0.2%。速報値。</li></ul><p class="asktitle">考える問い</p><ol><li>生産+0.2%・出荷-1.3%・在庫+2.4%の11月は回復の月か積み上がりの月か</li><li>2027年1月の生産計画+13.6%をどこまで信じるか</li><li>計画の大きさと計画を変えた企業数のどちらを重く見るか</li></ol></div>
+ <div class="askbox"><p>考える問い</p><ol><li>生産+0.2%・出荷-1.3%・在庫+2.4%の11月は回復の月か積み上がりの月か？</li><li>2027年1月の生産計画+13.6%をどこまで信じるか？</li><li>計画の大きさと計画を変えた企業数のどちらを重く見るか？</li></ol></div>
+ <div class="nextnav"><a class="nextbtn" href="#ep56"><small>次の過去回</small>第56回 米国の財貿易と在庫 2026年11月分速報を日本語訳で読む →</a><p class="back"><a href="#archive">← 過去回一覧に戻る</a></p></div>
+</article>
+<article class="article" id="ep54" hidden data-next="#ep55" data-nextlabel="次：第55回 →">
+ <p class="back"><a href="#archive">← 過去回一覧に戻る</a></p>
+ <p class="note">過去回アーカイブ｜2026年12月28日（月）掲載</p>
+ <p class="meta"><span class="badge">イギリス</span><span>第54回</span><span>2026年12月22日発表</span></p>
+ <h1>イギリスの公共部門財政 2026年11月分を日本語訳で読む</h1>
+ <p class="lead big">公共部門純借入は87億ポンドで、前年同月比−11億ポンド。ただし学生ローンの会計記録59億ポンドが押し下げ、現金は入っていません。経常予算赤字・現金調達・債務残高は増えた発表を、訳文で読む。</p>
+ <div class="modeswitch" role="group" aria-label="読み方の切り替え"><span class="modelabel">読み方（全回共通）</span><div class="modebtns"><button type="button" data-setmode="original" aria-pressed="true">原文</button><button type="button" data-setmode="easy" aria-pressed="false">わかりやすく</button><button type="button" data-setmode="points" aria-pressed="false">要点だけ</button></div></div>
+ <div class="thread"><p><b>なぜこの資料か（3資料中3つ目・関係の薄い国を深く読む）</b></p><p>「借入が減った」見出しの裏で、現金は入っていない学生ローンの会計記録59億ポンドが借入を押し下げ、経常予算赤字は前年の33億ポンドから92億ポンドへ、現金調達と債務残高も増えています。借入／経常赤字／現金／債務残高という物差しの食い違いが、原文の数字だけで追える資料です。</p></div>
+ <div class="ep-listen"><p><b>この回を音声で聞くならポッドキャストアプリで</b>（第54回・14分47秒）</p><p>AndroidはAntennaPod、iPhoneはApple Podcasts。追加済みの人はそのまま再生してください。まだの人は初回だけ数分の追加が必要です。</p><a class="bglink" href="#antenna">追加手順を見る →</a></div>
+ <h3 class="origonly">数字の要点</h3><dl class="points origonly"><div class="point"><dt>公共部門純借入</dt><dd>87億ポンド（−11億ポンド）<small>前年同月比−11.5%、OBR予測比−6億ポンド</small></dd></div><div class="point"><dt>学生ローンの会計記録</dt><dd>借入を59億ポンド押し下げ<small>現金受取は変わらず、経常予算赤字に影響なし。暫定推計</small></dd></div><div class="point"><dt>中央政府借入／債務利子</dt><dd>102億ポンド（+46億）／81億ポンド<small>利子は+160.8%で、11月として記録開始以来最高</small></dd></div><div class="point"><dt>経常予算赤字／純現金必要額</dt><dd>92億ポンド／234億ポンド<small>経常赤字は前年33億ポンド、現金は+72.3%</small></dd></div><div class="point"><dt>年度累計借入（4〜11月）</dt><dd>1,171億ポンド（−8.4%）<small>GDP比3.7%</small></dd></div><div class="point"><dt>純債務</dt><dd>3兆635億ポンド・GDP比95.8%<small>前年比+1.3ポイント、1960年代初め以来の水準。暫定</small></dd></div></dl>
+ <div class="sourcebox"><p class="sourcelabel">出典（1次情報）</p>
+ <p>英国国家統計局（ONS）「Public sector finances, UK: November 2026」<br>2026年12月22日発表（英語）</p>
+ <p><a href="https://www.ons.gov.uk/economy/governmentpublicsectorandtaxes/publicsectorfinance/bulletins/publicsectorfinances/latest" target="_blank" rel="noopener">発表元の英語ページを開く ↗</a><br><span class="note">リンク先は英語です。このページの日本語訳は公式訳ではなく、このページ用に訳したものです。訳だけで読めるので、開かなくても大丈夫です。数字は暫定で、直近月は改定され得ます。4〜10月の借入は29億ポンド下方に改定されました。</span></p></div>
+ <nav class="toc origonly" id="ep54-toc" aria-label="この資料の目次"><p>この資料の目次（タップで移動）</p><ol><li><a href="#ep54-s1">借入と学生ローンの記録</a></li><li><a href="#ep54-s2">中央政府の収入・支出</a></li><li><a href="#ep54-s3">主な数字の表</a></li><li><a href="#ep54-s4">経常赤字と現金</a></li><li><a href="#ep54-s5">累計・債務残高と改定</a></li></ol></nav>
+ <h3 class="origonly">日本語訳（英国国家統計局の発表）</h3>
+ <div class="original origonly">
+ <p class="origtitle">Public sector finances, UK: November 2026（イギリスの公共部門財政 2026年11月分）</p>
+ <p class="origsub">英国国家統計局（ONS）　2026年12月22日発表（英語原文の日本語訳・公式訳ではありません）</p>
+ <h4 id="ep54-s1">借入と学生ローンの記録</h4>
+ <p>11月の公共部門純借入は87億ポンドで、前年同月比−11億ポンド（−11.5%）、OBR（予算責任局）の予測より−6億ポンドでした。</p>
+ <p>学生ローンの返済開始しきい値を2027年4月から2030年4月まで29,385ポンドに凍結することで、将来の返済が増える見込みを資本移転として記録し、借入を59億ポンド押し下げました。現金の受取は変わらず、経常予算赤字には影響しません。貸借対照表への反映は2027年3月の見込みで、59億ポンドは暫定推計です。</p>
+ <div class="fignote"><b>図表は省略しています。</b>原文の図表は載せず、本文と下の数字表で代替しています。</div>
+ <h4 id="ep54-s2">中央政府の収入・支出</h4>
+ <p>中央政府の借入は102億ポンドで、前年同月比+46億ポンドでした。収入は914億ポンドで+4.3%、経常支出は927億ポンドで+11.9%です。</p>
+ <p>債務利子は81億ポンドで+160.8%、11月としては記録開始以来最高でした。うち11億ポンドは物価連動国債の物価上乗せ分です。</p>
+ <h4 id="ep54-s3">主な数字の表</h4>
+ <p class="scrollhint">表は横にスクロールして読めます →</p><div class="tablewrap"><table><caption>主な数字（2026年11月、暫定）</caption><tr><th>区分</th><th>数字</th><th>比べ方</th></tr><tr><th>公共部門純借入</th><td>87億ポンド</td><td>前年同月比−11億ポンド（−11.5%）</td></tr><tr><th>学生ローンの会計記録</th><td>59億ポンド押し下げ</td><td>現金受取は不変、暫定推計</td></tr><tr><th>中央政府借入</th><td>102億ポンド</td><td>前年同月比+46億ポンド</td></tr><tr><th>中央政府収入／経常支出</th><td>914億ポンド／927億ポンド</td><td>+4.3%／+11.9%</td></tr><tr><th>債務利子</th><td>81億ポンド</td><td>+160.8%、11月として記録開始以来最高</td></tr><tr><th>経常予算赤字</th><td>92億ポンド</td><td>前年33億ポンド</td></tr><tr><th>中央政府純現金必要額</th><td>234億ポンド</td><td>+72.3%</td></tr><tr><th>純債務</th><td>3兆635億ポンド</td><td>GDP比95.8%（+1.3ポイント）</td></tr></table></div>
+ <h4 id="ep54-s4">経常赤字と現金</h4>
+ <p>経常予算赤字は92億ポンドで、前年の33億ポンドから増えました。中央政府の純現金必要額（実際に調達する現金）は234億ポンドで、+72.3%です。</p>
+ <h4 id="ep54-s5">累計・債務残高と改定</h4>
+ <p>年度累計（4〜11月）の借入は1,171億ポンドで、前年同期比−8.4%、GDP比3.7%でした。純債務は3兆635億ポンド（暫定）でGDP比95.8%、前年比+1.3ポイント、1960年代初め以来の水準です。純金融負債はGDP比84.6%でした。</p>
+ <p class="small">注記：4〜10月の借入は29億ポンド下方に改定されました。直近の月は予測に基づく部分があり、改定され得ます。</p>
+ </div>
+ <div class="panel panel-easy"><h3>わかりやすく</h3><p class="disclaimer">これは原文ではなく、原文をもとにした言い換えです。資料そのものは「原文」モードで読めます。</p><p>イギリスの政府などが11月にどれだけ借りたか（支出と収入の差）の発表です。見出しと中身で印象が分かれます。</p><ul><li>借入は87億ポンドで、1年前より11億ポンド減りました。ただし、そのうち59億ポンドは学生ローンの返済条件を凍結したことで「将来返ってくる見込みが増えた」分を今の収入のように記録したもので、現金が入ったわけではありません。</li><li>日常の支出のための借入（経常予算赤字）は92億ポンドで、1年前の33億ポンドから大きく増えました。実際に市場で調達する現金も234億ポンドで増えています。</li><li>債務の残高は3兆635億ポンドで、GDPの95.8%です。1年前より1.3ポイント上がり、1960年代初め以来の水準だと原文にあります。</li><li>数字は暫定で、後から改定されます。4月から10月の借入も29億ポンド下方に改定されました。</li></ul></div>
+ <div class="panel panel-points"><h3>要点だけ</h3><p class="disclaimer">これは原文ではなく、原文をもとにした言い換えです。資料そのものは「原文」モードで読めます。</p><ul><li>11月の借入87億ポンド（前年同月比-11億ポンド）。ただし学生ローンの会計記録59億ポンドが押し下げ、現金は増えていない。</li><li>経常予算赤字92億ポンド（前年33億ポンド）、現金調達234億ポンド（+72.3%）。</li><li>純債務3兆635億ポンド、GDP比95.8%（+1.3ポイント）。暫定値で改定され得る。</li></ul><p class="asktitle">考える問い</p><ol><li>借入が減ったと言ってよいのは、どの物差しで見たときか</li><li>将来の返済見込みを今の借入に反映する記録は、財政の姿を正しく見せるか、見出しを良く見せるか</li><li>単月と累計のどちらを前に置くべきか</li></ol></div>
+ <div class="askbox"><p>考える問い</p><ol><li>公共部門純借入は87億ポンドで前年同月比−11億ポンドでしたが、経常予算赤字は92億ポンド、純現金必要額は234億ポンドです。借入が減ったと言ってよいのは、どの物差しで見たときでしょうか。</li><li>学生ローンの将来の返済見込み59億ポンドを今の借入に反映する記録は、現金受取を変えず、経常予算赤字にも影響しません。財政の姿を正しく見せるでしょうか、見出しを良く見せるでしょうか。</li><li>11月単月の経常予算赤字は92億ポンドでも、4〜11月累計の借入は−8.4%です。単月と累計のどちらを前に置くべきでしょうか。</li></ol></div>
+ <div class="nextnav"><a class="nextbtn" href="#ep55"><small>次の過去回</small>第55回 鉱工業生産 2026年11月分を原文で読む →</a><p class="back"><a href="#archive">← 過去回一覧に戻る</a></p></div>
+</article>
+<article class="article" id="ep53" hidden data-next="#ep54" data-nextlabel="次：第54回 →">
+ <p class="back"><a href="#archive">← 過去回一覧に戻る</a></p>
+ <p class="note">過去回アーカイブ｜2026年12月28日（月）掲載</p>
+ <p class="meta"><span class="badge">中国</span><span>第53回</span><span>2026年12月27日発表</span></p>
+ <h1>中国の工業企業利益 2026年1〜11月を日本語訳で読む</h1>
+ <p class="lead big">規模以上工業企業の利潤は前年同期比+14.8%。ただし11月単月は+4.9%へ鈍化し、電子設備製造1業種が全体の成長を10.0ポイント押し上げました。自動車は売上が増えても利潤が減った発表を、訳文で読む。</p>
+ <div class="modeswitch" role="group" aria-label="読み方の切り替え"><span class="modelabel">読み方（全回共通）</span><div class="modebtns"><button type="button" data-setmode="original" aria-pressed="true">原文</button><button type="button" data-setmode="easy" aria-pressed="false">わかりやすく</button><button type="button" data-setmode="points" aria-pressed="false">要点だけ</button></div></div>
+ <div class="thread"><p><b>なぜこの資料か（3資料中2つ目・関係の深い外国）</b></p><p>累計+14.8%という強い見出しに対し、11月単月は+4.9%（10月単月+20.1%）へ鈍化しています。電子業界1つが全体の利潤成長を10.0ポイント押し上げ、自動車・電気機械のように売上が伸びても利潤が減る業種もあります。売掛金と在庫が売上より速く増える点まで含め、見出しと中身の差が見える資料です。</p></div>
+ <div class="ep-listen"><p><b>この回を音声で聞くならポッドキャストアプリで</b>（第53回・10分33秒）</p><p>AndroidはAntennaPod、iPhoneはApple Podcasts。追加済みの人はそのまま再生してください。まだの人は初回だけ数分の追加が必要です。</p><a class="bglink" href="#antenna">追加手順を見る →</a></div>
+ <h3 class="origonly">数字の要点</h3><dl class="points origonly"><div class="point"><dt>利潤総額（1〜11月）</dt><dd>74,548.5億元・+14.8%<small>前年同期比、可比口径。11月単月は+4.9%</small></dd></div><div class="point"><dt>11月単月／10月単月</dt><dd>+4.9%／+20.1%<small>1〜10月累計は+16.0%</small></dd></div><div class="point"><dt>電子設備製造</dt><dd>約1.0倍増（+103.1%）<small>全体の成長を10.0ポイント押し上げ、高技術製造業+51.3%</small></dd></div><div class="point"><dt>自動車／電気機械</dt><dd>利潤−28.5%／−7.9%<small>売上は自動車+1.1%、電気機械+11.2%</small></dd></div><div class="point"><dt>売上／売上利潤率</dt><dd>131.27兆元（+6.6%）／5.68%<small>売上100元当たりコスト85.08元（−0.36元）</small></dd></div><div class="point"><dt>売掛金／完成品在庫</dt><dd>+9.1%／+13.0%<small>売上の伸びを上回り、回収・回転日数も長期化</small></dd></div></dl>
+ <div class="sourcebox"><p class="sourcelabel">出典（1次情報）</p>
+ <p>中国国家統計局「2026年1—11月份全国规模以上工业企业利润增长14.8%」<br>2026年12月27日発表（中国語）。解説：同局工業司首席統計師の解読</p>
+ <p><a href="https://www.stats.gov.cn/sj/zxfb/202612/t20261227_1966160.html" target="_blank" rel="noopener">発表元の中国語ページを開く ↗</a><br><a href="https://www.stats.gov.cn/sj/sjjd/202612/t20261227_1966159.html" target="_blank" rel="noopener">解説の中国語ページを開く ↗</a><br><span class="note">リンク先は中国語です。このページの日本語訳は公式訳ではなく、このページ用に訳したものです。訳だけで読めるので、開かなくても大丈夫です。対象は年主営業務収入2,000万元以上の工業法人で、小規模企業は含まれません。伸び率は可比口径で、前年公表値と直接割って計算できません。</span></p></div>
+ <nav class="toc origonly" id="ep53-toc" aria-label="この資料の目次"><p>この資料の目次（タップで移動）</p><ol><li><a href="#ep53-s1">概要と単月の鈍化</a></li><li><a href="#ep53-s2">部門・業種別</a></li><li><a href="#ep53-s3">主な数字の表</a></li><li><a href="#ep53-s4">売上と利益率</a></li><li><a href="#ep53-s5">売掛金・在庫と方法注記</a></li></ol></nav>
+ <h3 class="origonly">日本語訳（中国国家統計局の発表と解説）</h3>
+ <div class="original origonly">
+ <p class="origtitle">2026年1—11月份全国规模以上工业企业利润增长14.8%（2026年1〜11月の全国規模以上工業企業利潤は14.8%増）</p>
+ <p class="origsub">中国国家統計局　2026年12月27日発表（中国語原文の日本語訳・公式訳ではありません）</p>
+ <h4 id="ep53-s1">概要と単月の鈍化</h4>
+ <p>規模以上工業企業（年主営業務収入2,000万元以上の工業法人）の2026年1〜11月の利潤総額は74,548.5億元で、前年同期比+14.8%でした（可比口径）。11月単月では+4.9%です。10月単月は+20.1%、1〜10月累計は+16.0%でした。</p>
+ <div class="fignote"><b>図表は省略しています。</b>原文の図表は載せず、本文と下の数字表で代替しています。</div>
+ <h4 id="ep53-s2">部門・業種別</h4>
+ <p>部門別（1〜11月）では、採鉱業が+38.3%、製造業が+16.4%、電力・熱・ガス・水が−17.6%でした。</p>
+ <p>コンピュータ・通信・その他電子設備製造の利潤は約1.0倍増（表では+103.1%）で、全体の利潤成長を10.0ポイント押し上げました。高技術製造業は+51.3%です。一方、自動車製造は売上が+1.1%でも利潤は−28.5%、電気機械・器材は売上が+11.2%でも利潤は−7.9%でした。</p>
+ <h4 id="ep53-s3">主な数字の表</h4>
+ <p class="scrollhint">表は横にスクロールして読めます →</p><div class="tablewrap"><table><caption>主な数字（2026年1〜11月、規模以上工業企業）</caption><tr><th>区分</th><th>数字</th><th>比べ方</th></tr><tr><th>利潤総額</th><td>74,548.5億元</td><td>前年同期比+14.8%（可比口径）</td></tr><tr><th>11月単月の利潤</th><td>+4.9%</td><td>10月単月+20.1%、1〜10月累計+16.0%</td></tr><tr><th>電子設備製造の利潤</th><td>+103.1%</td><td>全体の成長を10.0ポイント押し上げ</td></tr><tr><th>自動車製造の利潤</th><td>−28.5%</td><td>売上は+1.1%</td></tr><tr><th>電気機械・器材の利潤</th><td>−7.9%</td><td>売上は+11.2%</td></tr><tr><th>売上／売上利潤率</th><td>131.27兆元／5.68%</td><td>売上+6.6%、利潤率は+0.41ポイント</td></tr><tr><th>売掛金／完成品在庫</th><td>30.86兆元／7.71兆元</td><td>+9.1%／+13.0%</td></tr></table></div>
+ <h4 id="ep53-s4">売上と利益率</h4>
+ <p>売上は131.27兆元で+6.6%、売上利潤率は5.68%で+0.41ポイントでした。売上100元当たりのコストは85.08元で、−0.36元です。</p>
+ <h4 id="ep53-s5">売掛金・在庫と方法注記</h4>
+ <p>売掛金は30.86兆元で+9.1%、完成品在庫は7.71兆元で+13.0%と、売上の伸びを上回りました。売掛金の回収日数と在庫の回転日数も長期化しています。資産負債率は58.6%で、+0.3ポイントでした。</p>
+ <p class="small">測定条件：対象は年主営業務収入2,000万元以上の工業法人で、小規模企業は含まれません。伸び率は可比口径のため、前年公表値と直接割って計算できません。業種などの区分は重なるため、押し上げ幅を単純に加算できません。</p>
+ </div>
+ <div class="panel panel-easy"><h3>わかりやすく</h3><p class="disclaimer">これは原文ではなく、原文をもとにした言い換えです。資料そのものは「原文」モードで読めます。</p><p>中国の大きな工業企業（年間の主たる事業収入が2,000万元以上）がどれだけもうけたかの発表です。小さい企業は入っていません。</p><ul><li>1月から11月の利潤は74,548.5億元で、1年前の同じ期間より14.8%増えました。ただし11月だけでは+4.9%で、10月の+20.1%から伸びが鈍っています。</li><li>伸びを引っ張った中心はコンピュータ・通信・電子設備の製造で、利潤は約2倍になりました。全体の+14.8%のうち10.0ポイント分をこの分野が押し上げたと、統計局の解説にあります。</li><li>一方、自動車製造は売上が+1.1%でも利潤は-28.5%、電気機械は売上が+11.2%でも利潤は-7.9%です。売れることともうけることは同じではありません。</li><li>まだ回収できていない売掛金は+9.1%、完成品の在庫は+13.0%増え、売上の+6.6%より速く増えています。</li></ul></div>
+ <div class="panel panel-points"><h3>要点だけ</h3><p class="disclaimer">これは原文ではなく、原文をもとにした言い換えです。資料そのものは「原文」モードで読めます。</p><ul><li>利潤総額74,548.5億元、1〜11月で+14.8%。ただし11月単月は+4.9%（10月+20.1%）へ鈍化。</li><li>電子設備製造の利潤は約1.0倍増で、全体の成長を10.0ポイント押し上げ。自動車の利潤は-28.5%。</li><li>売掛金+9.1%・完成品在庫+13.0%は売上+6.6%を上回る。対象は年収入2,000万元以上の企業のみ。</li></ul><p class="asktitle">考える問い</p><ol><li>累計+14.8%と11月単月+4.9%、今の勢いはどちらで判断するか</li><li>電子が10.0ポイント押し上げ自動車・電気機械の利潤が減るとき、工業全体が強くなったと言えるか</li><li>売掛金・在庫が売上より速く増えるとき、利潤増は現金の余裕につながっているか</li></ol></div>
+ <div class="askbox"><p>考える問い</p><ol><li>1〜11月累計の利潤は+14.8%でも、11月単月は+4.9%で10月の+20.1%から鈍化しました。今の勢いは、累計と単月のどちらで判断すべきでしょうか。</li><li>電子設備製造が全体の成長を10.0ポイント押し上げる一方、自動車の利潤は−28.5%、電気機械は−7.9%でした。工業全体が強くなったと言えるでしょうか。</li><li>売掛金+9.1%と完成品在庫+13.0%が売上+6.6%より速く増え、回収・回転日数も長期化しました。利潤の増加は、現金の余裕につながっているでしょうか。</li></ol></div>
+ <div class="nextnav"><a class="nextbtn" href="#ep54"><small>次の過去回</small>第54回 イギリスの公共部門財政 2026年11月分を日本語訳で読む →</a><p class="back"><a href="#archive">← 過去回一覧に戻る</a></p></div>
+</article>
+<article class="article" id="ep52" hidden data-next="#ep53" data-nextlabel="次：第53回 →">
+ <p class="back"><a href="#archive">← 過去回一覧に戻る</a></p>
+ <p class="note">過去回アーカイブ｜2026年12月28日（月）掲載</p>
+ <p class="meta"><span class="badge">日本</span><span>第52回</span><span>2026年12月25日公表</span></p>
+ <h1>労働力調査 2026年11月分を原文で読む</h1>
+ <p class="lead big">就業者は前年同月比+16万人、完全失業者は−3万人。ただし季節調整値の前月比では就業者−18万人、完全失業者+7万人と逆向き。正規は37か月ぶりに減り、非正規が増えた結果の概要を、原文抜粋で読む。</p>
+ <div class="modeswitch" role="group" aria-label="読み方の切り替え"><span class="modelabel">読み方（全回共通）</span><div class="modebtns"><button type="button" data-setmode="original" aria-pressed="true">原文</button><button type="button" data-setmode="easy" aria-pressed="false">わかりやすく</button><button type="button" data-setmode="points" aria-pressed="false">要点だけ</button></div></div>
+ <div class="thread"><p><b>なぜこの資料か（3資料中1つ目・日本の現在地）</b></p><p>前年同月比（原数値）では就業者増・完全失業者減と改善に見える一方、季節調整値の前月比では就業者減・完全失業者増と逆向きになります。さらに正規だけが37か月ぶりに減り、非正規が増えました。見出しの「増えた／減った」だけでは読めない、物差しと中身の食い違いが原文で確認できる資料です。</p></div>
+ <div class="ep-listen"><p><b>この回を音声で聞くならポッドキャストアプリで</b>（第52回・5分39秒）</p><p>AndroidはAntennaPod、iPhoneはApple Podcasts。追加済みの人はそのまま再生してください。まだの人は初回だけ数分の追加が必要です。</p><a class="bglink" href="#antenna">追加手順を見る →</a></div>
+ <h3 class="origonly">数字の要点</h3><dl class="points origonly"><div class="point"><dt>就業者／雇用者</dt><dd>6,878万人（+16万人）／6,247万人（+20万人）<small>前年同月比。就業者は4か月連続増、雇用者は57か月連続増</small></dd></div><div class="point"><dt>正規／非正規</dt><dd>3,745万人（−11万人）／2,162万人（+40万人）<small>正規は37か月ぶり減少、非正規割合は36.6%（+0.5ポイント）</small></dd></div><div class="point"><dt>完全失業者／完全失業率</dt><dd>168万人（−3万人）／2.5%<small>失業率は季節調整値で前月比+0.1ポイント（男2.7%、女2.3%）</small></dd></div><div class="point"><dt>季節調整値（前月比）</dt><dd>就業者−18万人・完全失業者+7万人<small>前年同月比とは向きが逆</small></dd></div><div class="point"><dt>産業別（前年同月比）</dt><dd>宿泊・飲食+18万人、製造−23万人<small>教育・学習支援+16万人、卸売・小売+15万人</small></dd></div><div class="point"><dt>就業率／非労働力人口</dt><dd>62.8%／3,906万人（−31万人）<small>15〜64歳の就業率は80.8%。非労働力人口は57か月連続減</small></dd></div></dl>
+ <div class="sourcebox"><p class="sourcelabel">出典（1次情報）</p>
+ <p>総務省統計局「労働力調査（基本集計）2026年（令和8年）11月分 結果の概要」<br>2026年12月25日公表</p>
+ <p><a href="https://www.stat.go.jp/data/roudou/sokuhou/tsuki/pdf/gaiyou.pdf" target="_blank" rel="noopener">総務省統計局の結果の概要PDFを開く ↗</a><br><span class="note">このページには主な数字・正規と非正規・産業別・注記を抜粋しています。図表は省略し、下の数字表で代替しています。</span></p></div>
+ <nav class="toc origonly" id="ep52-toc" aria-label="この資料の目次"><p>この資料の目次（タップで移動）</p><ol><li><a href="#ep52-s1">前年同月比（原数値）</a></li><li><a href="#ep52-s2">正規と非正規</a></li><li><a href="#ep52-s3">産業別</a></li><li><a href="#ep52-s4">季節調整値と注記</a></li></ol></nav>
+ <h3 class="origonly">原文抜粋（総務省統計局の結果の概要）</h3>
+ <div class="original origonly">
+ <p class="origtitle">労働力調査（基本集計）2026年（令和8年）11月分 結果の概要</p>
+ <p class="origsub">総務省統計局　2026年12月25日公表</p>
+ <h4 id="ep52-s1">前年同月比（原数値）</h4>
+ <p>就業者は6,878万人で、前年同月比+16万人、4か月連続の増加でした。雇用者は6,247万人で+20万人、57か月連続の増加です。完全失業者は168万人で−3万人、4か月連続の減少でした。</p>
+ <p>就業率は62.8%で前年同月比+0.3ポイント、15〜64歳では80.8%でした。非労働力人口は3,906万人で−31万人、57か月連続の減少です。</p>
+ <div class="fignote"><b>図表は省略しています。</b>原文の図表は載せず、本文と下の数字表で代替しています。</div>
+ <p class="scrollhint">表は横にスクロールして読めます →</p><div class="tablewrap"><table><caption>主な数字（2026年11月、原数値・前年同月比）</caption><tr><th>区分</th><th>実数</th><th>前年同月比</th><th>備考</th></tr><tr><th>就業者</th><td>6,878万人</td><td>+16万人</td><td>4か月連続増</td></tr><tr><th>雇用者</th><td>6,247万人</td><td>+20万人</td><td>57か月連続増</td></tr><tr><th>正規の職員・従業員</th><td>3,745万人</td><td>−11万人</td><td>37か月ぶり減少</td></tr><tr><th>非正規の職員・従業員</th><td>2,162万人</td><td>+40万人</td><td>8か月連続増、割合36.6%</td></tr><tr><th>完全失業者</th><td>168万人</td><td>−3万人</td><td>4か月連続減</td></tr><tr><th>非労働力人口</th><td>3,906万人</td><td>−31万人</td><td>57か月連続減</td></tr></table></div>
+ <h4 id="ep52-s2">正規と非正規</h4>
+ <p>正規の職員・従業員は3,745万人で、前年同月比−11万人、37か月ぶりの減少でした。8月+24万人、9月+23万人、10月+17万人からの転換です。</p>
+ <p>非正規の職員・従業員は2,162万人で+40万人、8か月連続の増加でした。役員を除く雇用者に占める非正規の割合は36.6%で、+0.5ポイントです。内訳ではアルバイト503万人（+18万人）、パート1,032万人（+7万人）、契約社員287万人（+17万人）、派遣160万人（−5万人）でした。</p>
+ <h4 id="ep52-s3">産業別</h4>
+ <p>産業別の就業者（前年同月比）では、宿泊・飲食サービス業435万人（+18万人）、教育・学習支援367万人（+16万人）、卸売・小売1,046万人（+15万人）、運輸・郵便360万人（+13万人）が増え、製造1,018万人（−23万人）、サービス業（他に分類されないもの）472万人（−18万人）、生活関連サービス・娯楽228万人（−13万人）が減りました。</p>
+ <h4 id="ep52-s4">季節調整値と注記</h4>
+ <p>季節調整値では、就業者6,861万人で前月比−18万人、雇用者6,229万人で−24万人、正規3,738万人で−18万人、非正規2,146万人で−7万人でした。完全失業者は177万人で+7万人、完全失業率は2.5%で前月比+0.1ポイント（男2.7%、女2.3%）です。</p>
+ <p class="small">注記：季節調整値は項目ごとに調整しているため、内訳の合計が総数と一致しない場合があります。季節調整値は、毎年1月分公表時に過去分を再計算します。</p>
+ </div>
+ <div class="panel panel-easy"><h3>わかりやすく</h3><p class="disclaimer">これは原文ではなく、原文をもとにした言い換えです。資料そのものは「原文」モードで読めます。</p><p>日本で働いている人と、仕事を探している人の数を調べた公式調査です。比べ方によって向きが逆に見えます。</p><ul><li>1年前と比べると、就業者は6,878万人で16万人増え、完全失業者は168万人で3万人減りました。ただし季節の動きをならして前月と比べると、就業者は18万人減り、完全失業者は7万人増えています。</li><li>正規の職員・従業員は3,745万人で、1年前より11万人減りました。37か月ぶりの減少です。代わりに非正規は2,162万人で40万人増え、役員を除く雇用者に占める割合は36.6%になりました。</li><li>完全失業率（季節調整値）は2.5%で、前月より0.1ポイント上がりました。就業率は62.8%で、1年前より0.3ポイント上がっています。</li></ul></div>
+ <div class="panel panel-points"><h3>要点だけ</h3><p class="disclaimer">これは原文ではなく、原文をもとにした言い換えです。資料そのものは「原文」モードで読めます。</p><ul><li>就業者6,878万人（前年同月比+16万人）、完全失業者168万人（-3万人）。ただし季節調整値の前月比では就業者-18万人、完全失業者+7万人。</li><li>正規3,745万人（-11万人、37か月ぶり減少）、非正規2,162万人（+40万人）、非正規割合36.6%。</li><li>完全失業率2.5%（前月比+0.1ポイント）、就業率62.8%（前年同月比+0.3ポイント）。</li></ul><p class="asktitle">考える問い</p><ol><li>正規が+24→+23→+17→-11万人と転じたのは、一か月の揺れか流れの変わり目か</li><li>前年比と季節調整前月比、今を語るときどちらを重く見るか</li><li>就業率62.8%・非正規割合36.6%で、働く人が増えることと働き方の安定は同じ言葉で語れるか</li></ol></div>
+ <div class="askbox"><p>考える問い</p><ol><li>正規の職員・従業員は8月+24万人、9月+23万人、10月+17万人から11月−11万人へ転じ、37か月ぶりの減少になりました。一か月の揺れでしょうか、流れの変わり目でしょうか。</li><li>前年同月比では就業者+16万人・完全失業者−3万人、季節調整値の前月比では就業者−18万人・完全失業者+7万人です。今を語るとき、どちらの期間を重く見るべきでしょうか。</li><li>就業率は62.8%へ上がる一方、非正規割合は36.6%です。働く人が増えることと働き方の安定は、同じ言葉で語れるでしょうか。</li></ol></div>
+ <div class="nextnav"><a class="nextbtn" href="#ep53"><small>次の過去回</small>第53回 中国の工業企業利益 2026年1〜11月を日本語訳で読む →</a><p class="back"><a href="#archive">← 過去回一覧に戻る</a></p></div>
+</article>
+<article class="article" id="ep51" hidden data-next="#ep52" data-nextlabel="次：第52回 →">
+ <p class="back"><a href="#archive">← 過去回一覧に戻る</a></p>
+ <p class="note">過去回アーカイブ｜2026年12月27日（日）掲載</p>
+ <p class="meta"><span class="badge">ポーランド</span><span>第51回</span><span>2026年12月22日発表</span></p>
+ <h1>ポーランドの小売売上 2026年11月分を日本語訳で読む</h1>
+ <p class="lead big">小売売上は実質で前年同月比+5.4%。前月比は季節調整なしで−1.8%、季節調整済みで+1.2%と符号が逆転。自動車と燃料は実質と名目で結論が逆になる発表を訳文で読む。</p>
+ <div class="modeswitch" role="group" aria-label="読み方の切り替え"><span class="modelabel">読み方（全回共通）</span><div class="modebtns"><button type="button" data-setmode="original" aria-pressed="true">原文</button><button type="button" data-setmode="easy" aria-pressed="false">わかりやすく</button><button type="button" data-setmode="points" aria-pressed="false">要点だけ</button></div></div>
+ <div class="thread"><p><b>なぜこの資料か（3資料中3つ目・関係の薄い国を深く読む）</b></p><p>見出しは「実質+5.4%」になりやすい資料ですが、原文では前月比が季節調整の有無で符号が逆転し、自動車と燃料は実質と名目で結論が逆になります。営業日数が前年より多かったことも原文が明記し、対象は従業員9人超の企業のみです。物差しの条件まで含めて読むと、見出しと中身の差が見えます。</p></div>
+ <div class="ep-listen"><p><b>この回を音声で聞くならポッドキャストアプリで</b>（第51回・14分36秒）</p><p>AndroidはAntennaPod、iPhoneはApple Podcasts。追加済みの人はそのまま再生してください。まだの人は初回だけ数分の追加が必要です。</p><a class="bglink" href="#antenna">追加手順を見る →</a></div>
+ <h3 class="origonly">数字の要点</h3><dl class="points origonly"><div class="point"><dt>小売売上（実質）</dt><dd>前年同月比+5.4%<small>2025年11月は+3.1%。前月比−1.8%（季節調整なし）</small></dd></div><div class="point"><dt>季節調整済み</dt><dd>前年同月比+4.5%・前月比+1.2%<small>前月比の符号が調整なしと逆転</small></dd></div><div class="point"><dt>1〜11月累計／名目</dt><dd>実質+2.9%／名目+7.3%<small>累計の前年同期は+4.4%</small></dd></div><div class="point"><dt>分野別（実質・前年同月比）</dt><dd>その他+14.4%<small>家具・家電+11.7%、医薬品・化粧品+8.6%、食品等+3.1%</small></dd></div><div class="point"><dt>自動車／燃料</dt><dd>実質+2.9%・名目−3.8%／実質+2.7%・名目+17.4%<small>量と金額で結論が逆転</small></dd></div><div class="point"><dt>ネット販売</dt><dd>名目+17.0%<small>割合は11.0%から12.0%へ。対象は従業員9人超の企業のみ</small></dd></div></dl>
+ <div class="sourcebox"><p class="sourcelabel">出典（1次情報）</p>
+ <p>ポーランド統計局（Statistics Poland）「Retail sales in November 2026」<br>2026年12月22日発表（英語）</p>
+ <p><a href="https://stat.gov.pl/download/gfx/portalinformacyjny/en/defaultaktualnosci/3285/11/135/1/retail_sales_in_november_2026.pdf" target="_blank" rel="noopener">発表元の英語PDFを開く ↗</a><br><span class="note">リンク先は英語です。このページの日本語訳は公式訳ではなく、このページ用に訳したものです。訳だけで読めるので、開かなくても大丈夫です。対象は従業員9人超の企業のみで、営業日数が前年11月より多かったことも原文が増加理由に明記しています。</span></p></div>
+ <nav class="toc origonly" id="ep51-toc" aria-label="この資料の目次"><p>この資料の目次（タップで移動）</p><ol><li><a href="#ep51-s1">概要と比べ方</a></li><li><a href="#ep51-s2">分野別</a></li><li><a href="#ep51-s3">実質と名目の逆転</a></li><li><a href="#ep51-s4">主な分野の表</a></li><li><a href="#ep51-s5">ネット販売と方法注記</a></li></ol></nav>
+ <h3 class="origonly">日本語訳（ポーランド統計局の発表）</h3>
+
+ <div class="original origonly">
+ <p class="origtitle">Retail sales in November 2026（2026年11月の小売売上）</p>
+ <p class="origsub">ポーランド統計局（Statistics Poland）　2026年12月22日発表（英語原文の日本語訳・公式訳ではありません）</p>
+ <h4 id="ep51-s1">概要と比べ方</h4>
+ <p>小売売上は実質（価格調整済み）で前年同月比+5.4%でした（2025年11月は+3.1%）。前月比は季節調整なしで−1.8%です。</p>
+ <p>季節調整済みでは、前年同月比+4.5%、前月比+1.2%でした。前月比の符号は、調整の有無で逆転します。</p>
+ <p>1〜11月の累計は実質+2.9%（前年同期+4.4%）、名目では前年同月比+7.3%でした。原文は、営業日数が前年11月より多かったことも増加理由に明記しています。</p>
+ <div class="fignote"><b>図表は省略しています。</b>原文の図表は載せず、本文と下の表で代替しています。</div>
+ <h4 id="ep51-s2">分野別</h4>
+ <p>分野別の実質・前年同月比では、その他が+14.4%、家具・家電が+11.7%、医薬品・化粧品が+8.6%、食品・飲料・たばこが+3.1%でした。食品・飲料・たばこは最大分野で、名目構成比は25.0%です。</p>
+ <p>新聞・書籍等は−2.2%で唯一の減少でしたが、前月比では+7.0%でした。</p>
+ <h4 id="ep51-s3">実質と名目の逆転</h4>
+ <p>自動車は実質+2.9%でも名目−3.8%、燃料は実質+2.7%でも名目+17.4%でした。売れた量と払った金額で、結論が逆になります。</p>
+ <h4 id="ep51-s4">主な分野の表</h4>
+ <p class="scrollhint">表は横にスクロールして読めます →</p><div class="tablewrap"><table><caption>主な分野の動き（2026年11月、実質・前年同月比）</caption><tr><th>分野</th><th>実質・前年同月比</th><th>備考</th></tr><tr><th>全体</th><td>+5.4%</td><td>名目+7.3%</td></tr><tr><th>その他</th><td>+14.4%</td><td></td></tr><tr><th>家具・家電</th><td>+11.7%</td><td></td></tr><tr><th>医薬品・化粧品</th><td>+8.6%</td><td></td></tr><tr><th>食品・飲料・たばこ</th><td>+3.1%</td><td>最大分野、名目構成比25.0%</td></tr><tr><th>自動車</th><td>+2.9%</td><td>名目−3.8%</td></tr><tr><th>燃料</th><td>+2.7%</td><td>名目+17.4%</td></tr><tr><th>新聞・書籍等</th><td>−2.2%</td><td>唯一の減少、前月比は+7.0%</td></tr></table></div>
+ <h4 id="ep51-s5">ネット販売と方法注記</h4>
+ <p>ネット販売は名目で+17.0%、全体に占める割合は11.0%から12.0%へ上がりました。</p>
+ <p class="small">測定条件：対象は従業員9人超の企業のみで、小さい店は含まれていません。</p>
+ </div>
+
+ <div class="panel panel-easy"><h3>わかりやすく</h3><p class="disclaimer">これは原文ではなく、原文をもとにした言い換えです。資料そのものは「原文」モードで読めます。</p><p>ポーランドの店の売上が、物価の影響を取り除いた実質でどれだけ増えたかの発表です。対象は従業員が9人を超える企業だけで、小さい店は入っていません。</p><ul><li>実質の売上は1年前と比べて+5.4%増えました。前月と比べると-1.8%ですが、季節の動きをならすと+1.2%です。比べ方で符号が変わります。</li><li>今年1月から11月の累計では+2.9%で、11月単月の+5.4%ほど強くありません。原文は、営業日数が前年より多かったことも理由に挙げています。</li><li>自動車は売れた量（実質）では+2.9%でも、金額（名目）では-3.8%です。燃料は逆に、量は+2.7%でも金額は+17.4%です。価格が動くと、量と金額の結論が逆になります。</li><li>ネット販売の金額は+17.0%増え、全体に占める割合は11.0%から12.0%へ上がりました。</li></ul></div><div class="panel panel-points"><h3>要点だけ</h3><p class="disclaimer">これは原文ではなく、原文をもとにした言い換えです。資料そのものは「原文」モードで読めます。</p><ul><li>実質+5.4%（前年同月比）。前月比は調整なし-1.8%、季節調整済み+1.2%と符号が逆。</li><li>1〜11月累計は+2.9%。営業日数が多かったことも原文が明記。</li><li>自動車は実質+2.9%・名目-3.8%、燃料は実質+2.7%・名目+17.4%。対象は従業員9人超の企業のみ。</li></ul><p class="asktitle">考える問い</p><ol><li>季節調整なしの前月比-1.8%と季節調整済み+1.2%、どちらを前に置くか</li><li>家計の負担と販売の量、どちらを見るか</li><li>11月の強さは、消費の回復と言えるか</li></ol></div>
+ <div class="askbox"><p>考える問い</p><ol>
+ <li>小売売上の前月比は、季節調整なしで−1.8%、季節調整済みで+1.2%と符号が逆転しました。景気の流れを判断するとき、どちらを前に置くべきでしょうか。</li>
+ <li>自動車は実質+2.9%でも名目−3.8%、燃料は実質+2.7%でも名目+17.4%でした。家計の負担と販売の量、どちらを見るべきでしょうか。</li>
+ <li>11月の実質+5.4%に対し、1〜11月累計は+2.9%で、営業日数が多かったことも原文が明記しています。11月の強さは、消費の回復と言えるでしょうか。</li>
+ </ol></div>
+ <div class="nextnav"><a class="nextbtn" href="#ep52"><small>次の過去回</small>第52回 労働力調査 2026年11月分を原文で読む →</a><p class="back"><a href="#archive">← 過去回一覧に戻る</a></p></div>
+</article>
+<article class="article" id="ep50" hidden data-next="#ep51" data-nextlabel="次：第51回 →">
+ <p class="back"><a href="#archive">← 過去回一覧に戻る</a></p>
+ <p class="note">過去回アーカイブ｜2026年12月27日（日）掲載</p>
+ <p class="meta"><span class="badge">米国</span><span>第50回</span><span>2026年12月23日発表</span></p>
+ <h1>米国の新築住宅販売 2026年11月分を日本語訳で読む</h1>
+ <p class="lead big">新築一戸建て販売は季節調整済み年率56.2万戸、前月比−11.1%。ただし原文は誤差±11.5%で統計的に有意でないと明記。前年同月比は−25.8%、在庫月数は10.1か月へ伸びた速報を訳文で読む。</p>
+ <div class="modeswitch" role="group" aria-label="読み方の切り替え"><span class="modelabel">読み方（全回共通）</span><div class="modebtns"><button type="button" data-setmode="original" aria-pressed="true">原文</button><button type="button" data-setmode="easy" aria-pressed="false">わかりやすく</button><button type="button" data-setmode="points" aria-pressed="false">要点だけ</button></div></div>
+ <div class="thread"><p><b>なぜこの資料か（3資料中2つ目・関係の深い外国）</b></p><p>見出しは「前月比−11.1%」になりやすい資料ですが、原文は誤差±11.5%で統計的に有意でないと明記しています。年率換算56.2万戸と11月の実数3.8万戸の差、在庫がほぼ横ばいでも在庫月数が伸びる仕組み、価格が構成変化も反映するという注意まで、見出しと原文の判断の差が見える資料です。11月は速報値です。</p></div>
+ <div class="ep-listen"><p><b>この回を音声で聞くならポッドキャストアプリで</b>（第50回・10分27秒）</p><p>AndroidはAntennaPod、iPhoneはApple Podcasts。追加済みの人はそのまま再生してください。まだの人は初回だけ数分の追加が必要です。</p><a class="bglink" href="#antenna">追加手順を見る →</a></div>
+ <h3 class="origonly">数字の要点</h3><dl class="points origonly"><div class="point"><dt>新築一戸建て販売（年率換算）</dt><dd>56.2万戸・前月比−11.1%<small>誤差±11.5%で有意でない／10月改定値63.2万戸</small></dd></div><div class="point"><dt>前年同月比／実数</dt><dd>−25.8%／11月3.8万戸<small>前年75.7万戸。1〜11月累計58.4万戸（−6.0%）</small></dd></div><div class="point"><dt>地域別（年率換算）</dt><dd>南部34.1万戸・−22.5%<small>北東部2.9万戸（+93.3%でも前年比−47.3%）、中西部8.8万戸、西部10.4万戸</small></dd></div><div class="point"><dt>在庫／在庫月数</dt><dd>47.1万戸／10.1か月<small>在庫はほぼ横ばい。10月8.9か月、前年7.7か月</small></dd></div><div class="point"><dt>工事段階別在庫</dt><dd>完成11.6万戸<small>工事中24.4万戸、未着工11.1万戸</small></dd></div><div class="point"><dt>中央価格／平均価格</dt><dd>411,800ドル／525,200ドル<small>中央価格の前月比+5.9%は有意でない。平均は+13.6%</small></dd></div></dl>
+ <div class="sourcebox"><p class="sourcelabel">出典（1次情報）</p>
+ <p>米国センサス局・住宅都市開発省「Monthly New Residential Sales, November 2026」CB26-205<br>2026年12月23日発表（英語、11月は速報値）</p>
+ <p><a href="https://www.census.gov/construction/nrs/pdf/newressales.pdf" target="_blank" rel="noopener">発表元の英語PDFを開く ↗</a><br><span class="note">リンク先は英語です。このページの日本語訳は公式訳ではなく、このページ用に訳したものです。訳だけで読めるので、開かなくても大丈夫です。販売は手付金・契約時点で、速報値は平均約6.7%改定され、トレンド確立には4か月必要と原文にあります。次回は2027年1月27日です。</span></p></div>
+ <nav class="toc origonly" id="ep50-toc" aria-label="この資料の目次"><p>この資料の目次（タップで移動）</p><ol><li><a href="#ep50-s1">概要と誤差</a></li><li><a href="#ep50-s2">地域別</a></li><li><a href="#ep50-s3">在庫と在庫月数</a></li><li><a href="#ep50-s4">価格</a></li><li><a href="#ep50-s5">主な数字の表</a></li><li><a href="#ep50-s6">定義と改定</a></li></ol></nav>
+ <h3 class="origonly">日本語訳（米国センサス局・住宅都市開発省の発表）</h3>
+
+ <div class="original origonly">
+ <p class="origtitle">Monthly New Residential Sales, November 2026（新築住宅販売月報 2026年11月分）</p>
+ <p class="origsub">米国センサス局・住宅都市開発省　2026年12月23日発表（英語原文の日本語訳・公式訳ではありません）</p>
+ <h4 id="ep50-s1">概要と誤差</h4>
+ <p>新築一戸建て住宅の販売は、季節調整済み年率換算で56.2万戸でした。前月比は−11.1%ですが、誤差が±11.5%あるため、統計的に有意ではありません（10月は改定値63.2万戸）。</p>
+ <p>前年同月比は−25.8%（誤差±9.5%、前年は75.7万戸）でした。季節調整なしの実数は11月3.8万戸で、1〜11月の累計は58.4万戸、前年同期比−6.0%です。年率換算は、11月に56.2万戸売れたという意味ではありません。</p>
+ <div class="fignote"><b>図表は省略しています。</b>原文の図表は載せず、本文と下の表で代替しています。</div>
+ <h4 id="ep50-s2">地域別</h4>
+ <p>地域別（季節調整済み年率換算）では、南部が34.1万戸で前月比−22.5%、北東部が2.9万戸で+93.3%（ただし前年同月比は−47.3%）、中西部が8.8万戸、西部が10.4万戸でした。</p>
+ <h4 id="ep50-s3">在庫と在庫月数</h4>
+ <p>販売中の在庫は47.1万戸で、ほぼ横ばいでした。在庫月数（今の販売ペースで何か月分あるか）は10.1か月で、10月の8.9か月、前年の7.7か月から伸びています。</p>
+ <p>工事段階別の在庫は、完成11.6万戸、工事中24.4万戸、未着工11.1万戸です。</p>
+ <h4 id="ep50-s4">価格</h4>
+ <p>販売価格の中央値は411,800ドルで、前月比+5.9%は統計的に有意ではありません。平均価格は525,200ドルで+13.6%でした。価格の変化は、売れた家の地域や大きさなどの構成変化も反映すると、原文が注意しています。</p>
+ <h4 id="ep50-s5">主な数字の表</h4>
+ <p class="scrollhint">表は横にスクロールして読めます →</p><div class="tablewrap"><table><caption>主な数字（2026年11月、速報値）</caption><tr><th>区分</th><th>数字</th><th>比べ方</th></tr><tr><th>販売（年率換算）</th><td>56.2万戸</td><td>前月比−11.1%（±11.5%、有意でない）</td></tr><tr><th>販売（前年同月比）</th><td>前年75.7万戸</td><td>−25.8%（±9.5%）</td></tr><tr><th>販売（実数・季節調整なし）</th><td>11月3.8万戸</td><td>1〜11月累計58.4万戸（−6.0%）</td></tr><tr><th>在庫</th><td>47.1万戸</td><td>ほぼ横ばい</td></tr><tr><th>在庫月数</th><td>10.1か月</td><td>10月8.9か月、前年7.7か月</td></tr><tr><th>中央価格／平均価格</th><td>411,800ドル／525,200ドル</td><td>中央+5.9%（有意でない）／平均+13.6%</td></tr></table></div>
+ <h4 id="ep50-s6">定義と改定</h4>
+ <p class="small">測定条件：販売は手付金受領または契約締結の時点で数えます。11月は速報値で、速報値は平均約6.7%改定されます。トレンドの確立には4か月必要と原文にあります。次回発表は2027年1月27日です。</p>
+ </div>
+
+ <div class="panel panel-easy"><h3>わかりやすく</h3><p class="disclaimer">これは原文ではなく、原文をもとにした言い換えです。資料そのものは「原文」モードで読めます。</p><p>アメリカで新しく建てた一戸建てがどれだけ売れたかの速報です。「年率56.2万戸」は11月に56.2万戸売れた意味ではなく、11月のペースが1年続いたらという換算です。実際の11月は約3.8万戸です。</p><ul><li>前月比-11.1%と出ていますが、誤差が±11.5%あるため、原文は「増えたか減ったか分からない（統計的に有意でない）」と明記しています。</li><li>1年前と比べると-25.8%で、こちらは誤差を考えても減少と言えます。1月から11月の累計も-6.0%です。</li><li>売れ残りの在庫は47.1万戸でほぼ横ばいですが、売れるペースが落ちたため「今のペースで何か月分あるか」は10.1か月に伸びました。</li><li>価格の中央値は411,800ドルです。ただし売れた家の地域や大きさの組み合わせが変わるだけでも価格は動く、と原文が注意しています。</li></ul></div><div class="panel panel-points"><h3>要点だけ</h3><p class="disclaimer">これは原文ではなく、原文をもとにした言い換えです。資料そのものは「原文」モードで読めます。</p><ul><li>販売は年率56.2万戸。前月比-11.1%は誤差±11.5%で有意でない。前年同月比-25.8%は有意な減少。</li><li>在庫47.1万戸は横ばいでも、在庫月数は7.7か月から10.1か月へ。</li><li>速報値で、平均約6.7%改定される。トレンドには4か月必要。</li></ul><p class="asktitle">考える問い</p><ol><li>誤差±11.5%の-11.1%で、販売は減ったと言ってよいか</li><li>在庫が横ばいで在庫月数が伸びたのは、家の余りか販売ペースの変化か</li><li>平均価格+13.6%は家そのものの値上がりか、売れた家の構成の変化か</li></ol></div>
+ <div class="askbox"><p>考える問い</p><ol>
+ <li>販売は前月比−11.1%でしたが、誤差は±11.5%で原文は統計的に有意でないと明記しています。前年同月比−25.8%と累計−6.0%を材料に、販売は減ったと言ってよいでしょうか。</li>
+ <li>在庫47.1万戸はほぼ横ばいでも、在庫月数は7.7か月から10.1か月へ伸びました。家の余りでしょうか、販売ペースの変化でしょうか。</li>
+ <li>平均価格は前月比+13.6%でしたが、中央価格の+5.9%は有意でなく、価格は構成変化も反映すると原文が注意しています。家そのものの値上がりでしょうか、売れた家の構成の変化でしょうか。</li>
+ </ol></div>
+ <div class="nextnav"><a class="nextbtn" href="#ep51"><small>次の過去回</small>第51回 ポーランドの小売売上 2026年11月分を日本語訳で読む →</a><p class="back"><a href="#archive">← 過去回一覧に戻る</a></p></div>
+</article>
+<article class="article" id="ep49" hidden data-next="#ep50" data-nextlabel="次：第50回 →">
+ <p class="back"><a href="#archive">← 過去回一覧に戻る</a></p>
+ <p class="note">過去回アーカイブ｜2026年12月27日（日）掲載</p>
+ <p class="meta"><span class="badge">日本</span><span>第49回</span><span>2026年12月25日公表</span></p>
+ <h1>東京都区部の消費者物価 2026年12月分・中旬速報を原文で読む</h1>
+ <p class="lead big">生鮮食品を除く総合は前年同月比+3.1%で、11月の+2.8%から加速。ただし季節調整済み前月比は+0.2%へ鈍化し、2026年平均は+2.0%へ低下。エネルギーが拡大幅の半分を占める中旬速報を、原文抜粋で読む。</p>
+ <div class="modeswitch" role="group" aria-label="読み方の切り替え"><span class="modelabel">読み方（全回共通）</span><div class="modebtns"><button type="button" data-setmode="original" aria-pressed="true">原文</button><button type="button" data-setmode="easy" aria-pressed="false">わかりやすく</button><button type="button" data-setmode="points" aria-pressed="false">要点だけ</button></div></div>
+ <div class="thread"><p><b>なぜこの資料か（3資料中1つ目・日本の現在地）</b></p><p>見出しは「前年同月比+3.1%へ加速」になりやすい資料ですが、原文では季節調整済み前月比が+0.2%へ鈍化し、2026年平均は+2.0%へ低下しています。拡大幅0.3ポイントの半分はエネルギーの寄与で、食料の中では米の下落と弁当の上昇が同居します。全国ではなく都区部・中旬時点のみの速報であることも原文の前提です。</p></div>
+ <div class="ep-listen"><p><b>この回を音声で聞くならポッドキャストアプリで</b>（第49回・5分27秒）</p><p>AndroidはAntennaPod、iPhoneはApple Podcasts。追加済みの人はそのまま再生してください。まだの人は初回だけ数分の追加が必要です。</p><a class="bglink" href="#antenna">追加手順を見る →</a></div>
+ <h3 class="origonly">数字の要点</h3><dl class="points origonly"><div class="point"><dt>総合／生鮮食品を除く総合</dt><dd>103.9・+3.1%／104.0・+3.1%<small>前年同月比。11月はいずれも+2.8%</small></dd></div><div class="point"><dt>生鮮食品及びエネルギーを除く総合</dt><dd>103.5・+2.6%<small>前月比（季節調整値）は3指数とも+0.2%</small></dd></div><div class="point"><dt>2026年平均</dt><dd>総合・生鮮除くとも+2.0%<small>2025年は生鮮除く+2.7%。12月分は中旬速報値を使用</small></dd></div><div class="point"><dt>エネルギー</dt><dd>+12.9%<small>11月+9.5%、寄与度0.58、寄与度差+0.15で拡大幅の半分</small></dd></div><div class="point"><dt>電気代／都市ガス代／ガソリン</dt><dd>+11.6%／+18.5%／+6.8%<small>ガソリンは11月−1.1%から転換</small></dd></div><div class="point"><dt>生鮮食品を除く食料</dt><dd>+3.1%<small>外食+4.5%、調理食品+4.8%・弁当+44.0%、穀類−7.8%</small></dd></div></dl>
+ <div class="sourcebox"><p class="sourcelabel">出典（1次情報）</p>
+ <p>総務省統計局「2025年基準 消費者物価指数 東京都区部 2026年12月分（中旬速報値）」<br>2026年12月25日公表（全国に先立つ先行指標、都区部・中旬時点のみ、2025年=100）</p>
+ <p><a href="https://www.stat.go.jp/data/cpi/sokuhou/tsuki/pdf/kubu.pdf" target="_blank" rel="noopener">総務省統計局の中旬速報値PDFを開く ↗</a><br><span class="note">このページには主な指数・エネルギー・食料・注記を抜粋しています。図表は省略し、下の数字表で代替しています。</span></p></div>
+ <nav class="toc origonly" id="ep49-toc" aria-label="この資料の目次"><p>この資料の目次（タップで移動）</p><ol><li><a href="#ep49-s1">主な指数と比べ方</a></li><li><a href="#ep49-s2">エネルギー</a></li><li><a href="#ep49-s3">食料とその他の費目</a></li><li><a href="#ep49-s4">注記</a></li></ol></nav>
+ <h3 class="origonly">原文抜粋（総務省統計局の中旬速報値）</h3>
+
+ <div class="original origonly">
+ <p class="origtitle">2025年基準 消費者物価指数 東京都区部 2026年12月分（中旬速報値）</p>
+ <p class="origsub">総務省統計局　2026年12月25日公表（2025年=100、都区部・中旬時点のみ）</p>
+ <h4 id="ep49-s1">主な指数と比べ方</h4>
+ <p>総合は103.9で、前年同月比+3.1%（11月+2.8%）でした。生鮮食品を除く総合は104.0で+3.1%（11月+2.8%）、生鮮食品及びエネルギーを除く総合は103.5で+2.6%です。</p>
+ <p>季節調整済みの前月比は、3指数とも+0.2%でした。生鮮食品を除く総合は11月の+0.5%から鈍化しています。</p>
+ <p>2026年平均は、総合・生鮮食品を除く総合とも+2.0%です（2025年は生鮮食品を除く総合で+2.7%。2026年平均の12月分には中旬速報値を使用しています）。</p>
+ <div class="fignote"><b>図表は省略しています。</b>原文の図表は載せず、下の数字表で代替しています。</div>
+ <p class="scrollhint">表は横にスクロールして読めます →</p><div class="tablewrap"><table><caption>主な指数（東京都区部、2026年12月中旬速報値、2025年=100）</caption><tr><th>指数</th><th>指数値</th><th>前年同月比</th><th>前月比（季節調整値）</th></tr><tr><th>総合</th><td>103.9</td><td>+3.1%（11月+2.8%）</td><td>+0.2%</td></tr><tr><th>生鮮食品を除く総合</th><td>104.0</td><td>+3.1%（11月+2.8%）</td><td>+0.2%（11月+0.5%）</td></tr><tr><th>生鮮食品及びエネルギーを除く総合</th><td>103.5</td><td>+2.6%</td><td>+0.2%</td></tr></table></div>
+ <h4 id="ep49-s2">エネルギー</h4>
+ <p>エネルギーは前年同月比+12.9%（11月+9.5%）で、寄与度は0.58、寄与度差は+0.15と、拡大幅0.3ポイントの半分を占めました。電気代は+11.6%、都市ガス代は+18.5%、ガソリンは+6.8%（11月−1.1%から転換）です。</p>
+ <p>ガソリン暫定税率廃止などの政策効果の試算寄与は、エネルギーで−0.10とされています。</p>
+ <h4 id="ep49-s3">食料とその他の費目</h4>
+ <p>生鮮食品を除く食料は+3.1%でした。外食は+4.5%、調理食品は+4.8%（弁当+44.0%）の一方、穀類は−7.8%（うるち米（コシヒカリ除く）−33.4%）です。</p>
+ <p>住居は+1.9%、光熱・水道は+10.8%、諸雑費は−2.1%（保育所保育料−100.0%）でした。</p>
+ <h4 id="ep49-s4">注記</h4>
+ <p class="small">注記：これは全国結果に先立つ先行指標で、東京都区部の中旬時点のみの速報値です。全国の数字ではありません。</p>
+ </div>
+
+ <div class="panel panel-easy"><h3>わかりやすく</h3><p class="disclaimer">これは原文ではなく、原文をもとにした言い換えです。資料そのものは「原文」モードで読めます。</p><p>これは全国の数字ではなく、東京23区だけを月の中旬時点で集計した速報です。全国より先に出るため、先行指標として公表されています。</p><ul><li>生鮮食品を除く物価は1年前と比べて+3.1%で、11月の+2.8%から伸びが大きくなりました。ただし前月と比べる勢い（季節調整済み前月比）は+0.2%で、11月の+0.5%より弱まっています。</li><li>2026年平均では+2.0%で、2025年の+2.7%より小さい伸びです。12月の数字だけ見ると加速、1年で見ると鈍化です。</li><li>伸びを押し上げた中心はエネルギー（電気・ガス・ガソリンなど）で+12.9%です。電気代+11.6%、都市ガス代+18.5%、ガソリンは-1.1%から+6.8%へ転じました。</li><li>食料は生鮮を除いて+3.1%です。弁当+44.0%のような大きな上昇と、うるち米（コシヒカリ除く）-33.4%のような大きな下落が同じ中に入っています。</li></ul></div><div class="panel panel-points"><h3>要点だけ</h3><p class="disclaimer">これは原文ではなく、原文をもとにした言い換えです。資料そのものは「原文」モードで読めます。</p><ul><li>生鮮食品を除く総合は前年同月比+3.1%（11月+2.8%）。ただし前月比は+0.2%へ鈍化、2026年平均は+2.0%。</li><li>エネルギー+12.9%が拡大幅の半分を占める。電気代+11.6%、都市ガス代+18.5%。</li><li>都区部・中旬時点の速報で、全国の数字ではない。</li></ul><p class="asktitle">考える問い</p><ol><li>前年同月比+3.1%と前月比+0.2%への鈍化、どちらを重く見るか</li><li>エネルギーの寄与と政策効果が終わった後、数字はどう見えるか</li><li>米-33.4%と弁当+44.0%が同居する食料+3.1%を、家計の実感としてどう読むか</li></ol></div>
+ <div class="askbox"><p>考える問い</p><ol>
+ <li>生鮮食品を除く総合は前年同月比+3.1%へ加速しましたが、季節調整済み前月比は+0.2%へ鈍化し、2026年平均は+2.0%です。物価の勢いを見るのに、どちらを重く見るべきでしょうか。</li>
+ <li>エネルギーの寄与度差+0.15が拡大幅0.3ポイントの半分を占め、政策効果の試算寄与は−0.10です。政策効果が終わった後、数字はどう見えるでしょうか。</li>
+ <li>うるち米（コシヒカリ除く）−33.4%と弁当+44.0%が同居する生鮮食品を除く食料+3.1%を、家計の実感としてどう読むべきでしょうか。</li>
+ </ol></div>
+ <div class="nextnav"><a class="nextbtn" href="#ep50"><small>次の過去回</small>第50回 米国の新築住宅販売 2026年11月分を日本語訳で読む →</a><p class="back"><a href="#archive">← 過去回一覧に戻る</a></p></div>
+</article>
+<article class="article" id="ep48" hidden data-next="#ep49" data-nextlabel="次：第49回 →">
+ <p class="back"><a href="#archive">← 過去回一覧に戻る</a></p>
+ <p class="note">過去回アーカイブ｜2026年12月26日（土）掲載</p>
+ <p class="meta"><span class="badge">メキシコ</span><span>第48回</span><span>2026年12月23日発表</span></p>
+ <h1>メキシコの消費者物価 12月前半を日本語訳で読む</h1>
+ <p class="lead big">12月前半の物価は半月比+1.02%（10年で最大）、前年同半月比+4.68%。ただし上昇の半分はトマト+58.20%一品目で、コアの年率は+3.77%と前年の+4.34%より低下。半月公表・季節調整なしの物差しを訳文で読む。</p>
+ <div class="modeswitch" role="group" aria-label="読み方の切り替え"><span class="modelabel">読み方（全回共通）</span><div class="modebtns"><button type="button" data-setmode="original" aria-pressed="true">原文</button><button type="button" data-setmode="easy" aria-pressed="false">わかりやすく</button><button type="button" data-setmode="points" aria-pressed="false">要点だけ</button></div></div>
+ <div class="thread"><p><b>なぜこの資料か（3資料中3つ目・関係の薄い国を深く読む）</b></p><p>見出しは「半月比+1.02%、10年で最大」になりやすい資料ですが、原文では上昇の半分がトマト一品目で、コアの年率は前年より下がっています。12月全体ではなく前半2週間、季節調整なしという物差しの条件まで含めて読むと、見出しと中身の差が見えます。半月公表という日本にない速さの物差しを学べる資料です。</p></div>
+ <div class="ep-listen"><p><b>この回を音声で聞くならポッドキャストアプリで</b>（第48回・14分36秒）</p><p>AndroidはAntennaPod、iPhoneはApple Podcasts。追加済みの人はそのまま再生してください。まだの人は初回だけ数分の追加が必要です。</p><a class="bglink" href="#antenna">追加手順を見る →</a></div>
+ <h3 class="origonly">数字の要点</h3><dl class="points origonly"><div class="point"><dt>消費者物価（半月比／年率）</dt><dd>+1.02%／+4.68%<small>半月比は10年で最大／前年は+0.17%／指数149.754</small></dd></div><div class="point"><dt>コア（半月比／年率）</dt><dd>+0.45%／+3.77%<small>年率は前年+4.34%から低下</small></dd></div><div class="point"><dt>非コア（半月比／年率）</dt><dd>+2.91%／+7.76%<small>寄与はコア0.348pt・非コア0.672pt</small></dd></div><div class="point"><dt>果物・野菜／トマト</dt><dd>+13.49%／+58.20%<small>寄与は果物・野菜0.621pt、トマト0.502pt</small></dd></div><div class="point"><dt>航空運賃／旅行／エネルギー年率</dt><dd>+24.49%／+11.09%／+2.75%<small>緑トマトは−3.10%</small></dd></div><div class="point"><dt>最低消費バスケット</dt><dd>半月比+1.25%／年率+4.97%<small>州別は+2.00%〜+0.31%</small></dd></div></dl>
+ <div class="sourcebox"><p class="sourcelabel">出典（1次情報）</p>
+ <p>メキシコ国立統計地理情報院（INEGI）「全国消費者物価指数 12月前半」<br>2026年12月23日発表（スペイン語）</p>
+ <p><a href="https://www.inegi.org.mx/contenidos/saladeprensa/boletines/2026/inpc/inpc_1q2026_12.pdf" target="_blank" rel="noopener">発表元のスペイン語PDFを開く ↗</a><br><span class="note">リンク先はスペイン語です。このページの日本語訳は公式訳ではなく、このページ用に訳したものです。訳だけで読めるので、開かなくても大丈夫です。2018年7月後半＝100、季節調整なし、12月全体ではなく前半2週間の数字です。</span></p></div>
+ <nav class="toc origonly" id="ep48-toc" aria-label="この資料の目次"><p>この資料の目次（タップで移動）</p><ol><li><a href="#ep48-s1">概要</a></li><li><a href="#ep48-s2">コアと非コア</a></li><li><a href="#ep48-s3">果物・野菜と主な品目</a></li><li><a href="#ep48-s4">主な区分の表</a></li><li><a href="#ep48-s5">地域・用途・最低消費バスケット</a></li><li><a href="#ep48-s6">方法と注記</a></li></ol></nav>
+ <h3 class="origonly">日本語訳（メキシコ国立統計地理情報院の発表）</h3>
+ 
+ <div class="original origonly">
+ <p class="origtitle">全国消費者物価指数　12月前半</p>
+ <p class="origsub">メキシコ国立統計地理情報院（INEGI）　2026年12月23日発表（スペイン語原文の日本語訳・公式訳ではありません）</p>
+ <h4 id="ep48-s1">概要</h4>
+ <p>全国消費者物価指数は149.754で、12月前半は前の半月と比べて+1.02%、前年同半月と比べて+4.68%上昇しました。半月比+1.02%は過去10年で最大で、前年同半月の半月比は+0.17%（年率+3.72%）、2024年の年率は+4.44%でした。</p>
+ <p>これは12月全体ではなく、前半2週間の数字です。季節調整はされていません。</p>
+ <div class="fignote"><b>図表は省略しています。</b>原文の図表は載せず、本文と下の表で代替しています。</div>
+ <h4 id="ep48-s2">コアと非コア</h4>
+ <p>コア指数は半月比+0.45%、年率+3.77%で、前年の年率+4.34%より低下しました。非コア指数は半月比+2.91%（前年は−0.30%）、年率+7.76%でした。全体の上昇への寄与は、コアが0.348ポイント、非コアが0.672ポイントです。</p>
+ <p>コアの内訳は、財が半月比+0.38%・年率+3.35%、サービスが+0.52%・年率+4.16%でした。加工食品等の年率は+4.69%、教育は半月比0.00%・年率+5.84%、住居の年率は+3.65%です。</p>
+ <p>エネルギーと政府認可料金は半月比+0.29%・年率+3.74%で、エネルギーの年率は+2.75%、認可料金の年率は+5.51%でした。</p>
+ <h4 id="ep48-s3">果物・野菜と主な品目</h4>
+ <p>果物・野菜は半月比+13.49%・年率+33.48%で、全体への寄与は0.621ポイントでした（前年は半月比−1.54%・年率−5.66%）。農畜産物全体は+6.15%・年率+12.88%、畜産物は+0.23%・年率−1.06%です。</p>
+ <p>品目別では、トマトが+58.20%で寄与0.502ポイントと、上昇の半分を占めました。緑トマトは−3.10%と逆向きです。そのほか、航空運賃+24.49%、旅行+11.09%、じゃがいも+11.20%、ズッキーニ+24.33%、ノパル+22.67%が上がり、自動車は−0.16%、ホテルは−0.87%でした。</p>
+ <h4 id="ep48-s4">主な区分の表</h4>
+ <p class="scrollhint">表は横にスクロールして読めます →</p><div class="tablewrap"><table><caption>主な区分の動き（2026年12月前半、季節調整なし）</caption><tr><th>区分</th><th>半月比</th><th>年率（前年同半月比）</th></tr><tr><th>全体</th><td>+1.02%</td><td>+4.68%</td></tr><tr><th>コア</th><td>+0.45%</td><td>+3.77%</td></tr><tr><th>非コア</th><td>+2.91%</td><td>+7.76%</td></tr><tr><th>果物・野菜</th><td>+13.49%</td><td>+33.48%</td></tr><tr><th>エネルギー</th><td>―</td><td>+2.75%</td></tr><tr><th>最低消費バスケット</th><td>+1.25%</td><td>+4.97%</td></tr></table></div>
+ <h4 id="ep48-s5">地域・用途・最低消費バスケット</h4>
+ <p>州別では、メキシコ州+2.00%、プエブラ州+1.71%が大きく、チワワ州+0.31%、ソノラ州+0.42%は小幅でした。市別ではイスカル+2.14%、フアレス+0.23%です。地域別の数字は情報提供のみと注記されています。</p>
+ <p>用途別では、食料が半月比+3.10%・年率+8.33%、保険・金融の年率は+9.76%、レストラン・宿泊は+5.90%、情報通信は−1.47%でした。</p>
+ <p>最低消費バスケット（170品目）は半月比+1.25%・年率+4.97%で、前年（+0.05%・+3.87%）を上回りました。</p>
+ <h4 id="ep48-s6">方法と注記</h4>
+ <p class="small">測定条件：2018年7月後半＝100。約12.3万品目の価格を、292の代表品目、32州55地域で集計しています。ウェイトは2022年家計収支調査に基づき、ラスパイレス式の2段階（ジェボンズ式）で計算されます。季節調整はありません。次回発表は2027年1月22日です。</p>
+ </div>
+
+ <div class="panel panel-easy"><h3>わかりやすく</h3><p class="disclaimer">これは原文ではなく、原文をもとにした言い換えです。資料そのものは「原文」モードで読めます。</p><p>メキシコでは物価が半月ごと（月に2回）発表されます。これは12月全体ではなく、前半2週間の数字です。季節の偏りを取り除く調整（季節調整）はされていません。</p><ul><li>物価は前の半月と比べて+1.02%、1年前と比べて+4.68%上がりました。半月の伸びは過去10年で最大です。</li><li>ただし中身は偏っています。上昇の半分はトマト（+58.20%）1品目で、果物・野菜全体が大きく跳ねました。緑トマトは逆に-3.10%下がっています。</li><li>基調を見るコア（振れの大きいものを除いた物価）の年率は+3.77%で、前年の+4.34%より下がっています。エネルギーは年率+2.75%と穏やかです。</li><li>航空運賃+24.49%など年末の移動も上がりました。季節調整がないため、毎年の年末の動きも跳ねとして見えます。</li><li>生活必需品だけの指数は年率+4.97%で、全体の+4.68%より上がっています。</li></ul></div><div class="panel panel-points"><h3>要点だけ</h3><p class="disclaimer">これは原文ではなく、原文をもとにした言い換えです。資料そのものは「原文」モードで読めます。</p><ul><li>12月前半の物価は半月比+1.02%・年率+4.68%。ただし12月全体ではなく前半2週間、季節調整なし。</li><li>上昇の半分はトマト+58.20%一品目。コア年率+3.77%は前年より低下、エネルギーは穏やか。</li><li>生活必需品バスケットは年率+4.97%で全体を上回る。</li></ul><p class="asktitle">考える問い</p><ol><li>物価圧力は強まったか、野菜の一時的な跳ねか</li><li>生活必需品の上昇は、家計の体感と見出しのどちらに近いか</li><li>半月ごとの発表は、速さの利益と振れの誤読のどちらが大きいか</li></ol></div>
+ <div class="askbox"><p>考える問い</p><ol>
+ <li>半月比+1.02%・年率+4.68%の一方で、上昇の半分はトマト+58.20%一品目、コア年率は+3.77%へ低下しました。物価圧力は強まったのでしょうか、野菜の一時的な跳ねでしょうか。</li>
+ <li>最低消費バスケットは年率+4.97%で全体の+4.68%を上回りました。生活必需品の上昇は、家計の体感と見出しのどちらに近いでしょうか。</li>
+ <li>半月ごとの発表は、速さの利益と振れの誤読のどちらが大きいでしょうか。季節調整なし・前半2週間という条件をどう扱うべきでしょうか。</li>
+ </ol></div>
+ <div class="nextnav"><a class="nextbtn" href="#ep49"><small>次の過去回</small>第49回 東京都区部の消費者物価 2026年12月分・中旬速報を原文で読む →</a><p class="back"><a href="#archive">← 過去回一覧に戻る</a></p></div>
+</article>
+<article class="article" id="ep47" hidden data-next="#ep48" data-nextlabel="次：第48回 →">
+ <p class="back"><a href="#archive">← 過去回一覧に戻る</a></p>
+ <p class="note">過去回アーカイブ｜2026年12月26日（土）掲載</p>
+ <p class="meta"><span class="badge">米国</span><span>第47回</span><span>2026年12月23日発表</span></p>
+ <h1>米国の耐久財受注 2026年11月分を日本語訳で読む</h1>
+ <p class="lead big">新規受注は3,406億ドル、前月比−1.6%。ただし減少57億ドルのうち51億ドルは輸送機器で、輸送機器を除けば−0.2%。受注残高と在庫はどちらも+0.5%増え続け、1〜11月累計は+8.1%の速報を訳文で読む。</p>
+ <div class="modeswitch" role="group" aria-label="読み方の切り替え"><span class="modelabel">読み方（全回共通）</span><div class="modebtns"><button type="button" data-setmode="original" aria-pressed="true">原文</button><button type="button" data-setmode="easy" aria-pressed="false">わかりやすく</button><button type="button" data-setmode="points" aria-pressed="false">要点だけ</button></div></div>
+ <div class="thread"><p><b>なぜこの資料か（3資料中2つ目・関係の深い外国）</b></p><p>見出しは「受注−1.6%」になりやすい資料ですが、原文では減少の大半が輸送機器（主に航空機）で、輸送機器を除けば−0.2%にとどまります。受注残高は29か月中28か月増、在庫は14か月連続増、1〜11月累計は+8.1%。単月と累計、除く区分で結論が変わる食い違いが中心です。速報版で、改定は2027年1月7日です。</p></div>
+ <div class="ep-listen"><p><b>この回を音声で聞くならポッドキャストアプリで</b>（第47回・10分04秒）</p><p>AndroidはAntennaPod、iPhoneはApple Podcasts。追加済みの人はそのまま再生してください。まだの人は初回だけ数分の追加が必要です。</p><a class="bglink" href="#antenna">追加手順を見る →</a></div>
+ <h3 class="origonly">数字の要点</h3><dl class="points origonly"><div class="point"><dt>新規受注</dt><dd>3,406億ドル・前月比−1.6%<small>5か月連続増の後／10月は+0.1%</small></dd></div><div class="point"><dt>輸送機器／輸送機器を除く</dt><dd>1,143億ドル・−4.3%／−0.2%<small>減少57億ドルのうち51億ドルが輸送機器</small></dd></div><div class="point"><dt>非国防航空機／国防航空機</dt><dd>−20.2%／+28.6%<small>自動車は−1.1%（累計+9.9%）</small></dd></div><div class="point"><dt>非国防資本財・航空機除き</dt><dd>受注−1.5%／出荷横ばい<small>受注880億ドル、出荷867億ドル</small></dd></div><div class="point"><dt>出荷</dt><dd>3,377億ドル・−0.2%<small>輸送機器を除けば+0.3%</small></dd></div><div class="point"><dt>受注残高／在庫</dt><dd>1兆6,448億ドル・+0.5%／6,167億ドル・+0.5%<small>残高は29か月中28か月増、在庫は14か月連続増</small></dd></div></dl>
+ <div class="sourcebox"><p class="sourcelabel">出典（1次情報）</p>
+ <p>米国センサス局「耐久財製造業の出荷、在庫、受注に関する月次速報 2026年11月分」<br>2026年12月23日発表（英語・速報版）</p>
+ <p><a href="http://www.census.gov/manufacturing/m3/adv/pdf/durgd.pdf" target="_blank" rel="noopener">発表元の英語PDFを開く ↗</a><br><span class="note">リンク先は英語です。このページの日本語訳は公式訳ではなく、このページ用に訳したものです。訳だけで読めるので、開かなくても大丈夫です。季節調整済み・名目金額の速報版で、改定は2027年1月7日です。半導体製造業は受注・残高に含まれていません。</span></p></div>
+ <nav class="toc origonly" id="ep47-toc" aria-label="この資料の目次"><p>この資料の目次（タップで移動）</p><ol><li><a href="#ep47-s1">概要</a></li><li><a href="#ep47-s2">輸送機器</a></li><li><a href="#ep47-s3">機械・電子機器と資本財</a></li><li><a href="#ep47-s4">出荷・受注残高・在庫</a></li><li><a href="#ep47-s5">主な区分の表</a></li><li><a href="#ep47-s6">技術的注記と改定</a></li></ol></nav>
+ <h3 class="origonly">日本語訳（米国センサス局の発表）</h3>
+ 
+ <div class="original origonly">
+ <p class="origtitle">耐久財製造業の出荷、在庫、受注に関する月次速報　2026年11月分</p>
+ <p class="origsub">米国センサス局　2026年12月23日発表（英語原文の日本語訳・公式訳ではありません）</p>
+ <h4 id="ep47-s1">概要</h4>
+ <p>耐久財の新規受注は11月に57億ドル（−1.6%）減少し、3,406億ドルとなりました。5か月連続の増加の後の減少です。10月は+0.1%でした。</p>
+ <p>輸送機器を除く新規受注は2,263億ドルで−0.2%（9月・10月は+0.5%）、国防を除く新規受注は3,163億ドルで−2.1%でした。</p>
+ <div class="fignote"><b>図表は省略しています。</b>原文の図表は載せず、本文と下の表で代替しています。</div>
+ <h4 id="ep47-s2">輸送機器</h4>
+ <p>輸送機器の新規受注は51億ドル（−4.3%）減少し、1,143億ドルとなりました。全体の減少57億ドルの大半を占めます。</p>
+ <p>非国防航空機・部品は205億ドルで−20.2%（9月は+30.3%）、国防航空機・部品は77億ドルで+28.6%、自動車・部品は733億ドルで−1.1%でした。自動車の1〜11月累計は前年同期比+9.9%です。</p>
+ <h4 id="ep47-s3">機械・電子機器と資本財</h4>
+ <p>機械の新規受注は460億ドルで−2.0%（累計は前年同期比+14.0%）、コンピュータ・電子製品は313億ドルで+0.1%（累計+15.0%）でした。半導体製造業は、受注と受注残高の集計に含まれていません。</p>
+ <p>非国防資本財・航空機を除く新規受注は880億ドルで−1.5%（10月は+1.1%、累計+11.5%）、同出荷は867億ドルで横ばい（0.0%）でした。</p>
+ <h4 id="ep47-s4">出荷・受注残高・在庫</h4>
+ <p>出荷は3,377億ドルで−0.2%でした。輸送機器を除く出荷は+0.3%です。</p>
+ <p>未充足受注（受注残高）は1兆6,448億ドルで+0.5%、過去29か月中28か月で増加しています（前年同月比は季節調整前で+8.7%）。在庫は6,167億ドルで+0.5%、14か月連続の増加です（前年同月比+4.3%）。</p>
+ <p>1〜11月の累計新規受注は3兆6,793億ドルで、前年同期比+8.1%です。</p>
+ <h4 id="ep47-s5">主な区分の表</h4>
+ <p class="scrollhint">表は横にスクロールして読めます →</p><div class="tablewrap"><table><caption>新規受注の主な区分（2026年11月、季節調整済み・名目）</caption><tr><th>区分</th><th>金額</th><th>前月比</th></tr><tr><th>新規受注（全体）</th><td>3,406億ドル</td><td>−1.6%</td></tr><tr><th>輸送機器を除く</th><td>2,263億ドル</td><td>−0.2%</td></tr><tr><th>国防を除く</th><td>3,163億ドル</td><td>−2.1%</td></tr><tr><th>輸送機器</th><td>1,143億ドル</td><td>−4.3%</td></tr><tr><th>非国防航空機・部品</th><td>205億ドル</td><td>−20.2%</td></tr><tr><th>国防航空機・部品</th><td>77億ドル</td><td>+28.6%</td></tr><tr><th>自動車・部品</th><td>733億ドル</td><td>−1.1%</td></tr><tr><th>機械</th><td>460億ドル</td><td>−2.0%</td></tr><tr><th>コンピュータ・電子製品</th><td>313億ドル</td><td>+0.1%</td></tr><tr><th>非国防資本財・航空機除き（受注）</th><td>880億ドル</td><td>−1.5%</td></tr></table></div>
+ <h4 id="ep47-s6">技術的注記と改定</h4>
+ <p class="small">測定条件：季節調整済み、名目金額（物価調整なし）の速報版です。改定は2027年1月7日に発表されます。10月の製造業受注は6,854億ドルから6,846億ドルへ改定されました。</p>
+ <p class="small">調査は任意回答で、約4,700の報告単位・約3,000社が対象です。確率標本ではないため、統計的な有意性は測定できません。受注はキャンセルを差し引いた後の値です。</p>
+ </div>
+
+ <div class="panel panel-easy"><h3>わかりやすく</h3><p class="disclaimer">これは原文ではなく、原文をもとにした言い換えです。資料そのものは「原文」モードで読めます。</p><p>耐久財（自動車・航空機・機械など長く使うモノ）を作る工場の「注文・出荷・残り・在庫」をまとめた速報です。</p><ul><li>新しい注文は前月比-1.6%と減りました。ただし減少の大半は輸送機器（主に航空機）で、輸送機器を除くと-0.2%にとどまります。</li><li>航空機の注文は月ごとに大きく振れます。民間の航空機は-20.2%、国防の航空機は+28.6%と逆向きでした。</li><li>まだ作り終えていない注文の残高と、在庫はどちらも+0.5%増え続けています。注文が減った月に、工場の手元の約束とモノは増えています。</li><li>今年1月から11月の累計では注文は前年同期比+8.1%です。単月のマイナスと累計のプラスが同居しています。</li><li>金額は物価の調整をしておらず（名目）、速報なので後で改定されます。半導体製造業の注文は含まれていません。</li></ul></div><div class="panel panel-points"><h3>要点だけ</h3><p class="disclaimer">これは原文ではなく、原文をもとにした言い換えです。資料そのものは「原文」モードで読めます。</p><ul><li>新規受注は前月比-1.6%。ただし減少の大半は輸送機器で、除けば-0.2%。</li><li>受注残高は29か月中28か月増、在庫は14か月連続増。累計受注は前年同期比+8.1%。</li><li>速報版・名目金額・半導体除き。改定は2027年1月7日。</li></ul><p class="asktitle">考える問い</p><ol><li>需要は弱まったか、航空機の振れが見出しを作ったか</li><li>受注が減る中で在庫が増えるのは、作りすぎか備えか</li><li>設備投資は曲がり角か、単月の揺れか</li></ol></div>
+ <div class="askbox"><p>考える問い</p><ol>
+ <li>新規受注は前月比−1.6%でしたが、減少57億ドルのうち51億ドルは輸送機器で、輸送機器を除けば−0.2%、累計は+8.1%です。需要は弱まったのでしょうか、航空機の振れが見出しを作ったのでしょうか。</li>
+ <li>受注が減る中で、受注残高は+0.5%（29か月中28か月増）、在庫も+0.5%（14か月連続増）でした。在庫の増加は作りすぎでしょうか、備えでしょうか。</li>
+ <li>非国防資本財・航空機除きの受注は−1.5%、出荷は横ばいでした。設備投資は曲がり角でしょうか、単月の揺れでしょうか。</li>
+ </ol></div>
+ <div class="nextnav"><a class="nextbtn" href="#ep48"><small>次の過去回</small>第48回 メキシコの消費者物価 12月前半を日本語訳で読む →</a><p class="back"><a href="#archive">← 過去回一覧に戻る</a></p></div>
+</article>
+<article class="article" id="ep46" hidden data-next="#ep47" data-nextlabel="次：第47回 →">
+ <p class="back"><a href="#archive">← 過去回一覧に戻る</a></p>
+ <p class="note">過去回アーカイブ｜2026年12月26日（土）掲載</p>
+ <p class="meta"><span class="badge">日本</span><span>第46回</span><span>2026年12月25日閣議決定</span></p>
+ <h1>令和9年度予算政府案を原文で読む</h1>
+ <p class="lead big">一般会計は151兆6,587億円。当初の予算同士では前年度比+24.0%でも、補正予算まで含めて比べれば+18%。公債金は39兆5,120億円へ増えたのに公債依存度は26.1%へ下がり、基礎的財政収支の結論も物差しで逆に見える政府案を、原文抜粋で読む。</p>
+ <div class="modeswitch" role="group" aria-label="読み方の切り替え"><span class="modelabel">読み方（全回共通）</span><div class="modebtns"><button type="button" data-setmode="original" aria-pressed="true">原文</button><button type="button" data-setmode="easy" aria-pressed="false">わかりやすく</button><button type="button" data-setmode="points" aria-pressed="false">要点だけ</button></div></div>
+ <div class="thread"><p><b>なぜこの資料か（3資料中1つ目・日本の現在地）</b></p><p>見出しは「総額151.6兆円」ですが、原文を読むと、増え方は当初の予算同士で+24.0%、補正予算まで含めれば+18%と変わります。公債金は金額が増えても依存度は下がり、基礎的財政収支も当初同士では黒字から赤字への転換、補正込みでは赤字の縮小と、結論が物差しで逆に見えます。政府案であり国会未成立、計数精査中であることも原文に明記されています。</p></div>
+ <div class="ep-listen"><p><b>この回を音声で聞くならポッドキャストアプリで</b>（第46回・5分48秒）</p><p>AndroidはAntennaPod、iPhoneはApple Podcasts。追加済みの人はそのまま再生してください。まだの人は初回だけ数分の追加が必要です。</p><a class="bglink" href="#antenna">追加手順を見る →</a></div>
+ <h3 class="origonly">数字の要点</h3><dl class="points origonly"><div class="point"><dt>一般会計 歳出・歳入</dt><dd>151兆6,587億円<small>前年度当初122兆3,092億円、+24.0%／補正込み比較では+18%</small></dd></div><div class="point"><dt>税収</dt><dd>99兆7,610億円<small>+19.1%、歳入比65.8%／飲食料品消費税1%化の減収▲2.0兆円込み</small></dd></div><div class="point"><dt>公債金／公債依存度</dt><dd>39兆5,120億円／26.1%<small>+33.6%。依存度は補正込み前年29.4%から低下</small></dd></div><div class="point"><dt>社会保障／防衛</dt><dd>41兆4,682億円／13兆3,359億円<small>社会保障+6.2%、防衛（主要経費区分）+48.4%</small></dd></div><div class="point"><dt>国債費（うち利払費）</dt><dd>34兆6,657億円（15兆9,014億円）<small>利払費は+2兆8,642億円</small></dd></div><div class="point"><dt>基礎的財政収支</dt><dd>▲5兆2,173億円<small>前年度当初は黒字1兆3,429億円／補正込みでは赤字10.4兆円→5.1兆円</small></dd></div></dl>
+ <div class="sourcebox"><p class="sourcelabel">出典（1次情報）</p>
+ <p>財務省「令和9年度予算政府案」<br>2026年12月25日閣議決定（政府案・計数精査中、国会未成立）</p>
+ <p><a href="https://www.mof.go.jp/policy/budget/budger_workflow/budget/fy2027/seifuan2027/index.html" target="_blank" rel="noopener">財務省の政府案ページを開く ↗</a><br><a href="https://www.mof.go.jp/policy/budget/budger_workflow/budget/fy2027/seifuan2027/01.pdf" target="_blank" rel="noopener">予算のポイントのPDFを開く ↗</a><br><a href="https://www.mof.go.jp/policy/budget/budger_workflow/budget/fy2027/seifuan2027/03.pdf" target="_blank" rel="noopener">一般会計歳入歳出概算のPDFを開く ↗</a><br><a href="https://www.mof.go.jp/policy/budget/budger_workflow/budget/fy2027/seifuan2027/04.pdf" target="_blank" rel="noopener">我が国の財政事情のPDFを開く ↗</a><br><span class="note">このページには予算の規模・歳入・歳出の主な項目・基礎的財政収支・注記を抜粋しています。図表は省略し、下の数字表で代替しています。</span></p></div>
+ <nav class="toc origonly" id="ep46-toc" aria-label="この資料の目次"><p>この資料の目次（タップで移動）</p><ol><li><a href="#ep46-s1">予算の規模と比べ方</a></li><li><a href="#ep46-s2">歳入（入ってくるお金）</a></li><li><a href="#ep46-s3">歳出（使い道）</a></li><li><a href="#ep46-s4">基礎的財政収支と注記</a></li></ol></nav>
+ <h3 class="origonly">原文抜粋（財務省の政府案資料）</h3>
+ 
+ <div class="original origonly">
+ <p class="origtitle">令和9年度予算政府案</p>
+ <p class="origsub">財務省　令和8年12月25日閣議決定（政府案・計数精査中、国会未成立）</p>
+ <h4 id="ep46-s1">予算の規模と比べ方</h4>
+ <p>令和9年度一般会計の歳出・歳入は151兆6,587億円です。前年度当初の122兆3,092億円と比べると29兆3,495億円の増加、+24.0%です。</p>
+ <p>令和8年度の第2次補正予算（14.1兆円）まで含めた総額165.8兆円と比べると、増加率は+18%となります。</p>
+ <div class="fignote"><b>図表は省略しています。</b>「予算のポイント」の図表は載せず、下の数字表で代替しています。</div>
+ <h4 id="ep46-s2">歳入（入ってくるお金）</h4>
+ <p class="scrollhint">表は横にスクロールして読めます →</p><div class="tablewrap"><table><caption>一般会計歳入の主な項目（令和9年度政府案）</caption><tr><th>区分</th><th>金額</th><th>前年度当初比</th></tr><tr><th>税収</th><td>99兆7,610億円</td><td>+19.1%（歳入比65.8%）</td></tr><tr><th>その他収入</th><td>12兆3,857億円</td><td>+37.8%</td></tr><tr><th>公債金</th><td>39兆5,120億円</td><td>+33.6%（公債依存度26.1%）</td></tr><tr><th>歳入合計</th><td>151兆6,587億円</td><td>+24.0%</td></tr></table></div>
+ <p>税収には、飲食料品の消費税率を2027年4月から2年間1%へ引き下げることによる減収▲2.0兆円（地方分を含む）が見込まれています。その他収入には、基金の国庫返納（一般会計3.1兆円）が含まれます。</p>
+ <p>公債金は前年度当初から9兆9,280億円増えますが、公債依存度（歳入に占める公債金の割合）は26.1%で、補正込みの前年度（29.4%）と比べると下がります。</p>
+ <h4 id="ep46-s3">歳出（使い道）</h4>
+ <p class="scrollhint">表は横にスクロールして読めます →</p><div class="tablewrap"><table><caption>一般会計歳出の主な項目（令和9年度政府案）</caption><tr><th>区分</th><th>金額</th><th>前年度当初比</th></tr><tr><th>社会保障関係費</th><td>41兆4,682億円</td><td>+6.2%</td></tr><tr><th>防衛関係費（主要経費区分）</th><td>13兆3,359億円</td><td>+48.4%</td></tr><tr><th>国債費</th><td>34兆6,657億円</td><td>うち利払費15兆9,014億円（+2兆8,642億円）</td></tr><tr><th>投資枠（一般会計）</th><td>7兆9,080億円</td><td>公共事業+38.2%／通常歳出+2.8%</td></tr><tr><th>歳出合計</th><td>151兆6,587億円</td><td>+24.0%</td></tr></table></div>
+ <h4 id="ep46-s4">基礎的財政収支と注記</h4>
+ <p>基礎的財政収支（公債金収入と国債費を除いた収支）は▲5兆2,173億円です。前年度当初は1兆3,429億円の黒字でした。一方、補正予算まで含めて比べると、赤字は10.4兆円から5.1兆円へ縮小します。</p>
+ <p class="small">注記：これは閣議決定された政府案であり、国会で成立した予算ではありません。計数は精査中で、計数整理により異同が生じることがあります。</p>
+ </div>
+
+ <div class="panel panel-easy"><h3>わかりやすく</h3><p class="disclaimer">これは原文ではなく、原文をもとにした言い換えです。資料そのものは「原文」モードで読めます。</p><p>これは国会で決まった予算ではなく、政府が決めた「案」です（閣議決定＝内閣全体で内容を決めること。数字はまだ精査中と明記されています）。</p><ul><li>国の一般会計（国の基本の財布）の規模は151兆6,587億円です。前の年の当初の予算と比べると+24.0%ですが、途中で追加した補正予算まで含めて比べると+18%です。比べる相手で増え方が変わります。</li><li>入ってくるお金の中心は税収99兆7,610億円（+19.1%）です。飲食料品の消費税を1%へ下げる計画で2.0兆円減る分を見込んでも、所得税と法人税の増加で全体は増える見積もりです。ただし見積もりで、景気で変わります。</li><li>借金にあたる公債金は39兆5,120億円と金額は増えましたが、歳入に占める割合（公債依存度）は26.1%で、補正込みの前年と比べれば下がっています。</li><li>使い道では社会保障が41兆4,682億円、防衛が13兆3,359億円、借金の返済と利息の国債費が34兆6,657億円です。利息分が大きく増えています。</li><li>基礎的財政収支（借金とその返済を除いた収支）は5兆2,173億円の赤字です。当初の予算同士では黒字から赤字への転換ですが、補正込みで比べると赤字は縮んでいます。</li></ul></div><div class="panel panel-points"><h3>要点だけ</h3><p class="disclaimer">これは原文ではなく、原文をもとにした言い換えです。資料そのものは「原文」モードで読めます。</p><ul><li>一般会計151兆6,587億円。当初同士+24.0%、補正込み+18%と物差しで変わる（政府案・計数精査中）。</li><li>税収99兆7,610億円（減税の減収2.0兆円込みの見積もり）。公債金39兆5,120億円、依存度26.1%。</li><li>基礎的財政収支は5兆2,173億円の赤字。当初同士では黒字から転換、補正込みでは赤字縮小。</li></ul><p class="asktitle">考える問い</p><ol><li>当初同士+24.0%と補正込み+18%、どちらを使うべきか</li><li>公債金が増えて依存度が下がる中、借金頼みは強まったか弱まったか</li><li>税収見積もりが下振れしたとき、基礎的財政収支と基金返納の扱いはどうなるか</li></ol></div>
+ <div class="askbox"><p>考える問い</p><ol>
+ <li>一般会計151兆6,587億円の増え方は、当初の予算同士では+24.0%、補正予算まで含めれば+18%です。令和8年度第2次補正14.1兆円を材料に、どちらの比べ方を使うべきでしょうか。</li>
+ <li>公債金は9兆9,280億円増えて39兆5,120億円になったのに、公債依存度は26.1%へ下がりました。借金頼みは強まったのでしょうか、弱まったのでしょうか。</li>
+ <li>税収99兆7,610億円は見積もりです。見積もりが下振れしたとき、基礎的財政収支▲5兆2,173億円と、基金の国庫返納3.1兆円の扱いはどうなるでしょうか。</li>
+ </ol></div>
+ <div class="nextnav"><a class="nextbtn" href="#ep47"><small>次の過去回</small>第47回 米国の耐久財受注 2026年11月分を日本語訳で読む →</a><p class="back"><a href="#archive">← 過去回一覧に戻る</a></p></div>
+</article>
+<article class="article" id="ep45" hidden data-next="#ep46" data-nextlabel="次：第46回 →">
+ <p class="back"><a href="#archive">← 過去回一覧に戻る</a></p>
+ <p class="note">過去回アーカイブ｜2026年12月25日（金）掲載</p>
+ <p class="meta"><span class="badge">カナダ</span><span>第45回</span><span>2026年12月23日発表</span></p>
+ <h1>カナダの産業別GDP 2026年10月分を日本語訳で読む</h1>
+ <p class="lead big">実質GDPは前月比+0.2%（9月−0.3%）。ただし財生産産業+1.2%とサービス生産産業−0.2%が逆向きで、鉱業・石油ガス採掘+3.2%は定期整備明けの再開が主因。11月速報推計−0.1%には改定幅の注意書きが付く資料を訳文で読む。</p>
+ <div class="modeswitch" role="group" aria-label="読み方の切り替え"><span class="modelabel">読み方（全回共通）</span><div class="modebtns"><button type="button" data-setmode="original" aria-pressed="true">原文</button><button type="button" data-setmode="easy" aria-pressed="false">わかりやすく</button><button type="button" data-setmode="points" aria-pressed="false">要点だけ</button></div></div>
+ <div class="thread"><p><b>なぜこの資料か（3資料中3つ目・関係の薄い国を深く読む）</b></p><p>見出しは実質GDP前月比+0.2%（9月−0.3%）の反転ですが、中身は財生産産業+1.2%対サービス生産産業−0.2%の綱引きで、鉱業・石油ガス採掘+3.2%は定期整備明けの再開、卸売−1.9%・小売−1.3%は流通の弱さです。11月速報推計−0.1%には「通常より大きな改定の可能性」の注意書きが付いています。月次GDPという日本にない物差しの読み方（速さと振れ・改定）を学べる資料です。</p></div>
+ <div class="ep-listen"><p><b>この回を音声で聞くならポッドキャストアプリで</b>（第45回・15分57秒）</p><p>AndroidはAntennaPod、iPhoneはApple Podcasts。追加済みの人はそのまま再生してください。まだの人は初回だけ数分の追加が必要です。</p><a class="bglink" href="#antenna">追加手順を見る →</a></div>
+ <h3 class="origonly">数字の要点</h3><dl class="points origonly"><div class="point"><dt>実質GDP（前月比／前年同月比）</dt><dd>+0.2%／+1.9%<small>9月は前月比−0.3%</small></dd></div><div class="point"><dt>財生産産業／サービス生産産業</dt><dd>+1.2%／−0.2%<small>前年同月比は両方とも+1.9%</small></dd></div><div class="point"><dt>鉱業・採石・石油ガス採掘</dt><dd>+3.2%<small>2020年12月以来最大／オイルサンド+6.2%</small></dd></div><div class="point"><dt>製造業</dt><dd>+1.3%<small>2026年4月以来最大</small></dd></div><div class="point"><dt>卸売／小売／建設</dt><dd>−1.9%／−1.3%／−0.4%</dd></div><div class="point"><dt>11月速報推計</dt><dd>−0.1%<small>公式値は2027年1月29日発表で更新</small></dd></div></dl>
+ <div class="sourcebox"><p class="sourcelabel">出典（1次情報）</p>
+ <p>カナダ統計局（Statistics Canada）「Gross domestic product by industry, October 2026」<br>2026年12月23日発表（英語）</p>
+ <p><a href="https://www150.statcan.gc.ca/n1/daily-quotidien/261223/dq261223a-eng.htm" target="_blank" rel="noopener">発表元の英語ページを開く ↗</a><br><span class="note">リンク先は英語です。このページの日本語訳は公式訳ではなく、このページ用に訳したものです。訳だけで読めるので、開かなくても大丈夫です。月次・産業別・生産側・基礎価格・連鎖数量の物差しで、全データ季節調整済みです。</span></p></div>
+ <nav class="toc origonly" id="ep45-toc" aria-label="この資料の目次"><p>この資料の目次（タップで移動）</p><ol><li><a href="#ep45-s1">概要</a></li><li><a href="#ep45-s2">鉱業・石油ガスと製造業</a></li><li><a href="#ep45-s3">公共部門・公益事業など</a></li><li><a href="#ep45-s4">卸売・小売・建設</a></li><li><a href="#ep45-s5">主な産業の表</a></li><li><a href="#ep45-s6">11月速報推計と注記</a></li></ol></nav>
+ <h3 class="origonly">日本語訳（カナダ統計局の発表）</h3>
+ <div class="original origonly">
+ <p class="origtitle">産業別国内総生産　2026年10月分</p>
+ <p class="origsub">カナダ統計局（Statistics Canada）　2026年12月23日発表（英語原文の日本語訳・公式訳ではありません）</p>
+ <h4 id="ep45-s1">概要</h4>
+ <p>実質国内総生産（GDP）は10月に+0.2%増加しました。財生産産業の増加がサービス生産産業の減少を上回ったためです。財生産産業は+1.2%増加し、鉱業・採石・石油ガス採掘と製造業が牽引しました。サービス生産産業は−0.2%減少し、卸売と小売の縮小が主因でした。</p>
+ <div class="fignote"><b>図表は省略しています。</b>原文の図表は載せず、本文と下の主な産業の表で代替しています。</div>
+ <h4 id="ep45-s2">鉱業・石油ガスと製造業</h4>
+ <p>鉱業・採石・石油ガス採掘は+3.2%増加し、2020年12月以来最大の伸びで、9月の減少を上回って取り戻しました。石油・ガス採掘は+4.0%で、オイルサンド採掘の+6.2%が牽引しました。アルバータ州北部の複数の改質施設が9月に定期整備を終え、10月に合成原油の生産を再開しました。オイルサンドを除く石油・ガス採掘も+1.5%増えました。支援活動は+3.1%で5か月ぶりの増加、石油・ガス支援活動は+3.9%増えました。石油・ガスを除く鉱業・採石は+1.0%で、石炭+5.3%、カリに牽引された非金属鉱物+1.8%（カリ+3.2%）が伸び、石炭・カリ製品の輸出増と重なりました。</p>
+ <p>製造業は+1.3%拡大し大半の業種が増え、2026年4月以来最大の増加でした。機械製造+10.3%が牽引し、機械製品の輸出増と重なりました。石油・石炭製品製造は+5.8%で2025年7月以来最大、石油精製+6.9%が牽引し、大規模製油所の定期整備終了後に生産が本格化しました。</p>
+ <h4 id="ep45-s3">公共部門・公益事業など</h4>
+ <p>公共部門（行政、教育、医療・社会扶助）は+0.1%の小幅増でした。医療・社会扶助+0.2%（介護・入居施設+0.4%）が最大の寄与です。行政は+0.1%で4か月ぶりの増加（地方行政+0.5%）、防衛を除く連邦行政は−0.5%で4か月連続の減少でした。</p>
+ <p>芸術・娯楽・レクリエーションは+1.0%で9月の減少をほぼ取り戻し、賭博業+5.2%が牽引しました。記録的なLotto Max賞金と重なる宝くじ活動の増加を反映しています。公益事業は+0.3%（発電・送配電+0.5%、天然ガス配給−1.1%）でした。</p>
+ <h4 id="ep45-s4">卸売・小売・建設</h4>
+ <p>卸売は−1.9%縮小し2025年4月以来最大の月次縮小で、9業種中5業種が減少しました。機械・設備・用品卸売−4.7%が最大の押し下げで機械輸入減と重なり、自動車・部品卸売は−5.3%で3か月連続の縮小でした。小売は−1.3%で大半の業種が減少し、自動車・部品販売店−3.3%が最大、衣料等小売−2.0%が続きました（衣料価格は2019年9月以来最大の月次上昇）。建設は−0.4%で、住宅改修・改善の減少による住宅建設−1.3%が主因、土木等+0.5%（8か月連続増）が一部を相殺しました。</p>
+ <h4 id="ep45-s5">主な産業の表</h4>
+ <p class="scrollhint">表は横にスクロールして読めます →</p><div class="tablewrap"><table>
+ <caption>主な産業の実質GDP（季節調整済み、％）</caption>
+ <tr><th>産業</th><th>2026年10月<br>前月比</th><th>前年同月比</th></tr>
+ <tr><th>全産業</th><td>+0.2</td><td>+1.9</td></tr>
+ <tr><th>財生産産業</th><td>+1.2</td><td>+1.9</td></tr>
+ <tr><th>サービス生産産業</th><td>−0.2</td><td>+1.9</td></tr>
+ <tr><th>鉱業・採石・石油ガス採掘</th><td>+3.2</td><td>+3.0</td></tr>
+ <tr><th>製造業</th><td>+1.3</td><td>+3.1</td></tr>
+ <tr><th>公益事業</th><td>+0.3</td><td>+6.9</td></tr>
+ <tr><th>建設</th><td>−0.4</td><td>+0.5</td></tr>
+ <tr><th>卸売</th><td>−1.9</td><td>+0.2</td></tr>
+ <tr><th>小売</th><td>−1.3</td><td>―</td></tr>
+ <tr><th>農林水産</th><td>−0.1</td><td>−7.1</td></tr>
+ </table></div>
+ <p class="small">水準（年率換算・連鎖2017年ドル）は全産業約2兆3,900億ドル、財生産産業約6,000億ドル、サービス生産産業約1兆7,900億ドルです。連鎖水準は単純な加算では全体と一致しません。</p>
+ <h4 id="ep45-s6">11月速報推計と注記</h4>
+ <p>11月分の速報推計では、実質GDPは−0.1%減少します。鉱業等と公益事業の減少を、建設・卸売・小売の増加が一部相殺します。予備的な推計であり、2027年1月29日の公式11月分発表で更新されます。</p>
+ <p class="small">注記：全データは季節調整済みです。産業別GDPは基礎価格・2017年基準の連鎖数量推計で、支出側の四半期GDPと変化率が少し食い違うことがあります。今回の発表では2026年1月まで改定されました。12月の制作日程の短縮のため、11月速報推計は通常より大きな改定を受ける可能性があります。次回発表は2027年1月29日（11月分と12月速報）です。</p>
+ </div>
+ <div class="panel panel-easy"><h3>わかりやすく</h3><p class="disclaimer">これは原文ではなく、原文をもとにした言い換えです。資料そのものは「原文」モードで読めます。</p><p>産業別GDPは、経済全体を「どの産業がどれだけ生み出したか」で分けて測る統計です。ここでは物価の変動を取り除いた実質の動きを見ています。</p><ul><li>カナダの実質GDPは10月に前月比+0.2%と、9月の-0.3%からプラスに戻りました。1年前と比べると+1.9%です。</li><li>中身は逆向きです。モノを作る財生産産業（鉱業・製造業など）は+1.2%伸びた一方、サービス生産産業（卸売・小売など）は-0.2%減りました。</li><li>伸びの中心は鉱業・石油ガス採掘の+3.2%で、2020年12月以来の大きさです。オイルサンド（石油を含む砂から原油を取り出す事業）は+6.2%でしたが、これは定期整備が終わって再開した反動が含まれます。製造業も+1.3%でした。</li><li>一方で卸売は-1.9%、小売は-1.3%、建設は-0.4%と減っています。</li><li>11月は速報推計（正式な集計前の早い段階の推計）で-0.1%ですが、12月は制作日程が短いため通常より大きく改定される可能性があります。公式値は2027年1月29日に出ます。</li></ul></div><div class="panel panel-points"><h3>要点だけ</h3><p class="disclaimer">これは原文ではなく、原文をもとにした言い換えです。資料そのものは「原文」モードで読めます。</p><ul><li>実質GDPは10月に前月比+0.2%（9月-0.3%）、前年同月比+1.9%。</li><li>財生産産業+1.2%に対しサービス産業-0.2%。鉱業・石油ガス+3.2%は定期整備明けの反動を含む。</li><li>11月速報推計は-0.1%だが、通常より大きな改定の可能性あり。公式値は2027年1月29日。</li></ul><p class="asktitle">考える問い</p><ol><li>10月+0.2%は定期整備明けの反動か、基調の拡大か</li><li>財とサービスの開きは一時的なずれか、需要の弱さの始まりか</li><li>11月速報-0.1%をどこまで信じて判断に使うべきか</li></ol></div>
+ <div class="askbox"><p>考える問い</p><ol>
+ <li>10月+0.2%は定期整備明けの反動でしょうか、基調の拡大でしょうか。9月−0.3%、鉱業等+3.2%、オイルサンド+6.2%、11月速報−0.1%を材料に考えてみてください。</li>
+ <li>財+1.2%とサービス−0.2%の開きは一時的なずれでしょうか、需要の弱さの始まりでしょうか。卸売−1.9%・小売−1.3%と、前年同月比では財・サービスとも+1.9%であることをどう合わせるべきでしょうか。</li>
+ <li>11月速報推計−0.1%を、どこまで信じて判断に使うべきでしょうか。通常より大きな改定の可能性と、公式値が2027年1月29日に出ることをどう扱うべきでしょうか。</li>
+ </ol></div>
+ <div class="nextnav"><a class="nextbtn" href="#ep46"><small>次の過去回</small>第46回 令和9年度予算政府案を原文で読む →</a><p class="back"><a href="#archive">← 過去回一覧に戻る</a></p></div>
+</article>
+<article class="article" id="ep44" hidden data-next="#ep45" data-nextlabel="次：第45回 →">
+ <p class="back"><a href="#archive">← 過去回一覧に戻る</a></p>
+ <p class="note">過去回アーカイブ｜2026年12月25日（金）掲載</p>
+ <p class="meta"><span class="badge">米国</span><span>第44回</span><span>2026年12月23日発表</span></p>
+ <h1>米国の個人所得と支出 2026年11月分を日本語訳で読む</h1>
+ <p class="lead big">PCE価格は前月比+0.1%と鈍ったのに前年同月比+3.8%、食品とエネルギーを除くコアは前年同月比+3.4%で10月の+3.3%から上昇。個人所得は前月比+0.3%へ鈍り、実質消費は+0.3%へ持ち直した11月分を訳文で読む。</p>
+ <div class="modeswitch" role="group" aria-label="読み方の切り替え"><span class="modelabel">読み方（全回共通）</span><div class="modebtns"><button type="button" data-setmode="original" aria-pressed="true">原文</button><button type="button" data-setmode="easy" aria-pressed="false">わかりやすく</button><button type="button" data-setmode="points" aria-pressed="false">要点だけ</button></div></div>
+ <div class="thread"><p><b>なぜこの資料か（3資料中2つ目・関係の深い外国）</b></p><p>見出しは「前月比+0.1%と落ち着いた物価」になりやすい資料ですが、原文ではコアの前年同月比が10月の+3.3%から11月の+3.4%へ上がっています。前月比（今の勢い）と前年同月比（12か月の積み重ね）で向きが逆に見える食い違いが中心です。あわせて、実質消費の持ち直し（10月−0.1%→11月+0.3%）、所得の鈍化（10月+0.8%→11月+0.3%）に10月の一時的なMedicare還付が絡むこと、7〜10月分の改定で10月の姿自体が変わったことを、同じ資料で読めます。</p></div>
+ <div class="ep-listen"><p><b>この回を音声で聞くならポッドキャストアプリで</b>（第44回・10分03秒）</p><p>AndroidはAntennaPod、iPhoneはApple Podcasts。追加済みの人はそのまま再生してください。まだの人は初回だけ数分の追加が必要です。</p><a class="bglink" href="#antenna">追加手順を見る →</a></div>
+ <h3 class="origonly">数字の要点</h3><dl class="points origonly"><div class="point"><dt>PCE価格（前月比／前年同月比）</dt><dd>+0.1%／+3.8%<small>前月比は10月+0.3%から鈍化</small></dd></div><div class="point"><dt>コアPCE価格（食品・エネルギー除く）</dt><dd>前月比+0.2%／前年同月比+3.4%<small>前年同月比は10月+3.3%から上昇</small></dd></div><div class="point"><dt>個人所得</dt><dd>+943億ドル・前月比+0.3%<small>10月は+0.8%</small></dd></div><div class="point"><dt>可処分個人所得（実質）</dt><dd>名目+856億ドル・+0.3%（実質+0.3%）</dd></div><div class="point"><dt>個人消費支出（名目／実質）</dt><dd>+892億ドル・+0.4%／+576億ドル・+0.3%<small>実質は10月−0.1%から持ち直し</small></dd></div><div class="point"><dt>個人貯蓄／貯蓄率</dt><dd>1兆400億ドル／4.2%</dd></div></dl>
+ <div class="sourcebox"><p class="sourcelabel">出典（1次情報）</p>
+ <p>米国商務省経済分析局（BEA）「Personal Income and Outlays, November 2026」<br>2026年12月23日発表（英語）</p>
+ <p><a href="https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026" target="_blank" rel="noopener">発表元の英語ページを開く ↗</a><br><span class="note">リンク先は英語です。このページの日本語訳は公式訳ではなく、このページ用に訳したものです。訳だけで読めるので、開かなくても大丈夫です。ドル額は季節調整済み年率換算の水準同士の差で、前月比％は月率です。</span></p></div>
+ <nav class="toc origonly" id="ep44-toc" aria-label="この資料の目次"><p>この資料の目次（タップで移動）</p><ol><li><a href="#ep44-s1">概要</a></li><li><a href="#ep44-s2">所得と支出の中身</a></li><li><a href="#ep44-s3">価格（PCE価格指数）</a></li><li><a href="#ep44-s4">前月比の表</a></li><li><a href="#ep44-s5">技術的注記と改定</a></li></ol></nav>
+ <h3 class="origonly">日本語訳（米国商務省経済分析局の発表）</h3>
+ <div class="original origonly">
+ <p class="origtitle">個人所得と支出　2026年11月分</p>
+ <p class="origsub">米国商務省経済分析局（BEA）　2026年12月23日発表（英語原文の日本語訳・公式訳ではありません）</p>
+ <h4 id="ep44-s1">概要</h4>
+ <p>個人所得は11月に943億ドル（月率+0.3%）増加しました。可処分個人所得（DPI、個人所得から個人経常税を引いたもの）は856億ドル（+0.3%）増加し、個人消費支出（PCE）は892億ドル（+0.4%）増加しました。</p>
+ <p>個人支出合計（PCE、個人利子支払い、個人経常移転支払いの合計）は11月に960億ドル増加しました。個人貯蓄は1兆400億ドル、個人貯蓄率（DPIに対する個人貯蓄の割合）は4.2%でした。</p>
+ <div class="fignote"><b>図表は省略しています。</b>原文の図表は載せず、本文と下の前月比の表で代替しています。</div>
+ <h4 id="ep44-s2">所得と支出の中身</h4>
+ <p>11月の名目個人所得の増加は主に、雇用者報酬、自営業者所得、資産からの個人所得受け取りの増加を反映し、政府社会給付の減少が一部を相殺しました。</p>
+ <p>11月の名目PCEの892億ドルの増加は、財への支出188億ドルの増加と、サービスへの支出704億ドルの増加を反映しました。</p>
+ <p>実質PCEは11月に576億ドル（月率+0.3%）増加しました。</p>
+ <h4 id="ep44-s3">価格（PCE価格指数）</h4>
+ <p>PCE価格指数は前月比で11月に+0.1%上昇しました。食品とエネルギーを除くと+0.2%上昇しました。</p>
+ <p>PCE価格指数は前年同月比で11月に+3.8%上昇しました。食品とエネルギーを除くと前年同月比+3.4%上昇しました。</p>
+ <h4 id="ep44-s4">前月比の表</h4>
+ <p class="scrollhint">表は横にスクロールして読めます →</p><div class="tablewrap"><table>
+ <caption>個人所得と関連指標（前月比、％）</caption>
+ <tr><th>区分</th><th>2026年10月</th><th>2026年11月</th></tr>
+ <tr><th>名目個人所得</th><td>+0.8</td><td>+0.3</td></tr>
+ <tr><th>名目可処分個人所得（DPI）</th><td>+0.8</td><td>+0.3</td></tr>
+ <tr><th>実質DPI</th><td>+0.5</td><td>+0.3</td></tr>
+ <tr><th>名目PCE</th><td>+0.2</td><td>+0.4</td></tr>
+ <tr><th>実質PCE</th><td>−0.1</td><td>+0.3</td></tr>
+ <tr><th>PCE価格</th><td>+0.3</td><td>+0.1</td></tr>
+ <tr><th>食品・エネルギーを除くPCE価格</th><td>+0.3</td><td>+0.2</td></tr>
+ </table></div>
+ <h4 id="ep44-s5">技術的注記と改定</h4>
+ <p>11月の個人所得943億ドルの増加は主に雇用者報酬、自営業者所得、資産からの受け取りの増加を反映し、政府社会給付の減少が一部を相殺しました。雇用者報酬の増加は、労働統計局（BLS）の雇用統計（CES）に基づく民間の賃金・給与が主導しました。自営業者所得の増加は非農家が主導しました。資産からの受け取りの増加は個人利子所得が主導しました。政府社会給付の減少はその他の社会給付が主導しました。10月には、Medicare Improvement Fund保険料還付に関連する一時的な支払いがありました。</p>
+ <p>7月から10月までの推計が更新されました。雇用者報酬の改定はBLS CESの雇用・労働時間・賃金の更新データを反映しています。農家自営業者所得の改定は農務省の12月農家所得見通しのデータを、非農家自営業者所得の改定は主にBLS生産者物価指数の改定データを反映しています。</p>
+ <p class="small">測定条件：水準は季節調整済み年率換算（SAAR）で表され、ドル額の変化はSAAR値同士の差として計算されます。実質値は価格変動の影響を除いた推計で、名目（当期ドル）推計は取引が行われた時期の価格で評価されます。次回発表は2027年1月28日午前8時30分（米東部標準時）、2026年12月分です。</p>
+ </div>
+ <div class="panel panel-easy"><h3>わかりやすく</h3><p class="disclaimer">これは原文ではなく、原文をもとにした言い換えです。資料そのものは「原文」モードで読めます。</p><p>米国の家計の「収入・支出・物価」をまとめた統計です。物価の指標はPCE価格（個人消費支出価格＝家計が実際に買ったモノ・サービスの値段の動き。食品とエネルギーを除いたものがコアPCE）です。</p><ul><li>物価は前の月と比べると+0.1%と、10月の+0.3%から鈍りました。ところが1年前と比べると+3.8%で、コアも前年同月比+3.4%と10月の+3.3%から少し上がっています。「直近の勢いは鈍ったが、1年で見た水準はまだ高い」という、向きが逆に見える数字です。</li><li>個人所得は前月比+0.3%（10月は+0.8%）と伸びが鈍り、物価を差し引いた実質の可処分所得（税金などを引いて使えるお金）は+0.3%でした。</li><li>消費は名目で+0.4%、物価を差し引いた実質で+0.3%と、10月の-0.1%から持ち直しました。中身はモノよりサービス（医療・住居など形のない支出）の伸びが中心です。</li><li>貯蓄率は4.2%です。10月にはMedicare（高齢者向け公的医療保険）の還付という一時的な要因があり、その反動と過去分の改定も数字に含まれています。</li><li>ドル額は季節調整済み年率換算（季節の偏りを取り除き、1年続いた場合の額に直したもの）で、%は前月比です。</li></ul></div><div class="panel panel-points"><h3>要点だけ</h3><p class="disclaimer">これは原文ではなく、原文をもとにした言い換えです。資料そのものは「原文」モードで読めます。</p><ul><li>PCE価格は前月比+0.1%と鈍化したが、前年同月比は+3.8%、コアは+3.4%で10月から上昇。</li><li>個人所得は前月比+0.3%と鈍化。実質消費は+0.3%で、10月の-0.1%から持ち直し（サービス中心）。</li><li>貯蓄率は4.2%。10月のMedicare還付の反動と過去分の改定を含む。</li></ul><p class="asktitle">考える問い</p><ol><li>前月比で鈍り前年同月比で上がる物価圧力をどう読むか</li><li>消費の持ち直しは所得に支えられたか、サービス偏重か</li><li>所得の鈍化は家計の弱まりか、一時要因の反動と改定か</li></ol></div>
+ <div class="askbox"><p>考える問い</p><ol>
+ <li>価格は前月比で総合+0.1%・コア+0.2%へ鈍ったのに、前年同月比は総合+3.8%・コア+3.4%で、コアは10月の+3.3%から上がりました。物価圧力は弱まっているのでしょうか、それとも一年の物差しではまだ強まっているのでしょうか。</li>
+ <li>実質PCEは前月比+0.3%、実質DPIも+0.3%、貯蓄率は4.2%、名目支出の増加は財188億ドル・サービス704億ドルでした。消費の持ち直しは所得に支えられたものでしょうか、サービスに偏った一時的な動きでしょうか。</li>
+ <li>個人所得は10月+0.8%から11月+0.3%へ鈍り、10月には一時的な還付支払いがあり、7〜10月分も改定されました。所得の鈍化は家計の弱まりでしょうか、一時要因の反動と改定でそう見えるのでしょうか。</li>
+ </ol></div>
+ <div class="nextnav"><a class="nextbtn" href="#ep45"><small>次の過去回</small>第45回 カナダの産業別GDP 2026年10月分を日本語訳で読む →</a><p class="back"><a href="#archive">← 過去回一覧に戻る</a></p></div>
+</article>
+<article class="article" id="ep43" hidden data-next="#ep44" data-nextlabel="次：第44回 →">
+ <p class="back"><a href="#archive">← 過去回一覧に戻る</a></p>
+ <p class="note">過去回アーカイブ｜2026年12月25日（金）掲載</p>
+ <p class="meta"><span class="badge">日本</span><span>第43回</span><span>2026年12月23日閣議了解</span></p>
+ <h1>令和9年度の政府経済見通しを原文で読む</h1>
+ <p class="lead big">2027年度は実質GDP+1.4%程度（7月の年央試算+1.1%から上方修正）、消費者物価+1.2%程度。ただし物価は飲食料品の消費税率引下げの影響を機械的に除けば+2.6%程度で、減税分が100%価格に転嫁される想定の上に立つ見通しを、原文抜粋で読む。</p>
+ <div class="modeswitch" role="group" aria-label="読み方の切り替え"><span class="modelabel">読み方（全回共通）</span><div class="modebtns"><button type="button" data-setmode="original" aria-pressed="true">原文</button><button type="button" data-setmode="easy" aria-pressed="false">わかりやすく</button><button type="button" data-setmode="points" aria-pressed="false">要点だけ</button></div></div>
+ <div class="thread"><p><b>なぜこの資料か（3資料中1つ目・日本の現在地）</b></p><p>見出しは「2027年度実質成長率+1.4%」ですが、原文を読むと、消費減税の100%価格転嫁、為替・原油を2026年11月平均で固定、世界成長+2.8%などの前提の上に立つ試算であることが分かります。物価+1.2%も減税影響を除けば+2.6%程度で、見出しと前提の差が最も見える資料です。実績ではなく前提付きの見通し・試算として読んでください。</p></div>
+ <div class="ep-listen"><p><b>この回を音声で聞くならポッドキャストアプリで</b>（第43回・5分21秒）</p><p>AndroidはAntennaPod、iPhoneはApple Podcasts。追加済みの人はそのまま再生してください。まだの人は初回だけ数分の追加が必要です。</p><a class="bglink" href="#antenna">追加手順を見る →</a></div>
+ <h3 class="origonly">数字の要点</h3><dl class="points origonly"><div class="point"><dt>2027年度 実質GDP成長率</dt><dd>+1.4%程度<small>7月の年央試算+1.1%から上方修正／2026年度は+1.0%程度</small></dd></div><div class="point"><dt>2027年度 名目GDP成長率</dt><dd>+3.9%程度<small>2026年度は+3.6%程度</small></dd></div><div class="point"><dt>2027年度 消費者物価（総合）</dt><dd>+1.2%程度<small>2026年度+2.3%程度／減税影響を除けば+2.6%程度</small></dd></div><div class="point"><dt>個人消費</dt><dd>+0.3% → +1.5%<small>政策効果+0.6ポイント</small></dd></div><div class="point"><dt>設備投資</dt><dd>+1.3% → +3.5%<small>投資枠の効果+1.7ポイント</small></dd></div><div class="point"><dt>賃金（名目／実質）</dt><dd>+3.9%／+2.7%<small>実質は2026年度+1.7%から</small></dd></div></dl>
+ <div class="sourcebox"><p class="sourcelabel">出典（1次情報）</p>
+ <p>内閣府「令和9年度の経済見通しと経済財政運営の基本的態度」<br>2026年12月23日閣議了解／12月24日経済財政諮問会議説明資料「令和9年度の我が国経済」</p>
+ <p><a href="https://www5.cao.go.jp/keizai-shimon/kaigi/minutes/2026/1224shiryo_01-2.pdf" target="_blank" rel="noopener">閣議了解文書のPDFを開く ↗</a><br><a href="https://www5.cao.go.jp/keizai-shimon/kaigi/minutes/2026/1224shiryo_01-1.pdf" target="_blank" rel="noopener">説明資料のPDFを開く ↗</a><br><span class="note">このページには見通しの本文・主要経済指標・政策効果の試算・前提の注記を抜粋しています。図表は省略し、下の数字表で代替しています。</span></p></div>
+ <nav class="toc origonly" id="ep43-toc" aria-label="この資料の目次"><p>この資料の目次（タップで移動）</p><ol><li><a href="#ep43-s1">令和9年度の経済見通し</a></li><li><a href="#ep43-s2">主要経済指標</a></li><li><a href="#ep43-s3">政策効果の試算（説明資料）</a></li><li><a href="#ep43-s4">前提と注記</a></li></ol></nav>
+ <h3 class="origonly">原文抜粋（内閣府の閣議了解文書・説明資料）</h3>
+ <div class="original origonly">
+ <p class="origtitle">令和9年度の経済見通しと経済財政運営の基本的態度</p>
+ <p class="origsub">内閣府　令和8年12月23日閣議了解／12月24日説明資料</p>
+ <h4 id="ep43-s1">令和9年度の経済見通し</h4>
+ <p>2027年度は、賃上げが続く中、飲食料品の消費税率引下げ等が家計所得を下支えし、官民の投資促進により内需が伸長することが期待されます。実質GDP成長率は+1.4%程度、名目GDP成長率は+3.9%程度、消費者物価（総合）は+1.2%程度と見込まれています。</p>
+ <p>2026年度については、実質GDP成長率+1.0%程度、名目GDP成長率+3.6%程度、消費者物価（総合）+2.3%程度です。</p>
+ <p>飲食料品の消費税率は、2027年4月1日から2029年3月31日まで1%に引き下げられます（現行8%）。</p>
+ <div class="fignote"><b>図表は省略しています。</b>説明資料の図表は載せず、下の数字表で代替しています。四半期の道行きなどはPDF側にあります。</div>
+ <h4 id="ep43-s2">主要経済指標</h4>
+ <p class="scrollhint">表は横にスクロールして読めます →</p><div class="tablewrap"><table>
+ <caption>主要経済指標（前年度比、％。寄与度はポイント）</caption>
+ <tr><th>区分</th><th>2026年度<br>（令和8年度）</th><th>2027年度<br>（令和9年度）</th></tr>
+ <tr><th>実質GDP成長率</th><td>+1.0%程度</td><td>+1.4%程度</td></tr>
+ <tr><th>名目GDP成長率</th><td>+3.6%程度</td><td>+3.9%程度</td></tr>
+ <tr><th>個人消費</th><td>+0.3%</td><td>+1.5%</td></tr>
+ <tr><th>設備投資</th><td>+1.3%</td><td>+3.5%</td></tr>
+ <tr><th>内需寄与度</th><td>―</td><td>+1.6ポイント</td></tr>
+ <tr><th>外需寄与度</th><td>―</td><td>▲0.3ポイント</td></tr>
+ <tr><th>消費者物価（総合）</th><td>+2.3%程度</td><td>+1.2%程度</td></tr>
+ <tr><th>名目賃金上昇率</th><td>+3.9%</td><td>+3.9%</td></tr>
+ <tr><th>実質賃金上昇率</th><td>+1.7%</td><td>+2.7%</td></tr>
+ </table></div>
+ <p class="small">注）実質賃金は消費者物価（総合）で算出。2027年度の消費者物価は、消費税率引下げの影響を機械的に除くと+2.6%程度、GDPデフレーターは+3.1%程度（主要経済指標表の注記）。潜在GDPは+0.9%程度、GDPギャップの対潜在GDP比は+1.1%程度。</p>
+ <p>説明資料では、7月の年央試算との比較も示されています。2027年度の実質GDP成長率は年央試算の+1.1%から+1.4%へ、2026年度は+0.9%から+1.0%へ上方修正されました。</p>
+ <h4 id="ep43-s3">政策効果の試算（説明資料）</h4>
+ <ul>
+ <li>消費税率引下げと就業者負担軽減支援金により、個人消費は+0.6ポイント押し上げられます（実質家計所得の増加+0.5ポイント＋買い控えの反動+0.1ポイント）。実質GDPの押上げは+0.1ポイント程度です。</li>
+ <li>「強く豊かな日本」投資枠による設備投資の促進効果は+1.7ポイントで、実質GDPの押上げは+0.2ポイント程度です。</li>
+ <li>消費税率引下げによる消費者物価の押下げは▲1.5ポイントで、2027年度の消費者物価は+1.2%程度となります。減税分は100%価格に転嫁される想定です。</li>
+ </ul>
+ <h4 id="ep43-s4">前提と注記</h4>
+ <p class="scrollhint">表は横にスクロールして読めます →</p><div class="tablewrap"><table>
+ <caption>見通しの前提（2027年度）</caption>
+ <tr><th>前提</th><th>置き方</th></tr>
+ <tr><th>円相場</th><td>159.0円／ドル（2026年11月1日〜30日の平均で、12月以降一定）</td></tr>
+ <tr><th>原油輸入価格</th><td>98.9ドル／バレル（同期間の平均に運賃・保険料を付加し、12月以降一定）</td></tr>
+ <tr><th>世界GDP実質成長率</th><td>+2.8%</td></tr>
+ </table></div>
+ <p>世界GDP・円相場・原油輸入価格は、作業のための想定であって、政府としての予測又は見通しを示すものではありません。</p>
+ <p>民間活動が主体で予見しがたい要素が多いため、計数は幅を持って考えるべきものとされています。</p>
+ </div>
+ <div class="panel panel-easy"><h3>わかりやすく</h3><p class="disclaimer">これは原文ではなく、原文をもとにした言い換えです。資料そのものは「原文」モードで読めます。</p><p>これは「実績」ではなく、政府が前提を置いて計算した2027年度の見通しです（閣議了解＝内閣全体で内容を了承すること。法律や予算そのものではありません）。</p><ul><li>経済の大きさ（実質GDP＝物価の変動を取り除いた経済全体の規模）は、2027年度に+1.4%程度伸びる見通しです。2026年度の+1.0%より少し高く、7月の試算1.1%から上方修正されました。</li><li>物価（消費者物価＝家計が買うモノ・サービスの値段の平均）は2026年度の2.3%から1.2%へ下がる見通しです。ただし大きな理由は、飲食料品の消費税率を8%から1%へ下げる計画（2027年4月から2年間）で、減税分が100%そのまま値段に反映されると想定しています。その効果だけで物価は1.5ポイント押し下げられ、除けば2.6%程度です。</li><li>賃金は名目（額面）+3.9%、物価を差し引いた実質賃金は+2.7%の見通しです。物価の見通し自体が減税の想定に左右される点に注意が必要です。</li><li>個人消費は+0.3%から+1.5%へ、設備投資は+1.3%から+3.5%へ伸びる見通しで、どちらも政策の効果が一部含まれています（個人消費で0.6ポイント、設備投資で1.7ポイント）。</li><li>前提として為替は1ドル159.0円、原油は1バレル98.9ドルで固定されています。これは政府の予測ではなく、計算のための作業想定です。</li></ul></div><div class="panel panel-points"><h3>要点だけ</h3><p class="disclaimer">これは原文ではなく、原文をもとにした言い換えです。資料そのものは「原文」モードで読めます。</p><ul><li>2027年度の実質GDPは+1.4%程度、物価は1.2%の見通し（実績ではなく前提付きの試算）。</li><li>物価が下がる主因は飲食料品の消費税8%→1%で、減税が100%値段に反映される想定。除けば物価は2.6%程度。</li><li>実質賃金は+2.7%の見通し。為替159.0円・原油98.9ドルは予測ではなく固定した作業想定。</li></ul><p class="asktitle">考える問い</p><ol><li>価格転嫁が100%でなく半分程度なら、物価押し下げ1.5ポイントと1.2%見通しはどう変わるか</li><li>政策効果を除くと、内需主導はどこまで残るか</li><li>物価が税率変更で下がる中での実質賃金+2.7%を、暮らしの改善としてどう読むか</li></ol></div>
+ <div class="askbox"><p>考える問い</p><ol>
+ <li>減税分の価格転嫁が100%でなく半分程度なら、▲1.5ポイントの物価押し下げと+1.2%の見通しはどう変わるでしょうか。減税影響を除いた+2.6%程度を材料に考えてみてください。</li>
+ <li>個人消費+1.5%のうち政策効果は+0.6ポイント、設備投資+3.5%のうち投資枠の効果は+1.7ポイントです。政策がなければ、内需主導の見通しはどこまで残るでしょうか。</li>
+ <li>名目賃金+3.9%が続き、物価だけが税率変更で+1.2%へ下がるとき、実質賃金+2.7%を暮らしの改善としてどう読むべきでしょうか。</li>
+ </ol></div>
+ <div class="nextnav"><a class="nextbtn" href="#ep44"><small>次の過去回</small>第44回 米国の個人所得と支出 2026年11月分を日本語訳で読む →</a><p class="back"><a href="#archive">← 過去回一覧に戻る</a></p></div>
+</article>
+<article class="article" id="ep42" hidden data-next="#ep43" data-nextlabel="次：第43回 →">
+ <p class="back"><a href="#archive">← 過去回一覧に戻る</a></p>
+ <p class="note">過去回アーカイブ｜2026年12月24日（木）掲載</p>
+ <p class="meta"><span class="badge">ドイツ</span><span>第42回</span></p>
+ <h1>ドイツの輸出入物価 2026年11月分を原文で読む</h1>
+ <p class="lead big">輸入価格は前年同月比+11.3%だが前月比-0.3%。前年との差と足元の向きが逆で、エネルギー・中間財・消費財の開きが見える。</p>
+ <div class="fignote"><b>この回は原文抜粋の保存データが残っていません。</b>下に数字の要点と出典原文へのリンクを表示しています。原文そのものは出典リンクから読めます。</div>
+ <div class="thread" style="margin-top:20px"><p><b>なぜこの資料か</b></p><p>輸入価格は前年同月比+11.3%だが前月比-0.3%。前年との差と足元の向きが逆で、エネルギー・中間財・消費財の開きが見える。</p></div>
+ <div class="sourcebox"><p class="sourcelabel">出典（1次情報）</p>
+ <p>ドイツ連邦統計局（Destatis）報道発表No.455「Import prices in November 2026: +11.3% on November 2025」2026年12月23日発表（英語）</p>
+ <p><a href="https://www.destatis.de/EN/Press/2026/12/PE26_455_614.html" target="_blank" rel="noopener">出典の原文を開く ↗</a></p></div>
+ <h3>数字の要点</h3>
+ <div class="original"><p>輸入+11.3%（9月+10.4%→10月+12.2%→11月+11.3%）、前月比-0.3%。輸出+5.9%（2023年2月以来の伸び）、前月比+0.2%。輸入エネルギー+68.1%（前月比-2.6%）、中間財+9.9%（前月比-0.4%）。電力+132.5%・前月比+42.0%、天然ガス+70.6%、原油+62.1%・前月比-13.5%、ガソリン輸入+43.5%・前月比-18.4%。エネルギー除く輸入+5.9%。電子部品+20.7%、プラスチック+23.9%、貴金属-4.4%。資本財輸入+5.7%、消費財輸入+1.4%。輸出中間財+7.1%、資本財+3.4%で財輸出の約75%、消費財+1.8%で約21%。税・関税を除く契約価格、2021年基準の重み。数量・利益・理由は資料にない。</p></div>
+ <div class="askbox"><p>考える問い</p><ol><li>前年+11.3%・前月-0.3%は山越えか</li><li>輸出+5.9%は転嫁の強さか競争力低下か（数量なし）</li><li>電力と原油の食い違いを平均で語るか品目別か</li></ol></div>
+ <div class="nextnav"><a class="nextbtn" href="#ep43"><small>次の過去回</small>第43回 令和9年度の政府経済見通しを原文で読む →</a><p class="back"><a href="#archive">← 過去回一覧に戻る</a></p></div>
+</article>
+<article class="article" id="ep41" hidden data-next="#ep42" data-nextlabel="次：第42回 →">
+ <p class="back"><a href="#archive">← 過去回一覧に戻る</a></p>
+ <p class="note">過去回アーカイブ｜2026年12月24日（木）掲載</p>
+ <p class="meta"><span class="badge">米国</span><span>第41回</span></p>
+ <h1>米国のGDP 2026年7〜9月期・第3次推計を原文で読む</h1>
+ <p class="lead big">見出しは+4.3%据え置きだが中身の改定が相殺。速報+3.4%からの改定過程と、民間最終販売+5.5%・所得側+4.6%の食い違いが見える。</p>
+ <div class="fignote"><b>この回は原文抜粋の保存データが残っていません。</b>下に数字の要点と出典原文へのリンクを表示しています。原文そのものは出典リンクから読めます。</div>
+ <div class="thread" style="margin-top:20px"><p><b>なぜこの資料か</b></p><p>見出しは+4.3%据え置きだが中身の改定が相殺。速報+3.4%からの改定過程と、民間最終販売+5.5%・所得側+4.6%の食い違いが見える。</p></div>
+ <div class="sourcebox"><p class="sourcelabel">出典（1次情報）</p>
+ <p>米国商務省経済分析局（BEA）「GDP (Third Estimate), Industries, Corporate Profits, State GDP, and State Personal Income, 3rd Quarter 2026」2026年12月23日発表（英語）</p>
+ <p><a href="https://www.bea.gov/news/2026/gdp-third-estimate-industries-corporate-profits-state-gdp-and-state-personal-income-3rd" target="_blank" rel="noopener">出典の原文を開く ↗</a></p></div>
+ <h3>数字の要点</h3>
+ <div class="original"><p>実質GDP年率+4.3%（第2次推計と同じ、速報+3.4%、Q2+2.2%）。投資・輸出上方改定、消費下方改定、輸入下方改定。寄与は投資・消費・政府支出増、輸出減が相殺、輸入増。民間国内購入者への実質最終販売+5.5%（-0.3pt改定）、実質総産出+3.7%、実質GDI+4.6%（+0.2pt）、GDP/GDI平均+4.4%。企業利潤+2009億ドル（-52億ドル改定）。国内購入価格+2.8%、PCE価格+2.2%、コアPCE+2.6%。産業別付加価値 民間財生産+9.4%/民間サービス+3.7%/政府+0.8%、情報と耐久財製造が牽引、卸売が押し下げ。州別GDP全50州+DC増、ND+8.8%〜KS+1.3%。個人所得+2865億ドル・年率+4.3%、全州増 SC+6.8%〜KS+0.1%。次回2027年1月28日。第3次推計も改定され得る。年率換算の注意。</p></div>
+ <div class="askbox"><p>考える問い</p><ol><li>GDP+4.3%対民間最終販売+5.5%、内需の強さか在庫・貿易の薄まりか</li><li>消費・利潤下方改定とGDI上方改定の食い違いをどう読むか</li><li>全州増でも+1.3〜+8.8%の幅、全国平均はどこまで代表か</li></ol></div>
+ <div class="nextnav"><a class="nextbtn" href="#ep42"><small>次の過去回</small>第42回 ドイツの輸出入物価 2026年11月分を原文で読む →</a><p class="back"><a href="#archive">← 過去回一覧に戻る</a></p></div>
+</article>
+<article class="article" id="ep40" hidden data-next="#ep41" data-nextlabel="次：第41回 →">
+ <p class="back"><a href="#archive">← 過去回一覧に戻る</a></p>
+ <p class="note">過去回アーカイブ｜2026年12月24日（木）掲載</p>
+ <p class="meta"><span class="badge">日本</span><span>第40回</span></p>
+ <h1>日本の消費者物価 2026年11月分を原文で読む</h1>
+ <p class="lead big">日銀利上げ決定と同じ12月18日公表。コア+2.6%加速の見出しと、エネルギーも除く総合+2.2%横ばいの差が見える。電気代+10.2%と米-33.2%が逆向き。</p>
+ <div class="fignote"><b>この回は原文抜粋の保存データが残っていません。</b>下に数字の要点と出典原文へのリンクを表示しています。原文そのものは出典リンクから読めます。</div>
+ <div class="thread" style="margin-top:20px"><p><b>なぜこの資料か</b></p><p>日銀利上げ決定と同じ12月18日公表。コア+2.6%加速の見出しと、エネルギーも除く総合+2.2%横ばいの差が見える。電気代+10.2%と米-33.2%が逆向き。</p></div>
+ <div class="sourcebox"><p class="sourcelabel">出典（1次情報）</p>
+ <p>総務省統計局「2025年基準 消費者物価指数 全国 2026年11月分」2026年12月18日公表</p>
+ <p><a href="https://www.stat.go.jp/data/cpi/sokuhou/tsuki/pdf/zenkoku.pdf" target="_blank" rel="noopener">出典の原文を開く ↗</a></p></div>
+ <h3>数字の要点</h3>
+ <div class="original"><p>総合103.6・前年同月比+2.5%（10月+2.3%）、生鮮食品を除く総合103.7・+2.6%（10月+2.2%）、生鮮食品及びエネルギーを除く総合103.4・+2.2%（10月+2.2%）。季節調整前月比 総合+0.4%/コア+0.7%/コアコア+0.2%。エネルギー+7.7%・寄与度0.57（拡大0.41）、電気代+10.2%・寄与度0.39、都市ガス+11.7%、灯油+19.9%、ガソリン-1.4%。食料+1.9%、生鮮除く食料+2.1%、穀類-10.3%、うるち米（コシヒカリ除く）-33.2%・寄与度-0.25。10大費目9上昇、教育-3.8%のみ下落、私立高校授業料-73.2%。季節調整値は毎年12月公表時に遡って改定。</p></div>
+ <div class="askbox"><p>考える問い</p><ol><li>コア2.6%とエネルギーも除く2.2%、どちらが基調か</li><li>電気代の跳ねは一回限りの水準移動か賃金・価格設定に残るか</li><li>電気代+10.2%と米-33.2%、平均指数と家計実感のずれは重みで説明できるか</li></ol></div>
+ <div class="nextnav"><a class="nextbtn" href="#ep41"><small>次の過去回</small>第41回 米国のGDP 2026年7〜9月期・第3次推計を原文で読む →</a><p class="back"><a href="#archive">← 過去回一覧に戻る</a></p></div>
+</article>
+<article class="article" id="ep39" hidden data-next="#ep40" data-nextlabel="次：第40回 →">
+ <p class="back"><a href="#archive">← 過去回一覧に戻る</a></p>
+ <p class="note">過去回アーカイブ｜2026年12月22日（火）掲載</p>
+ <p class="meta"><span class="badge">イギリス</span><span>第39回</span></p>
+ <h1>イギリスのGDP 2026年7〜9月期を原文で読む</h1>
+ <p class="lead big">実質GDP前期比0.6%への下方改定、情報通信とAI関連の牽引、建設と財輸出の落ち込み、一人当たり実質可処分所得の横ばいを推移で読む。</p>
+ <div class="fignote"><b>この回は原文抜粋の保存データが残っていません。</b>下に数字の要点と出典原文へのリンクを表示しています。原文そのものは出典リンクから読めます。</div>
+ <div class="thread" style="margin-top:20px"><p><b>なぜこの資料か</b></p><p>発表は当日の12月22日。輸出が速報+1.6%から-0.4%へ符号ごと改定され、早期推計を確定値のように扱う危うさが数字で見える。GDPは伸びても一人当たり実質可処分所得は横ばいで、「成長」と「生活実感」の差を考える材料になる。</p></div>
+ <div class="sourcebox"><p class="sourcelabel">出典（1次情報）</p>
+ <p>イギリス国家統計局「GDP quarterly national accounts, UK: July to September 2026」2026年12月22日発表</p>
+ <p><a href="https://www.ons.gov.uk/economy/grossdomesticproductgdp/bulletins/quarterlynationalaccounts/julytoseptember2026" target="_blank" rel="noopener">出典の原文を開く ↗</a></p></div>
+ <h3>数字の要点</h3>
+ <div class="original"><p>実質GDPは前期比+0.6%（速報+0.7%から下方改定）、前年同期比+1.8%。サービス+0.8%、生産+0.3%、建設-1.3%。情報通信+2.1%で最大の牽引役。一人当たり実質可処分所得は横ばいで6,547ポンド。輸出数量は速報+1.6%から-0.4%へ改定。</p></div>
+ 
+ <div class="nextnav"><a class="nextbtn" href="#ep40"><small>次の過去回</small>第40回 日本の消費者物価 2026年11月分を原文で読む →</a><p class="back"><a href="#archive">← 過去回一覧に戻る</a></p></div>
+</article>
+<article class="article" id="ep38" hidden data-next="#ep39" data-nextlabel="次：第39回 →">
+ <p class="back"><a href="#archive">← 過去回一覧に戻る</a></p>
+ <p class="note">過去回アーカイブ｜2026年12月22日（火）掲載</p>
+ <p class="meta"><span class="badge">韓国</span><span>第38回</span></p>
+ <h1>韓国の輸出 2026年12月1〜20日を原文で読む</h1>
+ <p class="lead big">輸出788億5800万ドルで同期間歴代最大、半導体が全体の49.8%を占める集中と、家電・精密機器・自動車部品が減る分かれを推移で読む。通関基準の暫定値で、操業日数の影響を受け、年間確定（2027年2月）まで一部訂正されうる。</p>
+ <div class="fignote"><b>この回は原文抜粋の保存データが残っていません。</b>下に数字の要点と出典原文へのリンクを表示しています。原文そのものは出典リンクから読めます。</div>
+ <div class="thread" style="margin-top:20px"><p><b>なぜこの資料か</b></p><p>12月21日発表の最新値。半導体が輸出の49.8%を占める集中は、AI需要の強さと一品目依存の危うさの両方を示し、日本の半導体・製造装置産業にもつながる。暫定値・操業日数の影響という「速報の読み方」の注意点も原文に明記されている。</p></div>
+ <div class="sourcebox"><p class="sourcelabel">出典（1次情報）</p>
+ <p>韓国関税庁「2026年12月1日〜12月20日輸出入現況（暫定値）」2026年12月21日発表</p>
+ <p><a href="https://www.customs.go.kr/kcs/na/ntt/selectNttInfo.do?bbsId=1362&amp;mi=2891&amp;nttSn=10187206&amp;nttSnUrl=2f68250c7607dd15f4737470ff0e8eca" target="_blank" rel="noopener">出典の原文を開く ↗</a></p></div>
+ <h3>数字の要点</h3>
+ <div class="original"><p>輸出788億5800万ドル、前年同期比+83.5%。輸入500億9800万ドル、+27.8%。貿易黒字287億6000万ドル。半導体392億7900万ドル、+237.3%で全体の49.8%。操業日数は15.5日で前年同期より1日少なく、1日平均輸出は+95.4%。</p></div>
+ 
+ <div class="nextnav"><a class="nextbtn" href="#ep39"><small>次の過去回</small>第39回 イギリスのGDP 2026年7〜9月期を原文で読む →</a><p class="back"><a href="#archive">← 過去回一覧に戻る</a></p></div>
+</article>
+<article class="article" id="ep37" hidden data-next="#ep38" data-nextlabel="次：第38回 →">
+ <p class="back"><a href="#archive">← 過去回一覧に戻る</a></p>
+ <p class="note">過去回アーカイブ｜2026年12月22日（火）掲載</p>
+ <p class="meta"><span class="badge">日本</span><span>第37回</span></p>
+ <h1>日銀の金融政策決定 2026年12月を原文で読む</h1>
+ <p class="lead big">政策金利1.5%程度への変更と賛成7・反対2の分かれ、物価見通しの山の形、変更後も緩和的な金融環境が維持されるという判断を、原文の数字と判断を分けて読む。</p>
+ <div class="fignote"><b>この回は原文抜粋の保存データが残っていません。</b>下に数字の要点と出典原文へのリンクを表示しています。原文そのものは出典リンクから読めます。</div>
+ <div class="thread" style="margin-top:20px"><p><b>なぜこの資料か</b></p><p>12月18日の決定で12月21日から適用が始まったばかり。政策金利1.5%は住宅ローン・預金・企業の借入に直結する。報道は「利上げ」の見出しが中心だが、原文には「緩和的な金融環境は維持される」という判断と、反対した2人の理由まで書かれており、見出しと原文の差が一番大きい資料。</p></div>
+ <div class="sourcebox"><p class="sourcelabel">出典（1次情報）</p>
+ <p>日本銀行「金融市場調節方針の変更について」2026年12月18日公表</p>
+ <p><a href="https://www.boj.or.jp/mopo/mpmdeci/mpr_2026/k261218a.pdf" target="_blank" rel="noopener">出典の原文を開く ↗</a></p></div>
+ <h3>数字の要点</h3>
+ <div class="original"><p>無担保コールレートを1.5%程度で推移するよう促す（12月21日から適用）。決定は賛成7・反対2。生鮮食品を除く消費者物価は足もと2.5%程度。物価上昇率は当面2%を明確に上回る水準まで加速し、その後2%程度へ低下していく見通し。</p></div>
+ 
+ <div class="nextnav"><a class="nextbtn" href="#ep38"><small>次の過去回</small>第38回 韓国の輸出 2026年12月1〜20日を原文で読む →</a><p class="back"><a href="#archive">← 過去回一覧に戻る</a></p></div>
 </article>
 </main>
 <div class="artbar" id="artbar"><nav aria-label="資料内の移動">
@@ -478,4 +1472,4 @@ document.querySelectorAll('[data-setmode]').forEach(function(b){
   b.addEventListener('click',function(){setMode(b.getAttribute('data-setmode'),true);});
 });
 setMode(document.body.getAttribute('data-mode')||'original',false);
-</script><p style="max-width:780px;margin:12px auto;padding:0 18px;font-family:sans-serif"><a href="episodes/">エピソード一覧→</a></p><script>document.querySelectorAll("img[data-dup]").forEach(function(i){var s=document.querySelector('img[data-dup-src="'+i.dataset.dup+'"]');if(s)i.src=s.src;});</script></body></html>
+</script><p style="max-width:780px;margin:12px auto;padding:0 18px;font-family:sans-serif"><a href="archive/">過去回アーカイブ（過去の原文）→</a>｜<a href="episodes/">エピソード一覧→</a></p><script>document.querySelectorAll("img[data-dup]").forEach(function(i){var s=document.querySelector('img[data-dup-src="'+i.dataset.dup+'"]');if(s)i.src=s.src;});</script></body></html>
